@@ -1,0 +1,2929 @@
+corpus_id,composition_id,composition_name,word_index,c_word,r_word
+CHORO,1,Abracando jacare,1,APPAAPPaA,uvjb
+CHORO,1,Abracando jacare,2,aaPpAAApu,gvvb
+CHORO,1,Abracando jacare,3,pppPAsAAAAApp,gvvvb
+CHORO,1,Abracando jacare,4,aaaaapAAAaAppPa,gvvjvb
+CHORO,1,Abracando jacare,5,APPAAPPaApsAA,uvvjb
+CHORO,1,Abracando jacare,6,AAAPAAppaaa,uvvb
+CHORO,1,Abracando jacare,7,AAAAAsp,uvb
+CHORO,1,Abracando jacare,8,ppAApaPPPsAppS,gvvvj
+CHORO,1,Abracando jacare,9,ppppaApSpp,uvjl
+CHORO,1,Abracando jacare,10,pppsAAAAPa,uvjl
+CHORO,1,Abracando jacare,11,AApaAAApu,uvjb
+CHORO,1,Abracando jacare,12,aaappAAAppSpA,gvvvb
+CHORO,1,Abracando jacare,13,PpaaaSpp,evjl
+CHORO,1,Abracando jacare,14,ppaapSpp,evjj
+CHORO,1,Abracando jacare,15,ApppPaPP,jvjb
+CHORO,1,Abracando jacare,16,PPSp,pjb
+CHORO,1,Abracando jacare,17,ppaPS,pjj
+CHORO,1,Abracando jacare,18,APPppppPp,uvjb
+CHORO,1,Abracando jacare,19,AAApAAAaaaPPpp,uvvjl
+CHORO,1,Abracando jacare,20,pppaPPAaAp,uvjl
+CHORO,1,Abracando jacare,21,pppAAAppu,uvjb
+CHORO,1,Abracando jacare,22,pppppAAAPaAp,gvvll
+CHORO,1,Abracando jacare,23,pppaAPAaApsAA,uvjvb
+CHORO,1,Abracando jacare,24,AaaPaA,btjb
+CHORO,1,Abracando jacare,25,AApaAs,ujj
+CHORO,2,A vida e um buraco,1,ppppPPPApapp,vvvb
+CHORO,2,A vida e um buraco,2,Auuuu,gvb
+CHORO,2,A vida e um buraco,3,AuuuApsA,gvv
+CHORO,2,A vida e um buraco,4,ppppPPPApapp,vvvb
+CHORO,2,A vida e um buraco,5,ASpaaSpppp,pvvb
+CHORO,2,A vida e um buraco,6,paSaApppp,evvb
+CHORO,2,A vida e um buraco,7,SaAp,uh
+CHORO,2,A vida e um buraco,8,PPPPPApppppPPPaaAs,pvvvvb
+CHORO,2,A vida e um buraco,9,PPApaApp,uvh
+CHORO,2,A vida e um buraco,10,AAAPaApaApppPP,pvvvb
+CHORO,2,A vida e um buraco,11,SuuupppppAAppa,gvvvh
+CHORO,2,A vida e um buraco,12,uuuuupppppapppAAPP,pvvvvb
+CHORO,2,A vida e um buraco,13,pup,ph
+CHORO,2,A vida e um buraco,14,pup,ph
+CHORO,2,A vida e um buraco,15,AAApaAp,uvb
+CHORO,2,A vida e um buraco,16,SuuupppppAAppa,gvvvh
+CHORO,2,A vida e um buraco,17,uuuuuPppaaapppAAPP,pvvvvb
+CHORO,2,A vida e um buraco,18,pup,ph
+CHORO,2,A vida e um buraco,19,pup,ph
+CHORO,2,A vida e um buraco,20,AApPPPa,uvb
+CHORO,2,A vida e um buraco,21,AauuSsuuSuuSuuAapaaAApppsAA,uvvvvvvb
+CHORO,2,A vida e um buraco,22,auuAauuAauuAauuAaaappAAppAAp,vvvvvvvb
+CHORO,2,A vida e um buraco,23,auuSsuuSsuuSsuuAapaaAApppsAA,vvvvvvvb
+CHORO,2,A vida e um buraco,24,uPuAupu,vv
+CHORO,2,A vida e um buraco,25,uAuAupu,vv
+CHORO,2,A vida e um buraco,26,paPPPPPPapaa,vvvb
+CHORO,3,Agradecendo,1,pp,beb
+CHORO,3,Agradecendo,2,AAAPPp,ejjbab
+CHORO,3,Agradecendo,3,pp,beb
+CHORO,3,Agradecendo,4,AAAPPp,ejjbab
+CHORO,3,Agradecendo,5,ppAAApp,bebejbab
+CHORO,3,Agradecendo,6,aPPPPPPPPPPpPa,jjjjjjbaabaab
+CHORO,3,Agradecendo,7,PPPPPPPPAp,bbbbbbbbbbab
+CHORO,3,Agradecendo,8,PPAppp,bbbbabbab
+CHORO,3,Agradecendo,9,pppppAAPAAApppA,ejjjjjbabbabb
+CHORO,3,Agradecendo,10,paapppPAAAppppp,jjjjjjbbbb
+CHORO,3,Agradecendo,11,PPPPPPP,bbbbbbbb
+CHORO,3,Agradecendo,12,PpppppPA,bbbbbbbbb
+CHORO,3,Agradecendo,13,PSpppp,bbbababbb
+CHORO,3,Agradecendo,14,pppPp,ejbabb
+CHORO,3,Agradecendo,15,sSppp,ejbabb
+CHORO,3,Agradecendo,16,sPPPPP,jjjb
+CHORO,3,Agradecendo,17,paapp,ejjb
+CHORO,3,Agradecendo,18,PPPPP,ejjb
+CHORO,3,Agradecendo,19,paaApp,ejjbab
+CHORO,3,Agradecendo,20,apPAPP,jjjb
+CHORO,3,Agradecendo,21,ppppAppPsAA,ejjjjjb
+CHORO,3,Agradecendo,22,Aaaaaaa,bjjjb
+CHORO,3,Agradecendo,23,AAAAp,ejjb
+CHORO,3,Agradecendo,24,AApaaSp,jjjbab
+CHORO,3,Agradecendo,25,PPSpp,ejjb
+CHORO,4,Ainda me recordo,1,uuPpp,rnb
+CHORO,4,Ainda me recordo,2,uuPpp,rnb
+CHORO,4,Ainda me recordo,3,AAAPAppaPPPsPPP,uvvvb
+CHORO,4,Ainda me recordo,4,pPp,nn
+CHORO,4,Ainda me recordo,5,pup,nn
+CHORO,4,Ainda me recordo,6,pPp,nn
+CHORO,4,Ainda me recordo,7,pupPuaApu,nnnnl
+CHORO,4,Ainda me recordo,8,upu,lal
+CHORO,4,Ainda me recordo,9,uaApu,nnl
+CHORO,4,Ainda me recordo,10,upu,lal
+CHORO,4,Ainda me recordo,11,uaApppp,nnrb
+CHORO,4,Ainda me recordo,12,uaAppppP,nnrj
+CHORO,4,Ainda me recordo,13,aApaApaApaAp,rrrrb
+CHORO,4,Ainda me recordo,14,PPpPPpPApP,nrrr
+CHORO,4,Ainda me recordo,15,ppuPP,rr
+CHORO,4,Ainda me recordo,16,pppPPuppppP,ssss
+CHORO,4,Ainda me recordo,17,pAApPs,rrb
+CHORO,4,Ainda me recordo,18,PAaAppsSpsA,nrrrb
+CHORO,4,Ainda me recordo,19,pPpApup,nnnn
+CHORO,4,Ainda me recordo,20,pPpApup,nnnn
+CHORO,4,Ainda me recordo,21,uPppS,nnbb
+CHORO,4,Ainda me recordo,22,PPPps,nrb
+CHORO,4,Ainda me recordo,23,uppSp,nnh
+CHORO,4,Ainda me recordo,24,aPPAppppPPaA,grrrlb
+CHORO,4,Ainda me recordo,25,uPpAs,nnbb
+CHORO,4,Ainda me recordo,26,uPpAs,nnbb
+CHORO,4,Ainda me recordo,27,uPpA,nnb
+CHORO,4,Ainda me recordo,28,uaPa,nnb
+CHORO,4,Ainda me recordo,29,pupsP,nnbb
+CHORO,4,Ainda me recordo,30,pupsP,nnbb
+CHORO,4,Ainda me recordo,31,uppAa,nnbb
+CHORO,4,Ainda me recordo,32,uppAa,nnbb
+CHORO,4,Ainda me recordo,33,uaPPA,nnbb
+CHORO,4,Ainda me recordo,34,uPPApapp,nnrj
+CHORO,4,Ainda me recordo,35,upPSp,nnbb
+CHORO,4,Ainda me recordo,36,upPSp,nnbb
+CHORO,4,Ainda me recordo,37,usPP,nnb
+CHORO,4,Ainda me recordo,38,aaaPPPP,gnrj
+CHORO,4,Ainda me recordo,39,pPp,nn
+CHORO,4,Ainda me recordo,40,pup,nn
+CHORO,4,Ainda me recordo,41,pPp,nn
+CHORO,4,Ainda me recordo,42,pup,nn
+CHORO,4,Ainda me recordo,43,pPPpPPpPPpPPpPPpPApp,rrrrrrr
+CHORO,5,Atencioso,1,SspuPAAsaa,blvv
+CHORO,5,Atencioso,2,SspPSp,blub
+CHORO,5,Atencioso,3,SupaAAPPPppaapPAPpaAApaap,bluvvvvv
+CHORO,5,Atencioso,4,SppAsSpppp,bluvb
+CHORO,5,Atencioso,5,pPAaSaAppAp,uvvb
+CHORO,5,Atencioso,6,AApaPAp,uvb
+CHORO,5,Atencioso,7,AAAApaApaPPSpsPapaa,uvvvvb
+CHORO,5,Atencioso,8,SppppAsAAp,uvub
+CHORO,5,Atencioso,9,SppppAsASp,uvub
+CHORO,5,Atencioso,10,SppppppaASa,uvvc
+CHORO,5,Atencioso,11,paASppap,gvll
+CHORO,5,Atencioso,12,SppppAsAAp,uvub
+CHORO,5,Atencioso,13,PPAppS,uv
+CHORO,5,Atencioso,14,ppApaa,uv
+CHORO,5,Atencioso,15,ppApApaaaPPpPPpPP,uvvttb
+CHORO,6,Ande ligeiro,1,PPPp,ul
+CHORO,6,Ande ligeiro,2,AaAp,ul
+CHORO,6,Ande ligeiro,3,ppAppppppAAsA,nrvvb
+CHORO,6,Ande ligeiro,4,aaaSa,ur
+CHORO,6,Ande ligeiro,5,PPPAu,ur
+CHORO,6,Ande ligeiro,6,uuPppaaapppAApp,uvvvb
+CHORO,6,Ande ligeiro,7,PPPa,ul
+CHORO,6,Ande ligeiro,8,AaAp,ul
+CHORO,6,Ande ligeiro,9,ppppappPaApS,nvvq
+CHORO,6,Ande ligeiro,10,aApaS,uq
+CHORO,6,Ande ligeiro,11,aaupS,uq
+CHORO,6,Ande ligeiro,12,aapAAppsAppPPP,uvvv
+CHORO,6,Ande ligeiro,13,SsSsSsSsSsS,uvvb
+CHORO,6,Ande ligeiro,14,SsSsSs,uv
+CHORO,6,Ande ligeiro,15,ppppapppAAPP,vvvb
+CHORO,6,Ande ligeiro,16,SsSsSsSsS,uvq
+CHORO,6,Ande ligeiro,17,aaaAAAPppaaAAppAs,uvvvq
+CHORO,6,Ande ligeiro,18,SsSsSsSsSs,uvv
+CHORO,6,Ande ligeiro,19,SsSsSsSs,vvb
+CHORO,6,Ande ligeiro,20,ppppapppAS,vvq
+CHORO,6,Ande ligeiro,21,aAppS,uq
+CHORO,6,Ande ligeiro,22,aaupS,uq
+CHORO,6,Ande ligeiro,23,aaPppPPpSpp,uvvb
+CHORO,6,Ande ligeiro,24,pppAppp,vv
+CHORO,6,Ande ligeiro,25,pppAppp,vv
+CHORO,6,Ande ligeiro,26,pppAppp,vv
+CHORO,6,Ande ligeiro,27,pppApS,vq
+CHORO,6,Ande ligeiro,28,pppAppp,vv
+CHORO,6,Ande ligeiro,29,pppAppp,vv
+CHORO,6,Ande ligeiro,30,pppAppp,vv
+CHORO,6,Ande ligeiro,31,pppApS,vq
+CHORO,6,Ande ligeiro,32,aaaAAAAAA,nvv
+CHORO,6,Ande ligeiro,33,Aap,nn
+CHORO,6,Ande ligeiro,34,PPPppap,uvb
+CHORO,7,Bom senso,1,aa,gj
+CHORO,7,Bom senso,2,upPa,wb
+CHORO,7,Bom senso,3,uuAa,uh
+CHORO,7,Bom senso,4,uPPa,phe
+CHORO,7,Bom senso,5,Saap,wb
+CHORO,7,Bom senso,6,upPP,wb
+CHORO,7,Bom senso,7,aAAAu,wh
+CHORO,7,Bom senso,8,aaAuup,yj
+CHORO,7,Bom senso,9,aa,gh
+CHORO,7,Bom senso,10,pPP,ub
+CHORO,7,Bom senso,11,ppupPpPpp,utv
+CHORO,7,Bom senso,12,aa,gh
+CHORO,7,Bom senso,13,Aaa,ph
+CHORO,7,Bom senso,14,pua,nh
+CHORO,7,Bom senso,15,PP,nb
+CHORO,7,Bom senso,16,uPPu,uj
+CHORO,7,Bom senso,17,Appp,uh
+CHORO,7,Bom senso,18,ApupPPp,glsh
+CHORO,7,Bom senso,19,pPAaap,yh
+CHORO,7,Bom senso,20,pAPPaap,gbyb
+CHORO,7,Bom senso,21,PPPapp,yh
+CHORO,7,Bom senso,22,Apaaap,gbuh
+CHORO,7,Bom senso,23,ppppPA,phpb
+CHORO,7,Bom senso,24,AaaAAaap,prv
+CHORO,7,Bom senso,25,uPPP,gv
+CHORO,7,Bom senso,26,ApuuupPAa,ehyh
+CHORO,7,Bom senso,27,pppp,uh
+CHORO,7,Bom senso,28,uSaaaAAAP,prvb
+CHORO,7,Bom senso,29,pupPPaap,nlvb
+CHORO,7,Bom senso,30,ppp,ph
+CHORO,7,Bom senso,31,PPppp,wh
+CHORO,7,Bom senso,32,uuupPAppa,gxtb
+CHORO,7,Bom senso,33,ppa,nh
+CHORO,7,Bom senso,34,PPPp,wb
+CHORO,7,Bom senso,35,PPpPP,yb
+CHORO,8,As proezas de Nolasco,1,PPaApaapppPS,guvvb
+CHORO,8,As proezas de Nolasco,2,PaApsApAPPP,uvvb
+CHORO,8,As proezas de Nolasco,3,aAp,ub
+CHORO,8,As proezas de Nolasco,4,aAp,ub
+CHORO,8,As proezas de Nolasco,5,aAusPAAAPAP,uvvb
+CHORO,8,As proezas de Nolasco,6,sSppaaapaaS,uvvb
+CHORO,8,As proezas de Nolasco,7,aAppaAppAppPPA,uvvub
+CHORO,8,As proezas de Nolasco,8,aAppAAApa,uvjb
+CHORO,8,As proezas de Nolasco,9,paApSsPSs,uvjb
+CHORO,8,As proezas de Nolasco,10,PpaaapappPAAp,vvvj
+CHORO,8,As proezas de Nolasco,11,pPAAa,vj
+CHORO,8,As proezas de Nolasco,12,psAp,vb
+CHORO,8,As proezas de Nolasco,13,PPPSaapaaSp,uvvb
+CHORO,8,As proezas de Nolasco,14,aAp,ub
+CHORO,8,As proezas de Nolasco,15,aAsSpppaaap,uvvb
+CHORO,8,As proezas de Nolasco,16,AApaPAApaap,uvvb
+CHORO,8,As proezas de Nolasco,17,ASppaApAPPP,uvvb
+CHORO,8,As proezas de Nolasco,18,aAp,ub
+CHORO,8,As proezas de Nolasco,19,paApAApsAppSs,uvvjb
+CHORO,9,Canto em rodeio,1,SppuppPaap,ebnvu
+CHORO,9,Canto em rodeio,2,AAAppppAp,pvub
+CHORO,9,Canto em rodeio,3,ASsAAsAA,nvu
+CHORO,9,Canto em rodeio,4,AAApppPPP,nrvb
+CHORO,9,Canto em rodeio,5,uppApppppppp,lnvvb
+CHORO,9,Canto em rodeio,6,aapppp,nvb
+CHORO,9,Canto em rodeio,7,SpA,glb
+CHORO,9,Canto em rodeio,8,pApppPPp,nrv
+CHORO,9,Canto em rodeio,9,ApAAs,nv
+CHORO,9,Canto em rodeio,10,PPPPPPua,ububb
+CHORO,9,Canto em rodeio,11,pApaaPppAp,uuvb
+CHORO,9,Canto em rodeio,12,Sppppppp,bblvb
+CHORO,9,Canto em rodeio,13,pppppaaa,luv
+CHORO,9,Canto em rodeio,14,PPPuppp,burb
+CHORO,9,Canto em rodeio,15,APAAApp,uvb
+CHORO,9,Canto em rodeio,16,aaAApp,pvb
+CHORO,9,Canto em rodeio,17,pppppPPPppAAApaaA,bvvvvb
+CHORO,9,Canto em rodeio,18,AaPPPPP,elvb
+CHORO,9,Canto em rodeio,19,aApSs,nrb
+CHORO,9,Canto em rodeio,20,PaApSs,bnrb
+CHORO,9,Canto em rodeio,21,ppupAp,bnv
+CHORO,9,Canto em rodeio,22,PPApppSaApaa,nvuv
+CHORO,9,Canto em rodeio,23,PaApSs,bnrb
+CHORO,9,Canto em rodeio,24,AAAppppS,rvl
+CHORO,9,Canto em rodeio,25,pAppppaSp,nrvc
+CHORO,9,Canto em rodeio,26,AAAppppppA,gtrrb
+CHORO,10,Cascatinha,1,AuAAa,erj
+CHORO,10,Cascatinha,2,AuAAa,erj
+CHORO,10,Cascatinha,3,paApp,erj
+CHORO,10,Cascatinha,4,ApaApaAAs,nrrj
+CHORO,10,Cascatinha,5,AuAAa,erj
+CHORO,10,Cascatinha,6,PpppA,erj
+CHORO,10,Cascatinha,7,pppPApppA,nrrj
+CHORO,10,Cascatinha,8,ApppA,erj
+CHORO,10,Cascatinha,9,AApAaaPaap,nqnrb
+CHORO,10,Cascatinha,10,PPuAuaSs,njrj
+CHORO,10,Cascatinha,11,AAPppaAAApp,nrrrb
+CHORO,10,Cascatinha,12,ppPppppA,njrj
+CHORO,10,Cascatinha,13,ppSuaPPAp,njrjb
+CHORO,10,Cascatinha,14,aauAuaSp,njrj
+CHORO,10,Cascatinha,15,AuaSp,erj
+CHORO,10,Cascatinha,16,PaAA,erb
+CHORO,10,Cascatinha,17,PPaaPAaaP,nrrj
+CHORO,10,Cascatinha,18,psAAA,erj
+CHORO,10,Cascatinha,19,aaSppsAAAp,nrrjb
+CHORO,10,Cascatinha,20,upaSp,erj
+CHORO,10,Cascatinha,21,AAppApppAp,nsrr
+CHORO,10,Cascatinha,22,APPPsAAA,njrj
+CHORO,10,Cascatinha,23,aaSppsAAAp,nrrjb
+CHORO,10,Cascatinha,24,paApaAp,urj
+CHORO,10,Cascatinha,25,AAaaaAppApP,nrrrb
+CHORO,11,Carinhoso,1,ppA,rb
+CHORO,11,Carinhoso,2,ppA,rb
+CHORO,11,Carinhoso,3,ppA,rb
+CHORO,11,Carinhoso,4,ppS,rb
+CHORO,11,Carinhoso,5,pPApppAa,rlrb
+CHORO,11,Carinhoso,6,PpAa,grb
+CHORO,11,Carinhoso,7,upAa,grb
+CHORO,11,Carinhoso,8,PppA,grb
+CHORO,11,Carinhoso,9,pPp,rb
+CHORO,11,Carinhoso,10,PppAPpppPpppPPPPppPpa,vvvvvj
+CHORO,11,Carinhoso,11,PPPPppapPPPPPpaApppA,vvvvvb
+CHORO,11,Carinhoso,12,Ppa,bbbb
+CHORO,11,Carinhoso,13,ppaap,nrb
+CHORO,11,Carinhoso,14,Aapp,bbbbb
+CHORO,11,Carinhoso,15,ppPPp,nrb
+CHORO,11,Carinhoso,16,PS,jb
+CHORO,11,Carinhoso,17,Ppp,rb
+CHORO,11,Carinhoso,18,PppAPPAu,rtjb
+CHORO,11,Carinhoso,19,pPAaPa,rbnb
+CHORO,12,Cheguei,1,PPP,ub
+CHORO,12,Cheguei,2,uuuauuuPpauPu,uvvq
+CHORO,12,Cheguei,3,uuuauuuPuauPu,uvvq
+CHORO,12,Cheguei,4,uuuaPPPaaaaaa,uvvq
+CHORO,12,Cheguei,5,uuuaPPApaapaaa,uvvv
+CHORO,12,Cheguei,6,ApaAapSsp,uuub
+CHORO,12,Cheguei,7,AapAapSsp,uuub
+CHORO,12,Cheguei,8,PPPaSaAppPS,uvvb
+CHORO,12,Cheguei,9,ApaaaApPuAApA,gvvvb
+CHORO,12,Cheguei,10,aaSpaaApaaSaaaS,vvvv
+CHORO,12,Cheguei,11,aaSpaaApaaSpaaA,vvvv
+CHORO,12,Cheguei,12,pPPPAPPAppppPPpApsASp,vvvvvh
+CHORO,12,Cheguei,13,psASp,plh
+CHORO,12,Cheguei,14,aaSpaaApaaApaaS,vvvv
+CHORO,12,Cheguei,15,aaSpaaApaaAPaaSp,vvvvb
+CHORO,12,Cheguei,16,ppaapppPPPPPPPP,uvvvb
+CHORO,12,Cheguei,17,PPPPPAs,uvb
+CHORO,12,Cheguei,18,ApppappPpap,uvvb
+CHORO,12,Cheguei,19,pppPPPPpaaPp,uvvl
+CHORO,12,Cheguei,20,AppppppPPPA,uvvb
+CHORO,12,Cheguei,21,ppPPPaA,pvj
+CHORO,12,Cheguei,22,ApppappPppp,uvvb
+CHORO,12,Cheguei,23,PPApaapPAApp,uvvh
+CHORO,12,Cheguei,24,pPPP,vb
+CHORO,12,Cheguei,25,pppapaAAAApaAppPppApp,gvvvvvb
+CHORO,13,Chorando sempre,1,PpSpaap,elvb
+CHORO,13,Chorando sempre,2,SpsPPPPpp,ulvb
+CHORO,13,Chorando sempre,3,AAPAaappaPPAAAA,uvvvb
+CHORO,13,Chorando sempre,4,paaapaPPPpaapp,uvvv
+CHORO,13,Chorando sempre,5,pSpaap,lvb
+CHORO,13,Chorando sempre,6,SpsPPPPpp,ulvb
+CHORO,13,Chorando sempre,7,AAAAaappaaPAAAA,uvvvb
+CHORO,13,Chorando sempre,8,paaAppSA,vljb
+CHORO,13,Chorando sempre,9,ppaaApupAAS,evjvb
+CHORO,13,Chorando sempre,10,ppaaSppppPPppa,gvlvv
+CHORO,13,Chorando sempre,11,pppApupAAS,vjvb
+CHORO,13,Chorando sempre,12,ppaaSpsaA,gvjjb
+CHORO,13,Chorando sempre,13,ppaaApupAAS,evjvb
+CHORO,13,Chorando sempre,14,ppaaSppppPPppa,gvlvv
+CHORO,13,Chorando sempre,15,paaApupAAS,vjvb
+CHORO,13,Chorando sempre,16,ppaaSpsSA,gvjjb
+CHORO,13,Chorando sempre,17,ppaaSpupAPP,evlvb
+CHORO,13,Chorando sempre,18,ppAAApppaaA,gvjvb
+CHORO,13,Chorando sempre,19,ppaaSpupAPP,evlvb
+CHORO,13,Chorando sempre,20,ppSsAppaA,gvljb
+CHORO,13,Chorando sempre,21,ppaaSpupAPP,evlvb
+CHORO,13,Chorando sempre,22,ppAAApppaaA,gvjvb
+CHORO,13,Chorando sempre,23,ppAAApppaaA,gvjvb
+CHORO,13,Chorando sempre,24,ppaaSpupAPP,evlvb
+CHORO,13,Chorando sempre,25,ppSsAppaA,gvljb
+CHORO,14,Chorei,1,PPPaA,ur
+CHORO,14,Chorei,2,uusu,ul
+CHORO,14,Chorei,3,uusu,ul
+CHORO,14,Chorei,4,uupaA,ur
+CHORO,14,Chorei,5,PPPPPP,uv
+CHORO,14,Chorei,6,pApAaaPAaaPAaaPAaaPAaaA,uvvvvvb
+CHORO,14,Chorei,7,aaSaA,ur
+CHORO,14,Chorei,8,uusu,ul
+CHORO,14,Chorei,9,ppupA,ur
+CHORO,14,Chorei,10,Aappp,ur
+CHORO,14,Chorei,11,AAppAApaaAp,uvvb
+CHORO,14,Chorei,12,sAPAsAuaaApApsPAAaS,uvvvvb
+CHORO,14,Chorei,13,aaaAAA,uv
+CHORO,14,Chorei,14,aaaAAApAuus,uvvb
+CHORO,14,Chorei,15,aaSpaaAp,vvb
+CHORO,14,Chorei,16,AAAsAAp,uvb
+CHORO,14,Chorei,17,pPapP,uu
+CHORO,14,Chorei,18,pPapP,uu
+CHORO,14,Chorei,19,aAaAsApS,uvl
+CHORO,14,Chorei,20,pppS,vb
+CHORO,14,Chorei,21,Aapuuup,uvb
+CHORO,14,Chorei,22,Ppaa,vb
+CHORO,14,Chorei,23,PPaaAAAuuppPP,vvbvb
+CHORO,14,Chorei,24,pPA,v
+CHORO,14,Chorei,25,pPA,v
+CHORO,14,Chorei,26,pPA,v
+CHORO,14,Chorei,27,pPA,v
+CHORO,14,Chorei,28,pPAPPPPPP,vnv
+CHORO,14,Chorei,29,aappPPAp,nlrl
+CHORO,14,Chorei,30,SuAuuau,elul
+CHORO,14,Chorei,31,uusu,ul
+CHORO,14,Chorei,32,uuaaAA,urb
+CHORO,14,Chorei,33,pPAPPPPPP,vnrb
+CHORO,14,Chorei,34,SpPAapPa,evub
+CHORO,15,Concerto de baterias,1,PPPuuuuuu,vrr
+CHORO,15,Concerto de baterias,2,pppppApppppp,nvrrb
+CHORO,15,Concerto de baterias,3,uupAs,ejbbb
+CHORO,15,Concerto de baterias,4,uuauaP,rjl
+CHORO,15,Concerto de baterias,5,uupuaA,rjl
+CHORO,15,Concerto de baterias,6,uupuaP,rjl
+CHORO,15,Concerto de baterias,7,uupApAs,rjjab
+CHORO,15,Concerto de baterias,8,uppPpp,nnlb
+CHORO,15,Concerto de baterias,9,uppPpp,nnlb
+CHORO,15,Concerto de baterias,10,uuP,jl
+CHORO,15,Concerto de baterias,11,uuP,jl
+CHORO,15,Concerto de baterias,12,ppAappP,nnnn
+CHORO,15,Concerto de baterias,13,aAApAPPP,nnrn
+CHORO,15,Concerto de baterias,14,PPP,jl
+CHORO,15,Concerto de baterias,15,PAAapp,uv
+CHORO,15,Concerto de baterias,16,PAAapp,uv
+CHORO,15,Concerto de baterias,17,AAAppA,uv
+CHORO,15,Concerto de baterias,18,pppppp,uv
+CHORO,15,Concerto de baterias,19,APaAP,uq
+CHORO,15,Concerto de baterias,20,PPaPPaPP,gvv
+CHORO,15,Concerto de baterias,21,APaAPaAP,vvb
+CHORO,15,Concerto de baterias,22,PPpPPP,uv
+CHORO,15,Concerto de baterias,23,uppPpaApaApaApaApaApap,nnttttttb
+CHORO,15,Concerto de baterias,24,PPPPPppaApap,nvttb
+CHORO,15,Concerto de baterias,25,PPPPPppaApap,nvttb
+CHORO,15,Concerto de baterias,26,ppPppP,uv
+CHORO,15,Concerto de baterias,27,ppPppP,uv
+CHORO,15,Concerto de baterias,28,ppPppP,uv
+CHORO,15,Concerto de baterias,29,ppPppP,uv
+CHORO,15,Concerto de baterias,30,ppPppP,uv
+CHORO,15,Concerto de baterias,31,ppPppP,uv
+CHORO,15,Concerto de baterias,32,AA,ej
+CHORO,15,Concerto de baterias,33,AaaP,grb
+CHORO,15,Concerto de baterias,34,AaaP,grb
+CHORO,15,Concerto de baterias,35,AaaP,grb
+CHORO,15,Concerto de baterias,36,AaPaPa,uv
+CHORO,15,Concerto de baterias,37,uApp,nlb
+CHORO,15,Concerto de baterias,38,AaPaPa,uv
+CHORO,15,Concerto de baterias,39,uAppPPPPPP,nlbbbbbbb
+CHORO,15,Concerto de baterias,40,auuuAuuAs,babarrbab
+CHORO,16,Cuidado colega,1,PppPAaPpSaApaaPpaAp,uvvvvb
+CHORO,16,Cuidado colega,2,paaapaPsAAAAAAp,uvvvb
+CHORO,16,Cuidado colega,3,aaaaap,pvb
+CHORO,16,Cuidado colega,4,Aaapap,uv
+CHORO,16,Cuidado colega,5,sApaAa,uv
+CHORO,16,Cuidado colega,6,PppPAaPpSaApaaPpaAp,uvvvvb
+CHORO,16,Cuidado colega,7,AAAPAAppaaaaa,uvvq
+CHORO,16,Cuidado colega,8,PPApppAsAsAA,pvvq
+CHORO,16,Cuidado colega,9,PAApaaA,uvb
+CHORO,16,Cuidado colega,10,sSsSsSs,vv
+CHORO,16,Cuidado colega,11,Saaaaapp,vvb
+CHORO,16,Cuidado colega,12,sSpsSsS,uvb
+CHORO,16,Cuidado colega,13,sSsSsSs,vv
+CHORO,16,Cuidado colega,14,SsSsSsSs,vvb
+CHORO,16,Cuidado colega,15,sSsSsSs,uvb
+CHORO,16,Cuidado colega,16,sSsSsSs,vv
+CHORO,16,Cuidado colega,17,Saaaaapp,vvb
+CHORO,16,Cuidado colega,18,sSpsSsa,uvb
+CHORO,16,Cuidado colega,19,SsSsSsS,uvb
+CHORO,16,Cuidado colega,20,PPA,ub
+CHORO,16,Cuidado colega,21,psPPAaaap,gvvb
+CHORO,16,Cuidado colega,22,AAspAAp,uvb
+CHORO,16,Cuidado colega,23,sPPPPPp,tvb
+CHORO,16,Cuidado colega,24,AAAAPAp,uvb
+CHORO,16,Cuidado colega,25,SspSsSs,uvb
+CHORO,16,Cuidado colega,26,APApApp,uvb
+CHORO,16,Cuidado colega,27,aaAAAp,pvb
+CHORO,16,Cuidado colega,28,AAAAAApaaaSaaaA,uvvvb
+CHORO,16,Cuidado colega,29,AAPsAAp,uvb
+CHORO,16,Cuidado colega,30,AApsAAusAAp,uvvb
+CHORO,16,Cuidado colega,31,usSsSsSsA,uvnb
+CHORO,16,Cuidado colega,32,AppsPPP,uvb
+CHORO,16,Cuidado colega,33,apapapS,uvb
+CHORO,16,Cuidado colega,34,ppAap,evb
+CHORO,16,Cuidado colega,35,aSsAAAs,uvb
+CHORO,17,Descendo a serra,1,PPPAApppppp,uvvb
+CHORO,17,Descendo a serra,2,Apppppp,uvb
+CHORO,17,Descendo a serra,3,AppppppuS,uvnb
+CHORO,17,Descendo a serra,4,PAApaaup,uvh
+CHORO,17,Descendo a serra,5,AAAaaAppaaAAaApAap,pvvvrj
+CHORO,17,Descendo a serra,6,Apppppp,uvb
+CHORO,17,Descendo a serra,7,Apppppp,uvb
+CHORO,17,Descendo a serra,8,AppppppuS,uvnb
+CHORO,17,Descendo a serra,9,PAApaaup,uvh
+CHORO,17,Descendo a serra,10,AAAppsPPPApaaA,pvvvb
+CHORO,17,Descendo a serra,11,PPPpppppaaSp,uvvl
+CHORO,17,Descendo a serra,12,PAApppppppSp,uvvl
+CHORO,17,Descendo a serra,13,PPPppppPA,uvq
+CHORO,17,Descendo a serra,14,asSasSasSasSas,uvvv
+CHORO,17,Descendo a serra,15,paapaaa,vv
+CHORO,17,Descendo a serra,16,pppppaaSp,vvl
+CHORO,17,Descendo a serra,17,pppaPPPPPAp,nvvl
+CHORO,17,Descendo a serra,18,Apa,ub
+CHORO,17,Descendo a serra,19,SpApApppppppppPPPPPPP,gvvvvvb
+CHORO,17,Descendo a serra,20,PppPSaAps,gvjr
+CHORO,17,Descendo a serra,21,PPAppPAPpp,uvre
+CHORO,17,Descendo a serra,22,ppApppppppAsAA,uvvv
+CHORO,17,Descendo a serra,23,ppApppppppA,uvvb
+CHORO,17,Descendo a serra,24,PppPSaApp,gvlr
+CHORO,17,Descendo a serra,25,ppaApaapPPPPPP,nvvvb
+CHORO,17,Descendo a serra,26,sAsAsAsAASAA,nvvq
+CHORO,17,Descendo a serra,27,ApaApaApAappAaa,uvvvb
+CHORO,18,Choro de gafieira,1,AaaaAs,nlbl
+CHORO,18,Choro de gafieira,2,AaaaAs,nlbl
+CHORO,18,Choro de gafieira,3,PPPuAppa,ujln
+CHORO,18,Choro de gafieira,4,ppPppppp,nvr
+CHORO,18,Choro de gafieira,5,SPpppPPPA,nurn
+CHORO,18,Choro de gafieira,6,pppPpppPPPAap,uvrnn
+CHORO,18,Choro de gafieira,7,PPPpppaa,uvh
+CHORO,18,Choro de gafieira,8,pppapa,pvb
+CHORO,18,Choro de gafieira,9,PAAuAp,ujl
+CHORO,18,Choro de gafieira,10,Papaap,jjr
+CHORO,18,Choro de gafieira,11,ApsAAps,ejtn
+CHORO,18,Choro de gafieira,12,PaaaAs,nlbl
+CHORO,18,Choro de gafieira,13,AaaaAs,nlbl
+CHORO,18,Choro de gafieira,14,AaaaAs,nlbl
+CHORO,18,Choro de gafieira,15,PPPpaAp,jtne
+CHORO,18,Choro de gafieira,16,AAAApppp,vtn
+CHORO,18,Choro de gafieira,17,PPPpPPPAA,uvjb
+CHORO,18,Choro de gafieira,18,aaAaaAaapaApp,pttjre
+CHORO,18,Choro de gafieira,19,PPPPsPPPP,vtq
+CHORO,18,Choro de gafieira,20,APPPPsPPPP,evtq
+CHORO,18,Choro de gafieira,21,pPAspPA,ulq
+CHORO,18,Choro de gafieira,22,PpAsSsSpApp,ujjjr
+CHORO,18,Choro de gafieira,23,AaaaAs,nlbl
+CHORO,18,Choro de gafieira,24,AaaaAs,nlbl
+CHORO,18,Choro de gafieira,25,AaaaAs,nlbl
+CHORO,18,Choro de gafieira,26,AaapAs,nlbl
+CHORO,19,Desprezado,1,AAuuup,nrbb
+CHORO,19,Desprezado,2,AAuuup,nrbb
+CHORO,19,Desprezado,3,ASpS,njb
+CHORO,19,Desprezado,4,aaappSpp,gvrb
+CHORO,19,Desprezado,5,Spp,rb
+CHORO,19,Desprezado,6,AAuuupp,nrbbb
+CHORO,19,Desprezado,7,PPPAppp,url
+CHORO,19,Desprezado,8,PPAAAppp,nssb
+CHORO,19,Desprezado,9,ApppspPSppp,gvvjb
+CHORO,19,Desprezado,10,Paaaaa,uv
+CHORO,19,Desprezado,11,Paapaa,uv
+CHORO,19,Desprezado,12,PaaaapSppAp,uvvb
+CHORO,19,Desprezado,13,PPPAPPPpppppppp,uvvvb
+CHORO,19,Desprezado,14,paApp,gvb
+CHORO,19,Desprezado,15,SpApAp,uv
+CHORO,19,Desprezado,16,Paaaaa,uv
+CHORO,19,Desprezado,17,Paaaaa,uv
+CHORO,19,Desprezado,18,PaaaaaSppAp,uvvb
+CHORO,19,Desprezado,19,AAAAAAap,vvb
+CHORO,19,Desprezado,20,aaaaAA,uv
+CHORO,19,Desprezado,21,aApASps,uvb
+CHORO,19,Desprezado,22,PPPPPppp,gvbob
+CHORO,19,Desprezado,23,pPPPA,ejjb
+CHORO,19,Desprezado,24,AAApaA,urb
+CHORO,19,Desprezado,25,ppappAAAApp,gvvlb
+CHORO,19,Desprezado,26,ppp,bob
+CHORO,19,Desprezado,27,ppppA,ejjb
+CHORO,19,Desprezado,28,PPPPsAAppp,bobvbbb
+CHORO,20,Destino da rosa,1,PSupPPu,bbbaabbbbab
+CHORO,20,Destino da rosa,2,PSPApp,bbbaabbeb
+CHORO,20,Destino da rosa,3,PPPpap,bbbababbb
+CHORO,20,Destino da rosa,4,PPPpPs,bbbababbb
+CHORO,20,Destino da rosa,5,SupPPu,bbaabbbbab
+CHORO,20,Destino da rosa,6,upApp,bbabbbb
+CHORO,20,Destino da rosa,7,pPPpPpp,bbbbbbbb
+CHORO,20,Destino da rosa,8,AsSua,bbbaababb
+CHORO,20,Destino da rosa,9,PPpPp,bbaabbbb
+CHORO,20,Destino da rosa,10,ApPpPp,bbbaabbbb
+CHORO,20,Destino da rosa,11,PPAaAp,bbbaabbbb
+CHORO,20,Destino da rosa,12,AAaAp,bbaabbbb
+CHORO,20,Destino da rosa,13,ApPpPp,bbbaabbbb
+CHORO,20,Destino da rosa,14,AaPpPp,bbbaabbbb
+CHORO,20,Destino da rosa,15,PPpaApps,bbbabbaabbbb
+CHORO,20,Destino da rosa,16,PAPpp,bbaabbbb
+CHORO,21,Devagar e sempre,1,uuppPPpaa,bluv
+CHORO,21,Devagar e sempre,2,uuppPPpaa,bluv
+CHORO,21,Devagar e sempre,3,uupAPPaaaApSaaapap,bluvvvb
+CHORO,21,Devagar e sempre,4,paApaaSuuppPPpaa,uvbluv
+CHORO,21,Devagar e sempre,5,uuppPPpaa,bluv
+CHORO,21,Devagar e sempre,6,uusApaaappAAppPApp,bluvvvb
+CHORO,21,Devagar e sempre,7,uPppPPppPSppappPaAp,bluvvvl
+CHORO,21,Devagar e sempre,8,upsPPPPaAp,evvl
+CHORO,21,Devagar e sempre,9,pSaaaaaa,evv
+CHORO,21,Devagar e sempre,10,paaapaAuPppPPppPSppappPaAp,uvbluvvvl
+CHORO,21,Devagar e sempre,11,PppsPP,pvb
+CHORO,21,Devagar e sempre,12,PppsPP,pvb
+CHORO,21,Devagar e sempre,13,upusSps,gvr
+CHORO,21,Devagar e sempre,14,SpspAAAp,jjvb
+CHORO,21,Devagar e sempre,15,SpspAAAp,jjvb
+CHORO,21,Devagar e sempre,16,ppApuAPPaaaApSaaapap,jjvvvvb
+CHORO,21,Devagar e sempre,17,uuuppSua,ejjjbb
+CHORO,21,Devagar e sempre,18,ppSua,jjbb
+CHORO,21,Devagar e sempre,19,pPPPsAp,gutc
+CHORO,21,Devagar e sempre,20,pppaaSpaaA,pvbub
+CHORO,22,Diabolica,1,uApsAAApp,ulvb
+CHORO,22,Diabolica,2,uApsAAAAPPs,uvvb
+CHORO,22,Diabolica,3,pppaappAAAu,uvvb
+CHORO,22,Diabolica,4,uppAAAppAap,uvvb
+CHORO,22,Diabolica,5,auApsAAApp,vlvb
+CHORO,22,Diabolica,6,upupAAAAppp,uvvb
+CHORO,22,Diabolica,7,uuuaaPPPPPppSppaappSpap,uvvzzb
+CHORO,22,Diabolica,8,ApApp,gvb
+CHORO,22,Diabolica,9,pppApPppp,urub
+CHORO,22,Diabolica,10,aAaApppPp,uvr
+CHORO,22,Diabolica,11,pPpPp,ur
+CHORO,22,Diabolica,12,uapAa,ur
+CHORO,22,Diabolica,13,pppAa,ur
+CHORO,22,Diabolica,14,aaPAa,ur
+CHORO,22,Diabolica,15,app,ub
+CHORO,22,Diabolica,16,PPPApppAp,uvr
+CHORO,22,Diabolica,17,pppAaAaApppPp,uvvr
+CHORO,22,Diabolica,18,PpPpPp,urb
+CHORO,22,Diabolica,19,uapAa,ur
+CHORO,22,Diabolica,20,pppAa,ur
+CHORO,22,Diabolica,21,aasAS,ur
+CHORO,22,Diabolica,22,paP,ub
+CHORO,22,Diabolica,23,PPP,ub
+CHORO,22,Diabolica,24,aaapSp,pvb
+CHORO,22,Diabolica,25,aaSppp,pvb
+CHORO,22,Diabolica,26,AAAAAA,pvb
+CHORO,22,Diabolica,27,aaaaaa,pvb
+CHORO,22,Diabolica,28,APAAAA,pvb
+CHORO,22,Diabolica,29,ppApsA,pvb
+CHORO,22,Diabolica,30,paSpppSPapSPPP,pvvvb
+CHORO,22,Diabolica,31,aaapSp,pvb
+CHORO,22,Diabolica,32,aaSppA,pvb
+CHORO,22,Diabolica,33,aaaaaS,pvb
+CHORO,22,Diabolica,34,aaaaaS,pvb
+CHORO,22,Diabolica,35,aappSp,pvb
+CHORO,22,Diabolica,36,SpaaaS,pvb
+CHORO,22,Diabolica,37,pPSpsP,pvb
+CHORO,23,Dininha,1,AaSsSpp,ebaebaebabb
+CHORO,23,Dininha,2,APPaapPAAp,bbbbbbbejb
+CHORO,23,Dininha,3,PPPppp,bbbbbbb
+CHORO,23,Dininha,4,PPPPPu,bbbbbbb
+CHORO,23,Dininha,5,paaapPA,ejjjb
+CHORO,23,Dininha,6,SsSpp,ebaebabb
+CHORO,23,Dininha,7,SpuppAp,bbbbbbbaab
+CHORO,23,Dininha,8,SuuppAp,bbbbbbbab
+CHORO,23,Dininha,9,APPaap,jjjb
+CHORO,23,Dininha,10,AApA,ejbb
+CHORO,23,Dininha,11,Apaaa,jbbbb
+CHORO,23,Dininha,12,uuppu,bbbbbb
+CHORO,23,Dininha,13,Ppppppap,jjjjb
+CHORO,23,Dininha,14,uuppup,bbbbbbab
+CHORO,23,Dininha,15,Pppppp,jjjb
+CHORO,23,Dininha,16,PPppPauu,bbbbbbbeb
+CHORO,23,Dininha,17,aauSaaS,ebbebbeb
+CHORO,23,Dininha,18,PPppppAupupPaupupp,jjjjjjjjjb
+CHORO,23,Dininha,19,PPapppAupupuppPPps,jjjjjjjjjb
+CHORO,23,Dininha,20,PPppppuPPppSaPpa,jjjbbbbbbbbbbb
+CHORO,23,Dininha,21,PAAp,ebaababb
+CHORO,23,Dininha,22,aaaaa,ejjb
+CHORO,24,Domino,1,ApppsPpSp,vvj
+CHORO,24,Domino,2,PAAupppppPAap,vvvbb
+CHORO,24,Domino,3,PppPAAup,uvj
+CHORO,24,Domino,4,SaSpPPAppaaaAApaPApp,vvvvjjb
+CHORO,24,Domino,5,PPPPaSaApaSp,vvtj
+CHORO,24,Domino,6,PPPppSaApsASp,vvvj
+CHORO,24,Domino,7,ppaaAPaApAPP,vvvb
+CHORO,24,Domino,8,aaAsApAaaSA,evvjb
+CHORO,24,Domino,9,paApaApaaS,vuv
+CHORO,24,Domino,10,aSSaaSpPApaaS,uvuv
+CHORO,24,Domino,11,AApsAPaAApaaS,uvuv
+CHORO,24,Domino,12,pppspPSpaaAPpP,uvvv
+CHORO,24,Domino,13,PPPPpaSppaSpaA,vvuv
+CHORO,24,Domino,14,PPPaaSaaaSapaA,uvvv
+CHORO,24,Domino,15,PAuaaSpPPPaaS,uvuv
+CHORO,24,Domino,16,AApppPPApppaA,uvvjb
+CHORO,24,Domino,17,aApaAp,vu
+CHORO,24,Domino,18,PPPAAAAaApaAp,uvvu
+CHORO,24,Domino,19,PPppPpSaapp,uvvb
+CHORO,24,Domino,20,ppsAA,gvb
+CHORO,24,Domino,21,uppaaPPPApAa,gvvv
+CHORO,24,Domino,22,ppSaApaPP,uvu
+CHORO,24,Domino,23,AAAAAApaAaPAa,uvtv
+CHORO,24,Domino,24,AapaaPPaAA,uvv
+CHORO,24,Domino,25,ppsPPPPpupAApppPPaA,nuvvvjb
+CHORO,25,Ele e eu,1,p,eb
+CHORO,25,Ele e eu,2,p,eb
+CHORO,25,Ele e eu,3,PaApSpupSaApsAp,uvvvb
+CHORO,25,Ele e eu,4,p,eb
+CHORO,25,Ele e eu,5,p,eb
+CHORO,25,Ele e eu,6,PPpsAApaaaA,uvvb
+CHORO,25,Ele e eu,7,paAp,tj
+CHORO,25,Ele e eu,8,paAp,tj
+CHORO,25,Ele e eu,9,paAp,tj
+CHORO,25,Ele e eu,10,paAp,tj
+CHORO,25,Ele e eu,11,PPPP,vb
+CHORO,25,Ele e eu,12,a,eb
+CHORO,25,Ele e eu,13,PaApSpupaPa,uvvb
+CHORO,25,Ele e eu,14,psPAAApaAppP,evvtb
+CHORO,25,Ele e eu,15,usAAAApaAppP,evvtb
+CHORO,25,Ele e eu,16,usAAAApaAppP,evvtb
+CHORO,25,Ele e eu,17,pSaaaaAPPuaA,evvtb
+CHORO,25,Ele e eu,18,uapP,etb
+CHORO,25,Ele e eu,19,uspP,etb
+CHORO,25,Ele e eu,20,usPPP,evb
+CHORO,25,Ele e eu,21,uspP,etb
+CHORO,25,Ele e eu,22,usAAAAApsAApAp,etvvjb
+CHORO,25,Ele e eu,23,pppP,etb
+CHORO,25,Ele e eu,24,pppP,etb
+CHORO,25,Ele e eu,25,pppP,etb
+CHORO,25,Ele e eu,26,papP,etb
+CHORO,25,Ele e eu,27,ppPpaaappaAASp,evvvj
+CHORO,25,Ele e eu,28,pAap,tj
+CHORO,25,Ele e eu,29,up,beb
+CHORO,25,Ele e eu,30,pup,ebeb
+CHORO,25,Ele e eu,31,pupsAAppaaS,ebevvb
+CHORO,25,Ele e eu,32,aApAap,pvb
+CHORO,26,E isso mesmo,1,PPP,rb
+CHORO,26,E isso mesmo,2,uppPASp,blvb
+CHORO,26,E isso mesmo,3,sPAAp,gvb
+CHORO,26,E isso mesmo,4,pApap,gvb
+CHORO,26,E isso mesmo,5,PPP,ub
+CHORO,26,E isso mesmo,6,AAASpppppPAappaPP,gvvvvb
+CHORO,26,E isso mesmo,7,Pu,bbb
+CHORO,26,E isso mesmo,8,pPASp,gvb
+CHORO,26,E isso mesmo,9,ppppSpppsPP,gvbevb
+CHORO,26,E isso mesmo,10,ppsAA,evb
+CHORO,26,E isso mesmo,11,ppAappp,gvjb
+CHORO,26,E isso mesmo,12,PAPPpPPppsASp,plvvl
+CHORO,26,E isso mesmo,13,pPAAAppppAp,uvvb
+CHORO,26,E isso mesmo,14,paPPPppA,lvq
+CHORO,26,E isso mesmo,15,pppAAApp,uvj
+CHORO,26,E isso mesmo,16,AAApp,vj
+CHORO,26,E isso mesmo,17,psAApSaAp,vvl
+CHORO,26,E isso mesmo,18,pppAAApp,uvj
+CHORO,26,E isso mesmo,19,psPSp,vj
+CHORO,26,E isso mesmo,20,pAsPPP,tub
+CHORO,26,E isso mesmo,21,aaAPPsAAppASps,pvvvb
+CHORO,26,E isso mesmo,22,PPPpppppupaAS,ulvvb
+CHORO,26,E isso mesmo,23,AAAPPPApsAp,uvvb
+CHORO,26,E isso mesmo,24,AAAppppAp,urub
+CHORO,26,E isso mesmo,25,PPppaapPAApp,uvvl
+CHORO,26,E isso mesmo,26,PPPpsPApp,ubuq
+CHORO,26,E isso mesmo,27,AAAPPPAp,uvl
+CHORO,26,E isso mesmo,28,AAAAAp,lvb
+CHORO,26,E isso mesmo,29,ppppApSppsApp,gvvvb
+CHORO,27,Fonte abandonada,1,PPPpApA,ejjjb
+CHORO,27,Fonte abandonada,2,Ap,jb
+CHORO,27,Fonte abandonada,3,pP,jb
+CHORO,27,Fonte abandonada,4,AAApApA,ejjjb
+CHORO,27,Fonte abandonada,5,pP,jb
+CHORO,27,Fonte abandonada,6,pP,jb
+CHORO,27,Fonte abandonada,7,Pppppup,jjjbb
+CHORO,27,Fonte abandonada,8,PpS,ejb
+CHORO,27,Fonte abandonada,9,pP,jb
+CHORO,27,Fonte abandonada,10,pP,jb
+CHORO,27,Fonte abandonada,11,pA,jb
+CHORO,27,Fonte abandonada,12,pp,jb
+CHORO,27,Fonte abandonada,13,pppaSpp,jbbbbbb
+CHORO,27,Fonte abandonada,14,Sp,jb
+CHORO,27,Fonte abandonada,15,AAA,ejb
+CHORO,27,Fonte abandonada,16,pap,ejb
+CHORO,27,Fonte abandonada,17,sAAP,bejb
+CHORO,27,Fonte abandonada,18,aaA,bbaaaaeb
+CHORO,28,Gargalhada,1,APPA,bbjb
+CHORO,28,Gargalhada,2,PpppPaap,jssb
+CHORO,28,Gargalhada,3,APPA,bbjb
+CHORO,28,Gargalhada,4,PpppPapa,jssb
+CHORO,28,Gargalhada,5,pAApApApApaaaAAAp,bjlvvvb
+CHORO,28,Gargalhada,6,PPPPPPPpApaaap,elvvv
+CHORO,28,Gargalhada,7,AAA,bjb
+CHORO,28,Gargalhada,8,ppSpaApaap,jjlvb
+CHORO,28,Gargalhada,9,PPPPPApPA,uvbj
+CHORO,28,Gargalhada,10,PpppPaaa,jssb
+CHORO,28,Gargalhada,11,ppSppppppppppppppp,jjlvvvb
+CHORO,28,Gargalhada,12,ppSppppppppppppppp,jjlvvvb
+CHORO,28,Gargalhada,13,PpppPaaa,jssb
+CHORO,28,Gargalhada,14,ppSppppppppppppppp,jjlvvvb
+CHORO,28,Gargalhada,15,PpppPaaa,jssb
+CHORO,28,Gargalhada,16,sAAsAAaAAsASsAAsA,ssssss
+CHORO,28,Gargalhada,17,SASaApAAsSA,ssss
+CHORO,28,Gargalhada,18,SPsAAsAApApa,ssssb
+CHORO,28,Gargalhada,19,aaSaaSaaSaaSsaSaaSaaSaa,ssssssss
+CHORO,28,Gargalhada,20,SAsAAsSPaAPaAAsSsp,ssssssb
+CHORO,28,Gargalhada,21,aaSaaSaaSaaSsaSaaSaaSaa,ssssssss
+CHORO,28,Gargalhada,22,aaSsaSaaAsP,ssss
+CHORO,28,Gargalhada,23,aaSsaSsa,sss
+CHORO,28,Gargalhada,24,saSsaSsaSsASsAAaA,sssssbbb
+CHORO,29,Homenagem a Flor Margarida,1,pppppppppPSp,ejjjjjj
+CHORO,29,Homenagem a Flor Margarida,2,ppppp,ejbabab
+CHORO,29,Homenagem a Flor Margarida,3,AAsuAAApppAa,ejjjjjj
+CHORO,29,Homenagem a Flor Margarida,4,APPppPSaapp,ejjjjjb
+CHORO,29,Homenagem a Flor Margarida,5,ApaaaASppp,ejjjjj
+CHORO,29,Homenagem a Flor Margarida,6,AAspaaApApa,ejjjjjb
+CHORO,29,Homenagem a Flor Margarida,7,AAApaaaAAPpp,ejjjjjj
+CHORO,29,Homenagem a Flor Margarida,8,APAapaaASppp,ejjjjjj
+CHORO,29,Homenagem a Flor Margarida,9,uApaaaAAPPp,jjjjjj
+CHORO,29,Homenagem a Flor Margarida,10,uPpupuuSaapp,jjjjkdj
+CHORO,29,Homenagem a Flor Margarida,11,PpuSaapSaapp,ejjjjjj
+CHORO,29,Homenagem a Flor Margarida,12,PsPpSPpaaA,ejjejjb
+CHORO,29,Homenagem a Flor Margarida,13,pppppppppPSp,ejjjjjj
+CHORO,29,Homenagem a Flor Margarida,14,pppppPAsApup,ejjjjjj
+CHORO,30,Ingenuo,1,PPPpppppp,bnrrb
+CHORO,30,Ingenuo,2,APAAp,gvb
+CHORO,30,Ingenuo,3,PPPpppppp,bnrrb
+CHORO,30,Ingenuo,4,AAAAp,gvb
+CHORO,30,Ingenuo,5,AuuAuAA,errb
+CHORO,30,Ingenuo,6,AAAAApaaAPP,gvrub
+CHORO,30,Ingenuo,7,ppPPApaapPAAAapp,nrvrrl
+CHORO,30,Ingenuo,8,pp,nb
+CHORO,30,Ingenuo,9,PPPppppppSp,bnrrbbb
+CHORO,30,Ingenuo,10,PAAaaPpppSp,bnrrbbb
+CHORO,30,Ingenuo,11,AAApapp,vbnb
+CHORO,30,Ingenuo,12,PApaaAPP,nrrb
+CHORO,30,Ingenuo,13,aApaapPS,nrrb
+CHORO,30,Ingenuo,14,Aaa,rb
+CHORO,30,Ingenuo,15,AAAAu,nrb
+CHORO,30,Ingenuo,16,APAAA,nrb
+CHORO,30,Ingenuo,17,AAAAA,nrb
+CHORO,30,Ingenuo,18,PppppPaaa,vnrb
+CHORO,30,Ingenuo,19,AAAAA,nrb
+CHORO,30,Ingenuo,20,Aappaaapa,vnrb
+CHORO,30,Ingenuo,21,PPAppaaaS,vnrb
+CHORO,30,Ingenuo,22,AappSaapp,vnub
+CHORO,30,Ingenuo,23,PPppAa,nrbb
+CHORO,30,Ingenuo,24,PPppAa,nrbb
+CHORO,30,Ingenuo,25,PPppAa,nrbb
+CHORO,30,Ingenuo,26,sAAAAp,rrb
+CHORO,30,Ingenuo,27,pPAPPP,bnbnb
+CHORO,30,Ingenuo,28,PAaAa,nrb
+CHORO,30,Ingenuo,29,aAppPApp,nrrb
+CHORO,31,Generoso,1,SppP,vb
+CHORO,31,Generoso,2,AAPAAPp,uvb
+CHORO,31,Generoso,3,AAPAAPpaaaa,uvvb
+CHORO,31,Generoso,4,SppApaaa,buvb
+CHORO,31,Generoso,5,Supaa,ru
+CHORO,31,Generoso,6,pPpppp,rv
+CHORO,31,Generoso,7,SppP,vb
+CHORO,31,Generoso,8,AAPAAPp,uvb
+CHORO,31,Generoso,9,AAPAAPpaaaa,uvvb
+CHORO,31,Generoso,10,SppApaaa,buvb
+CHORO,31,Generoso,11,PAApppPSpu,buvt
+CHORO,31,Generoso,12,aauppaA,ujjb
+CHORO,31,Generoso,13,SppA,bub
+CHORO,31,Generoso,14,AAPAAPp,uvb
+CHORO,31,Generoso,15,AAPAAPpaaaa,uvvb
+CHORO,31,Generoso,16,SppApaaa,buvb
+CHORO,31,Generoso,17,Supaa,ru
+CHORO,31,Generoso,18,pPpppp,rv
+CHORO,31,Generoso,19,SppA,bub
+CHORO,31,Generoso,20,AAPAAPp,uvb
+CHORO,31,Generoso,21,AAPAAPpaaaa,uvvb
+CHORO,31,Generoso,22,PAApppPSpu,buvt
+CHORO,31,Generoso,23,aauppaA,ujjb
+CHORO,31,Generoso,24,uuPPpapppp,nmrv
+CHORO,31,Generoso,25,SuuuPp,rnl
+CHORO,31,Generoso,26,AAPPaaaAp,vvl
+CHORO,31,Generoso,27,SupppaSpp,rnvb
+CHORO,31,Generoso,28,uuPPpappppp,nmrvb
+CHORO,31,Generoso,29,uuuPp,nnl
+CHORO,31,Generoso,30,AAPPaaaAp,vvl
+CHORO,31,Generoso,31,Supupapaa,rnvb
+CHORO,31,Generoso,32,PPPA,vb
+CHORO,31,Generoso,33,AAAAAAp,uvb
+CHORO,31,Generoso,34,PAAAPApppaa,uvvb
+CHORO,31,Generoso,35,PPPApaaa,buvb
+CHORO,31,Generoso,36,APPPPPPaPPPPPPP,vvvv
+CHORO,31,Generoso,37,PPPA,vb
+CHORO,31,Generoso,38,AAAAAAp,uvb
+CHORO,31,Generoso,39,PAAAPApppaa,uvvb
+CHORO,31,Generoso,40,PAApppPAaPP,uvvb
+CHORO,31,Generoso,41,SuusSusaA,uvjb
+CHORO,32,Joaquim virou padre,1,AAApaaa,rbrb
+CHORO,32,Joaquim virou padre,2,AAApaaa,rbrb
+CHORO,32,Joaquim virou padre,3,AAApaaaSpPppaPPApapp,rbrrrrrj
+CHORO,32,Joaquim virou padre,4,AAApaaa,rbrb
+CHORO,32,Joaquim virou padre,5,AAApaaa,rbrb
+CHORO,32,Joaquim virou padre,6,AAApaaa,rbrb
+CHORO,32,Joaquim virou padre,7,PPPaaA,rrb
+CHORO,32,Joaquim virou padre,8,sAApPPsPA,rrrb
+CHORO,32,Joaquim virou padre,9,pppppAppP,rrrb
+CHORO,32,Joaquim virou padre,10,sAA,rb
+CHORO,32,Joaquim virou padre,11,aAAuPPppaPPPsPP,rrrrrb
+CHORO,32,Joaquim virou padre,12,sAAPsAA,rbrb
+CHORO,32,Joaquim virou padre,13,sAAPaAA,rbrb
+CHORO,32,Joaquim virou padre,14,sAAa,vb
+CHORO,32,Joaquim virou padre,15,aAAa,vb
+CHORO,32,Joaquim virou padre,16,PPPaaA,rrb
+CHORO,32,Joaquim virou padre,17,sAAusAA,rbrb
+CHORO,32,Joaquim virou padre,18,pppppSpaA,rrrb
+CHORO,32,Joaquim virou padre,19,sAApsAA,rbrb
+CHORO,32,Joaquim virou padre,20,PPPPPPappPPPsAA,rrrrrb
+CHORO,32,Joaquim virou padre,21,sAApsAA,rbrb
+CHORO,32,Joaquim virou padre,22,sAASsAA,rbrb
+CHORO,32,Joaquim virou padre,23,sAAsPPPaaAu,rbrrbb
+CHORO,33,Lamentos,1,pp,ebab
+CHORO,33,Lamentos,2,Sp,ebab
+CHORO,33,Lamentos,3,pPPAp,ebbbn
+CHORO,33,Lamentos,4,ppA,nn
+CHORO,33,Lamentos,5,ApA,nn
+CHORO,33,Lamentos,6,paAAa,nnn
+CHORO,33,Lamentos,7,Aa,nc
+CHORO,33,Lamentos,8,paApppppA,gnrrb
+CHORO,33,Lamentos,9,PPPPA,nrb
+CHORO,33,Lamentos,10,ppu,nn
+CHORO,33,Lamentos,11,sAAaApAp,grllb
+CHORO,33,Lamentos,12,PPPpppPPPpppPPPpppPPPpppPP,pvvvvvvb
+CHORO,33,Lamentos,13,PPPpppPPPpppPPPpppPPPpppPP,pvvvvvvb
+CHORO,33,Lamentos,14,pPAAA,nv
+CHORO,33,Lamentos,15,aAp,nbc
+CHORO,33,Lamentos,16,aPPPPP,bnbnb
+CHORO,33,Lamentos,17,pppsA,geleb
+CHORO,33,Lamentos,18,PPPpppPPPpppPPPpppPPPpppPP,pvvvvvvb
+CHORO,33,Lamentos,19,pPAAA,nv
+CHORO,33,Lamentos,20,aAp,nbc
+CHORO,33,Lamentos,21,AApppAsSpsSp,rvnrb
+CHORO,33,Lamentos,22,Pppp,pjb
+CHORO,33,Lamentos,23,PpPP,pjb
+CHORO,33,Lamentos,24,aaAAApsAAppppA,pvvvb
+CHORO,33,Lamentos,25,aaaa,lnb
+CHORO,34,Minha vez,1,aaaaAApAaapp,vvvb
+CHORO,34,Minha vez,2,PAppaapPAApp,uvvh
+CHORO,34,Minha vez,3,PPPPPPPaaaPPPp,pvvvb
+CHORO,34,Minha vez,4,aAaAaAaPaAa,uvvb
+CHORO,34,Minha vez,5,Pappapapppp,uvvb
+CHORO,34,Minha vez,6,PPPPPPpA,uvh
+CHORO,34,Minha vez,7,aapaS,uq
+CHORO,34,Minha vez,8,psApApApA,uvq
+CHORO,34,Minha vez,9,paaaPaAA,evtb
+CHORO,34,Minha vez,10,PA,pb
+CHORO,34,Minha vez,11,AAppPAp,pbjjb
+CHORO,34,Minha vez,12,pApaPApaApsApp,pvvvb
+CHORO,34,Minha vez,13,Ppppp,evb
+CHORO,34,Minha vez,14,uuu,ejb
+CHORO,34,Minha vez,15,Apppp,evb
+CHORO,34,Minha vez,16,uPpaAssPP,ejttb
+CHORO,34,Minha vez,17,AssPPSAsAAAa,pttvb
+CHORO,34,Minha vez,18,aaAAAp,pvb
+CHORO,34,Minha vez,19,PPPpAAAp,gpvh
+CHORO,34,Minha vez,20,PPpAAAp,pvh
+CHORO,34,Minha vez,21,PPpAAAp,pvh
+CHORO,34,Minha vez,22,PPpAAAp,pvh
+CHORO,34,Minha vez,23,PPpAAAp,pvh
+CHORO,34,Minha vez,24,pApApApApPpApA,pvvvb
+CHORO,34,Minha vez,25,apaaaA,pvb
+CHORO,34,Minha vez,26,PPPPPP,pvb
+CHORO,34,Minha vez,27,AppAp,ptb
+CHORO,34,Minha vez,28,PPPPPPaAPaPP,pvttb
+CHORO,34,Minha vez,29,ppaapa,pvb
+CHORO,34,Minha vez,30,aAaA,pq
+CHORO,34,Minha vez,31,AaA,tb
+CHORO,34,Minha vez,32,PaAAAAp,essb
+CHORO,34,Minha vez,33,AAPAp,osb
+CHORO,34,Minha vez,34,aappP,lsb
+CHORO,34,Minha vez,35,pAaApaApaApaAp,ossssb
+CHORO,34,Minha vez,36,aA,pb
+CHORO,34,Minha vez,37,aAa,ub
+CHORO,34,Minha vez,38,aAAAPPpA,ssbbb
+CHORO,34,Minha vez,39,ppaaa,ss
+CHORO,34,Minha vez,40,PApsPApsP,vvh
+CHORO,34,Minha vez,41,psPApS,pvb
+CHORO,34,Minha vez,42,AAAAAp,ssb
+CHORO,34,Minha vez,43,Ap,ebab
+CHORO,34,Minha vez,44,AAAAAp,ssb
+CHORO,34,Minha vez,45,Ap,ebab
+CHORO,34,Minha vez,46,AAAAAp,ssb
+CHORO,34,Minha vez,47,AAAAAAu,pvj
+CHORO,34,Minha vez,48,ppAu,uj
+CHORO,34,Minha vez,49,aaaAAAppApa,uvvb
+CHORO,35,Naquele tempo,1,PaaSa,gvb
+CHORO,35,Naquele tempo,2,ppaSa,gvb
+CHORO,35,Naquele tempo,3,PaaSaaaSapaSa,gvvvb
+CHORO,35,Naquele tempo,4,Pppaa,gvb
+CHORO,35,Naquele tempo,5,AaAppAp,uvb
+CHORO,35,Naquele tempo,6,Pppaa,gvb
+CHORO,35,Naquele tempo,7,Apupupupup,uvv
+CHORO,35,Naquele tempo,8,aaSa,vb
+CHORO,35,Naquele tempo,9,apaSa,gvb
+CHORO,35,Naquele tempo,10,PaaSaaSapaSaa,gvvvb
+CHORO,35,Naquele tempo,11,Pppaa,gvb
+CHORO,35,Naquele tempo,12,AaAppPS,uvb
+CHORO,35,Naquele tempo,13,upaaSpaaAaA,gvvt
+CHORO,35,Naquele tempo,14,PPPApApaApaApa,uzz
+CHORO,35,Naquele tempo,15,ppPAAA,zb
+CHORO,35,Naquele tempo,16,usuAu,gvb
+CHORO,35,Naquele tempo,17,pauAu,gvb
+CHORO,35,Naquele tempo,18,uaSpu,gvb
+CHORO,35,Naquele tempo,19,AppPa,gvb
+CHORO,35,Naquele tempo,20,PPPsuSu,uvb
+CHORO,35,Naquele tempo,21,usu,gt
+CHORO,35,Naquele tempo,22,PPPApApaApaApa,uzz
+CHORO,35,Naquele tempo,23,ppPAAA,zb
+CHORO,35,Naquele tempo,24,pppap,gvb
+CHORO,35,Naquele tempo,25,pppPa,gvb
+CHORO,35,Naquele tempo,26,PpaaPP,pvb
+CHORO,35,Naquele tempo,27,uaaPP,gvb
+CHORO,35,Naquele tempo,28,usPPAppapSA,gvvt
+CHORO,35,Naquele tempo,29,ppp,ub
+CHORO,35,Naquele tempo,30,Pap,jj
+CHORO,35,Naquele tempo,31,AAAPppPppa,jjlvb
+CHORO,35,Naquele tempo,32,paSp,gv
+CHORO,35,Naquele tempo,33,SppsSp,uv
+CHORO,35,Naquele tempo,34,SppaAp,uv
+CHORO,35,Naquele tempo,35,AppaSp,uv
+CHORO,35,Naquele tempo,36,aPP,ub
+CHORO,35,Naquele tempo,37,Pap,jj
+CHORO,35,Naquele tempo,38,AAPPPAp,jjjbb
+CHORO,35,Naquele tempo,39,ppp,ejb
+CHORO,35,Naquele tempo,40,paAu,ejj
+CHORO,35,Naquele tempo,41,paA,et
+CHORO,36,Nao vou nessa,1,ppppPPPPAu,vvjb
+CHORO,36,Nao vou nessa,2,pppppAApApAaAp,gvvvh
+CHORO,36,Nao vou nessa,3,PPppppPPPPPPPP,pvvvb
+CHORO,36,Nao vou nessa,4,aaPAaaPAaaPaSpp,uvvvb
+CHORO,36,Nao vou nessa,5,PPpppppPPPPAu,uvvjb
+CHORO,36,Nao vou nessa,6,pppppAAPApppp,gvvvb
+CHORO,36,Nao vou nessa,7,APPApppAAApppPAp,uvvvh
+CHORO,36,Nao vou nessa,8,ppppppPPPPpaPa,pvvvb
+CHORO,36,Nao vou nessa,9,sAApAAAppppp,vvvb
+CHORO,36,Nao vou nessa,10,AAAppaApaAaPPPSpaaa,uvvvvb
+CHORO,36,Nao vou nessa,11,PPPAAAppaapPAAppp,uvvvjb
+CHORO,36,Nao vou nessa,12,pPAaup,ujbb
+CHORO,36,Nao vou nessa,13,AAAPPPp,uvb
+CHORO,36,Nao vou nessa,14,PpApaApaApppSp,gvvvh
+CHORO,36,Nao vou nessa,15,ppppppPPPPsP,pvvjb
+CHORO,37,Os 8 batutas,1,SsSsSs,tpp
+CHORO,37,Os 8 batutas,2,PPPpppP,urj
+CHORO,37,Os 8 batutas,3,u,ee
+CHORO,37,Os 8 batutas,4,pPSp,uj
+CHORO,37,Os 8 batutas,5,AAAp,uj
+CHORO,37,Os 8 batutas,6,PAApA,ut
+CHORO,37,Os 8 batutas,7,pppaaa,uv
+CHORO,37,Os 8 batutas,8,sSsSs,ppp
+CHORO,37,Os 8 batutas,9,PPPpppP,urj
+CHORO,37,Os 8 batutas,10,u,ee
+CHORO,37,Os 8 batutas,11,pPSpaaSpaaSpaPP,uvvvb
+CHORO,37,Os 8 batutas,12,AAsAaaAAAA,uvtb
+CHORO,37,Os 8 batutas,13,aPPApppP,rnv
+CHORO,37,Os 8 batutas,14,psSp,nr
+CHORO,37,Os 8 batutas,15,PApaaapaa,nvv
+CHORO,37,Os 8 batutas,16,PpApppPS,nnvb
+CHORO,37,Os 8 batutas,17,aaSppa,uv
+CHORO,37,Os 8 batutas,18,ppp,nn
+CHORO,37,Os 8 batutas,19,PPApppPS,nnvb
+CHORO,37,Os 8 batutas,20,PPPPP,nrb
+CHORO,37,Os 8 batutas,21,psSppp,nnr
+CHORO,37,Os 8 batutas,22,ApppaPaAApA,nrnvb
+CHORO,37,Os 8 batutas,23,uuu,bbbb
+CHORO,37,Os 8 batutas,24,aApAsSaa,rjrb
+CHORO,37,Os 8 batutas,25,PPPSp,uje
+CHORO,37,Os 8 batutas,26,Apaapa,uv
+CHORO,37,Os 8 batutas,27,u,ee
+CHORO,37,Os 8 batutas,28,aaaS,uj
+CHORO,37,Os 8 batutas,29,uuu,bbbb
+CHORO,37,Os 8 batutas,30,aApAA,rjb
+CHORO,37,Os 8 batutas,31,aupAap,lllb
+CHORO,37,Os 8 batutas,32,aAPPpppppPPPaaa,grvvrb
+CHORO,38,Oscarina,1,Spppppppppup,ebejjjjj
+CHORO,38,Oscarina,2,PPpAp,jjbb
+CHORO,38,Oscarina,3,SppppappppAp,ebejjjjj
+CHORO,38,Oscarina,4,PAsA,jjb
+CHORO,38,Oscarina,5,Spppp,ebjj
+CHORO,38,Oscarina,6,PPAuppPaaa,jjjjjb
+CHORO,38,Oscarina,7,upaaapa,bjjjb
+CHORO,38,Oscarina,8,upaaaaa,bjjjb
+CHORO,38,Oscarina,9,Sspppppppppup,jbejjjjj
+CHORO,38,Oscarina,10,PPpAp,jjbb
+CHORO,38,Oscarina,11,Sppppapppp,ebejjjj
+CHORO,38,Oscarina,12,ppaaa,jjj
+CHORO,38,Oscarina,13,PAAAaApp,jjjbeb
+CHORO,38,Oscarina,14,ApaaAp,ejjbab
+CHORO,38,Oscarina,15,PPPPPp,jjjb
+CHORO,38,Oscarina,16,ApaA,bbabbb
+CHORO,38,Oscarina,17,AAAAA,ejjb
+CHORO,38,Oscarina,18,Aas,baaabbb
+CHORO,38,Oscarina,19,Aaa,baaabbb
+CHORO,38,Oscarina,20,PApaaSp,bbjbbbaab
+CHORO,38,Oscarina,21,sSsSspp,gbgbgbabaab
+CHORO,38,Oscarina,22,sSsSspp,gbgbgbabaab
+CHORO,38,Oscarina,23,Aapaaapp,jjjjb
+CHORO,38,Oscarina,24,Aappps,bbjbbb
+CHORO,38,Oscarina,25,AaPPApaaSp,bbjbbjbaabb
+CHORO,38,Oscarina,26,usPP,bbbbb
+CHORO,38,Oscarina,27,ppApaaaSpp,bbjjjbabb
+CHORO,38,Oscarina,28,AAAAA,ejjb
+CHORO,38,Oscarina,29,pPAp,baababbaab
+CHORO,38,Oscarina,30,PPPPP,bbbbbb
+CHORO,38,Oscarina,31,pa,bbb
+CHORO,38,Oscarina,32,pa,bbb
+CHORO,38,Oscarina,33,ApaaaPPApAs,ejjbbbbbbb
+CHORO,38,Oscarina,34,AAAAA,ejjb
+CHORO,39,Pagao,1,APPppppppP,uvv
+CHORO,39,Pagao,2,ppppppP,vv
+CHORO,39,Pagao,3,pppppppA,vvb
+CHORO,39,Pagao,4,APPppAppAppa,uvvh
+CHORO,39,Pagao,5,ppaAppa,pvh
+CHORO,39,Pagao,6,ppaAppAAaaaaa,pvvv
+CHORO,39,Pagao,7,pppppP,uv
+CHORO,39,Pagao,8,ppppppP,vv
+CHORO,39,Pagao,9,pppppppP,vvb
+CHORO,39,Pagao,10,AAppppp,uvb
+CHORO,39,Pagao,11,PPPAPPPpppppppp,uvvvb
+CHORO,39,Pagao,12,usSus,mqb
+CHORO,39,Pagao,13,PPPSpps,ujt
+CHORO,39,Pagao,14,PSpp,uj
+CHORO,39,Pagao,15,pPSupp,vt
+CHORO,39,Pagao,16,PaApsAp,uvb
+CHORO,39,Pagao,17,ppp,et
+CHORO,39,Pagao,18,AAAAApuppaApaaSp,uvvvh
+CHORO,39,Pagao,19,pppppp,pvb
+CHORO,39,Pagao,20,pps,et
+CHORO,39,Pagao,21,PSpppp,utb
+CHORO,39,Pagao,22,pPPPPPAppAp,uvvb
+CHORO,39,Pagao,23,saPaaaS,uvb
+CHORO,39,Pagao,24,aApaApSppAApp,gvvvb
+CHORO,39,Pagao,25,aApsSpua,nrjl
+CHORO,39,Pagao,26,aApsSpua,nrjl
+CHORO,39,Pagao,27,ppaaaAAAp,nrrl
+CHORO,39,Pagao,28,Ppuppa,uv
+CHORO,39,Pagao,29,PPupaapSaApsSpua,uvrrjl
+CHORO,39,Pagao,30,ppaaaAAAp,nrrl
+CHORO,39,Pagao,31,ppppppppS,nrrl
+CHORO,39,Pagao,32,aaSppppPPaA,urrt
+CHORO,40,Parangole,1,aApapPppppp,nrrrb
+CHORO,40,Parangole,2,AAAppaPPpapp,urrrb
+CHORO,40,Parangole,3,aAppuaAAppp,nrrrb
+CHORO,40,Parangole,4,uuuuu,ur
+CHORO,40,Parangole,5,paPPPsAAApaA,nrvv
+CHORO,40,Parangole,6,sASpaPPp,uvh
+CHORO,40,Parangole,7,PAappPuPAPPP,pvrrb
+CHORO,40,Parangole,8,PaPaPa,uv
+CHORO,40,Parangole,9,AAAAAA,urb
+CHORO,40,Parangole,10,ASpsAApsASp,uvvb
+CHORO,40,Parangole,11,PPPPPpPAPPP,nrrrb
+CHORO,40,Parangole,12,suAusuA,glllb
+CHORO,40,Parangole,13,supupaAaaA,glvv
+CHORO,40,Parangole,14,aaSaaS,uv
+CHORO,40,Parangole,15,paAaaA,uv
+CHORO,40,Parangole,16,aaSaaS,uv
+CHORO,40,Parangole,17,PPpaApppppp,nrvu
+CHORO,40,Parangole,18,pPpPpPp,ulq
+CHORO,40,Parangole,19,pPpaPPpp,urs
+CHORO,40,Parangole,20,Ppapp,nsb
+CHORO,40,Parangole,21,Ppppa,nsb
+CHORO,40,Parangole,22,PPAAA,nrb
+CHORO,40,Parangole,23,AAppA,ur
+CHORO,40,Parangole,24,AAAp,nnb
+CHORO,40,Parangole,25,aPa,gnb
+CHORO,40,Parangole,26,aAppP,nrb
+CHORO,40,Parangole,27,SppsPPP,uvb
+CHORO,40,Parangole,28,pppppp,nllb
+CHORO,40,Parangole,29,Pspup,njbb
+CHORO,40,Parangole,30,paauAApsASp,vuvb
+CHORO,40,Parangole,31,pappAApsSsS,vuvb
+CHORO,40,Parangole,32,PPPpppp,ullb
+CHORO,40,Parangole,33,AppPAApsASp,uvvb
+CHORO,40,Parangole,34,AApaP,ulb
+CHORO,40,Parangole,35,Aapp,nlb
+CHORO,40,Parangole,36,Aapp,nlb
+CHORO,40,Parangole,37,Asupupp,njjj
+CHORO,40,Parangole,38,paPPPaa,nsbbb
+CHORO,41,Passa tempo,1,aaauAApA,ujln
+CHORO,41,Passa tempo,2,aaauAApA,ujln
+CHORO,41,Passa tempo,3,aaauAApA,ujln
+CHORO,41,Passa tempo,4,AApp,ul
+CHORO,41,Passa tempo,5,aaauAApA,ujln
+CHORO,41,Passa tempo,6,aaauAAp,ujr
+CHORO,41,Passa tempo,7,Sppaaa,uv
+CHORO,41,Passa tempo,8,pAppaaa,vv
+CHORO,41,Passa tempo,9,pSapp,vh
+CHORO,41,Passa tempo,10,PPApppSpPp,pvvb
+CHORO,41,Passa tempo,11,SppPPPPaaS,uvv
+CHORO,41,Passa tempo,12,pppApppApppApppAppp,uvvvvb
+CHORO,41,Passa tempo,13,ApApApA,uvb
+CHORO,41,Passa tempo,14,ppPPAp,pvb
+CHORO,41,Passa tempo,15,ppPPApppppPPPa,pvvvb
+CHORO,41,Passa tempo,16,AAAApppaAAAuup,uvvrg
+CHORO,41,Passa tempo,17,AAAuup,urg
+CHORO,41,Passa tempo,18,PPPAsA,uv
+CHORO,41,Passa tempo,19,AsA,v
+CHORO,41,Passa tempo,20,PPPaaSpsAAs,uvvb
+CHORO,41,Passa tempo,21,ApApspPPPpAps,gvvvb
+CHORO,41,Passa tempo,22,PPPPPaAApaAAp,gvvvb
+CHORO,41,Passa tempo,23,SppppppappppP,gvvvb
+CHORO,41,Passa tempo,24,Spppppppppppp,gvvvb
+CHORO,41,Passa tempo,25,ApApspAAApAps,gvvvb
+CHORO,41,Passa tempo,26,PPPPPPPppppAp,gvvvb
+CHORO,41,Passa tempo,27,ApApaaappAPAu,gvvvb
+CHORO,41,Passa tempo,28,AAPaAAPaAAppPAp,uvvvb
+CHORO,42,Os 5 companheiros,1,uuuuu,rar
+CHORO,42,Os 5 companheiros,2,uuPpA,nrb
+CHORO,42,Os 5 companheiros,3,uuPpA,nrb
+CHORO,42,Os 5 companheiros,4,PPaApaApaAp,nrrrb
+CHORO,42,Os 5 companheiros,5,ApaAp,nrb
+CHORO,42,Os 5 companheiros,6,ppupA,gnr
+CHORO,42,Os 5 companheiros,7,paAppp,bnrb
+CHORO,42,Os 5 companheiros,8,psSpp,nrb
+CHORO,42,Os 5 companheiros,9,PPsAAp,nvb
+CHORO,42,Os 5 companheiros,10,AApaSsaA,urjb
+CHORO,42,Os 5 companheiros,11,uusAAp,rub
+CHORO,42,Os 5 companheiros,12,SppsSpp,uvb
+CHORO,42,Os 5 companheiros,13,SppsAAppAAp,uvvb
+CHORO,42,Os 5 companheiros,14,uusASp,rub
+CHORO,42,Os 5 companheiros,15,pppppppppPPSppp,gvvvjb
+CHORO,42,Os 5 companheiros,16,pppaaaS,uvb
+CHORO,42,Os 5 companheiros,17,pPAAp,gvb
+CHORO,42,Os 5 companheiros,18,paaaSp,gvbb
+CHORO,42,Os 5 companheiros,19,AAAAAApp,vvb
+CHORO,42,Os 5 companheiros,20,sAsAsPP,uvb
+CHORO,42,Os 5 companheiros,21,sPPAAaa,uvb
+CHORO,42,Os 5 companheiros,22,uuppupAA,rnrb
+CHORO,42,Os 5 companheiros,23,uuppupAA,rnrb
+CHORO,42,Os 5 companheiros,24,aAPPPa,rnh
+CHORO,42,Os 5 companheiros,25,pppaApaPapPAp,gnrrrj
+CHORO,42,Os 5 companheiros,26,ppp,bnb
+CHORO,42,Os 5 companheiros,27,ApapppSPPPP,grrvb
+CHORO,42,Os 5 companheiros,28,upps,nr
+CHORO,42,Os 5 companheiros,29,uppa,nr
+CHORO,42,Os 5 companheiros,30,usAAaAAs,nrrb
+CHORO,43,Jurando falso,1,ppPPPAaApap,nrrrb
+CHORO,43,Jurando falso,2,ppSPPAaAps,nrrr
+CHORO,43,Jurando falso,3,aAps,nr
+CHORO,43,Jurando falso,4,PPppp,nrb
+CHORO,43,Jurando falso,5,upaPaS,ebrbb
+CHORO,43,Jurando falso,6,AAApaA,ernb
+CHORO,43,Jurando falso,7,uppAa,nre
+CHORO,43,Jurando falso,8,AASpaA,ernb
+CHORO,43,Jurando falso,9,uApppS,nrn
+CHORO,43,Jurando falso,10,PPP,er
+CHORO,43,Jurando falso,11,PPP,er
+CHORO,43,Jurando falso,12,PPP,er
+CHORO,43,Jurando falso,13,PPP,er
+CHORO,43,Jurando falso,14,Aapp,erb
+CHORO,43,Jurando falso,15,Ssup,ere
+CHORO,43,Jurando falso,16,AaupS,ern
+CHORO,43,Jurando falso,17,upaPa,ejr
+CHORO,44,Quem e voce,1,aaSaaSaaSp,uttl
+CHORO,44,Quem e voce,2,aaSpsAAPAApsAS,uvvv
+CHORO,44,Quem e voce,3,PPppppapPAp,utvl
+CHORO,44,Quem e voce,4,PPppSpppppu,uvvb
+CHORO,44,Quem e voce,5,PPPPPaaSpaAp,gvvrc
+CHORO,44,Quem e voce,6,PPPPPaaSpaAp,gvvrc
+CHORO,44,Quem e voce,7,AAAAA,pv
+CHORO,44,Quem e voce,8,pPpAp,nv
+CHORO,44,Quem e voce,9,Aapaa,nv
+CHORO,44,Quem e voce,10,pp,eeb
+CHORO,44,Quem e voce,11,PpPpPppsASpp,pvvr
+CHORO,44,Quem e voce,12,pPpPppaAApp,gvvr
+CHORO,44,Quem e voce,13,PPPApaAppPAAp,uvvr
+CHORO,44,Quem e voce,14,aspASSppsapaSAppAp,uvvvrb
+CHORO,44,Quem e voce,15,Pup,bjb
+CHORO,44,Quem e voce,16,AAAaAAppsAAAPPP,uvvvb
+CHORO,44,Quem e voce,17,ppA,ub
+CHORO,44,Quem e voce,18,ppA,ub
+CHORO,44,Quem e voce,19,ppp,ub
+CHORO,44,Quem e voce,20,AApaAApappA,uvvb
+CHORO,44,Quem e voce,21,pApppaaappuu,pvvr
+CHORO,44,Quem e voce,22,us,nb
+CHORO,44,Quem e voce,23,AaaaaSaaA,uttb
+CHORO,44,Quem e voce,24,AapaaSaaSa,uvv
+CHORO,44,Quem e voce,25,pPpPpPpp,ulv
+CHORO,44,Quem e voce,26,pPaAsAuuAAppPaApaa,uvvvv
+CHORO,44,Quem e voce,27,uAapaApaAp,nnrv
+CHORO,44,Quem e voce,28,uuppP,nv
+CHORO,44,Quem e voce,29,asPPPaASppau,nutvb
+CHORO,44,Quem e voce,30,ASpaaAAsApSaSs,pvvvb
+CHORO,45,Rir pra nao chorar,1,ApsSpaAp,nrrb
+CHORO,45,Rir pra nao chorar,2,ApaApaAs,nrrb
+CHORO,45,Rir pra nao chorar,3,SpsAAApppp,nrrr
+CHORO,45,Rir pra nao chorar,4,ApaPPpPP,nrrb
+CHORO,45,Rir pra nao chorar,5,ApsSpaAp,nrrb
+CHORO,45,Rir pra nao chorar,6,SpaPPPappA,nrrr
+CHORO,45,Rir pra nao chorar,7,uuppAppp,nrrb
+CHORO,45,Rir pra nao chorar,8,PPPPPsPApsAs,nrrrj
+CHORO,45,Rir pra nao chorar,9,SpsAAPaAp,nrrl
+CHORO,45,Rir pra nao chorar,10,PPsAAaAap,nrrl
+CHORO,45,Rir pra nao chorar,11,AAaAAaAAaaa,nrrrb
+CHORO,45,Rir pra nao chorar,12,ppaAPAPppA,nrrr
+CHORO,45,Rir pra nao chorar,13,SpsAAPaAp,nrrl
+CHORO,45,Rir pra nao chorar,14,PpsAAAppp,nrrl
+CHORO,45,Rir pra nao chorar,15,paPPPASpp,nrrl
+CHORO,45,Rir pra nao chorar,16,pPaApApps,nrrj
+CHORO,45,Rir pra nao chorar,17,Apppaaap,nrrb
+CHORO,45,Rir pra nao chorar,18,AAAAppaaSuus,nrvjl
+CHORO,45,Rir pra nao chorar,19,ppPaAsApp,nrrl
+CHORO,45,Rir pra nao chorar,20,PSaPSppaap,nrrjb
+CHORO,45,Rir pra nao chorar,21,Apppaapp,nrrb
+CHORO,45,Rir pra nao chorar,22,PPppSsSsSsApp,nrllvb
+CHORO,45,Rir pra nao chorar,23,aSaaappp,nrrb
+CHORO,45,Rir pra nao chorar,24,ppSppappAppu,nrrrj
+CHORO,46,Segura ele,1,PPPPPuupuup,gvqqb
+CHORO,46,Segura ele,2,PPPPPuupuup,gvqqb
+CHORO,46,Segura ele,3,PPApaaaAAaAp,uvvh
+CHORO,46,Segura ele,4,AApaapAsApAaAp,pvvvb
+CHORO,46,Segura ele,5,PPPPPuupuup,gvqqb
+CHORO,46,Segura ele,6,pPPPPPPaaapAAppppAp,uvvvvb
+CHORO,46,Segura ele,7,ppppppp,vv
+CHORO,46,Segura ele,8,pppppppp,vvb
+CHORO,46,Segura ele,9,AppppSp,uvb
+CHORO,46,Segura ele,10,pppppapPPPPPAp,gvvvh
+CHORO,46,Segura ele,11,pppppapPPPPPAp,gvvvh
+CHORO,46,Segura ele,12,ppPPPpppppppup,gvvvh
+CHORO,46,Segura ele,13,PSaappAAApPpppPPPs,pvvvvb
+CHORO,46,Segura ele,14,psAAAAAAp,vvbb
+CHORO,46,Segura ele,15,AAAPAAAp,uvbb
+CHORO,46,Segura ele,16,PPApaa,uv
+CHORO,46,Segura ele,17,paaApaap,vvb
+CHORO,46,Segura ele,18,AApaaAp,uvb
+CHORO,46,Segura ele,19,pPaapPa,qtj
+CHORO,46,Segura ele,20,paaaaAAAAApua,vvvj
+CHORO,46,Segura ele,21,apppPPPP,vvb
+CHORO,46,Segura ele,22,PPPP,pq
+CHORO,46,Segura ele,23,PPPPppppAAapp,vvvh
+CHORO,46,Segura ele,24,pApApAp,pvh
+CHORO,46,Segura ele,25,aupAaup,pvh
+CHORO,46,Segura ele,26,aupAaup,pvh
+CHORO,46,Segura ele,27,aupAppppPS,pvvb
+CHORO,46,Segura ele,28,APPSppppp,ujvb
+CHORO,46,Segura ele,29,PaupSppsAppAAA,uvvtb
+CHORO,47,Seu Lourenco do vinho,1,AAAaPAaapppp,gvrvb
+CHORO,47,Seu Lourenco do vinho,2,AAAaPAaapppp,gvrvb
+CHORO,47,Seu Lourenco do vinho,3,AAppppp,uvb
+CHORO,47,Seu Lourenco do vinho,4,Aappppp,uvb
+CHORO,47,Seu Lourenco do vinho,5,PPPpppp,uvb
+CHORO,47,Seu Lourenco do vinho,6,paaaSp,gvl
+CHORO,47,Seu Lourenco do vinho,7,pPPppPPppPPppP,uvvv
+CHORO,47,Seu Lourenco do vinho,8,ppPPppPAppPPpA,vvvq
+CHORO,47,Seu Lourenco do vinho,9,aapaaa,uv
+CHORO,47,Seu Lourenco do vinho,10,aAAaaAAaaAApaAAp,vvvvb
+CHORO,47,Seu Lourenco do vinho,11,Apppp,gvb
+CHORO,47,Seu Lourenco do vinho,12,pPAapPAapPSspPS,uvvvb
+CHORO,47,Seu Lourenco do vinho,13,AAApppAAaaapapSp,pvvvjb
+CHORO,47,Seu Lourenco do vinho,14,p,eb
+CHORO,47,Seu Lourenco do vinho,15,pPpPpPpPpPpPpPp,uvvvb
+CHORO,47,Seu Lourenco do vinho,16,pSppaaApApppppp,uvvvb
+CHORO,47,Seu Lourenco do vinho,17,pAAAppppApaapaa,vvvv
+CHORO,47,Seu Lourenco do vinho,18,PAaA,eeeeb
+CHORO,47,Seu Lourenco do vinho,19,pPPpA,gvb
+CHORO,47,Seu Lourenco do vinho,20,pPPpA,gvb
+CHORO,47,Seu Lourenco do vinho,21,pPPpAspPPPPPpppaa,gvvvvb
+CHORO,47,Seu Lourenco do vinho,22,paaappp,uvb
+CHORO,47,Seu Lourenco do vinho,23,ApApaPPAaaPAaaP,uvvvb
+CHORO,47,Seu Lourenco do vinho,24,ppsSp,ejlb
+CHORO,47,Seu Lourenco do vinho,25,ppA,ejb
+CHORO,47,Seu Lourenco do vinho,26,Aauuu,pv
+CHORO,47,Seu Lourenco do vinho,27,AAAuuu,uv
+CHORO,47,Seu Lourenco do vinho,28,pppppppAPPaaAaa,uvvvb
+CHORO,48,Pretensioso,1,PPPPSpaSpap,uvvb
+CHORO,48,Pretensioso,2,aaSaapp,uvb
+CHORO,48,Pretensioso,3,PAPPPpppPp,nvvb
+CHORO,48,Pretensioso,4,SaaSaPP,vv
+CHORO,48,Pretensioso,5,aaaSaaSpsAAAAaa,uvvvb
+CHORO,48,Pretensioso,6,SaaSaap,vv
+CHORO,48,Pretensioso,7,aaSaapaaaAAAPAAp,uvvvl
+CHORO,48,Pretensioso,8,aaasAAAAAaa,uvvb
+CHORO,48,Pretensioso,9,PPPpppaSusapaa,uvuvb
+CHORO,48,Pretensioso,10,PPPPPPPup,vvbb
+CHORO,48,Pretensioso,11,PPPPPPPPp,vvbb
+CHORO,48,Pretensioso,12,pppApppAp,vvbb
+CHORO,48,Pretensioso,13,pppAppPpp,vvbb
+CHORO,48,Pretensioso,14,ppPPppPSp,vvbb
+CHORO,48,Pretensioso,15,ppPPppPSp,vvbb
+CHORO,48,Pretensioso,16,ppPPppPp,vvb
+CHORO,48,Pretensioso,17,aAAApppppaaAAaaS,uvvvbb
+CHORO,48,Pretensioso,18,AAAAApp,vv
+CHORO,48,Pretensioso,19,aaSpaaapaAPAAAappap,uvvvvb
+CHORO,48,Pretensioso,20,AAAAAap,vv
+CHORO,48,Pretensioso,21,PPPPaPPPPP,urvb
+CHORO,48,Pretensioso,22,paaapa,uv
+CHORO,48,Pretensioso,23,AAAAApp,vv
+CHORO,48,Pretensioso,24,aaAppaaSuuuuppp,uvvvb
+CHORO,48,Pretensioso,25,AAAAAApppppp,vvvb
+CHORO,48,Pretensioso,26,pppppppPPPuSpaa,uvvvb
+CHORO,49,Proezas de Solon,1,pppppppAp,nrrl
+CHORO,49,Proezas de Solon,2,Psp,nl
+CHORO,49,Proezas de Solon,3,Psp,nl
+CHORO,49,Proezas de Solon,4,pppppppp,nrrb
+CHORO,49,Proezas de Solon,5,PPPPAppPAap,nrrrb
+CHORO,49,Proezas de Solon,6,pppppppAp,nrrl
+CHORO,49,Proezas de Solon,7,PAppPSaAp,nrrl
+CHORO,49,Proezas de Solon,8,PPApaaa,uvb
+CHORO,49,Proezas de Solon,9,AaApaaa,uvb
+CHORO,49,Proezas de Solon,10,saApSppsApp,uvvb
+CHORO,49,Proezas de Solon,11,uuaPPPPp,rnrb
+CHORO,49,Proezas de Solon,12,uuuaPPPPp,vnrb
+CHORO,49,Proezas de Solon,13,uusPPSpa,nnrn
+CHORO,49,Proezas de Solon,14,pppAAApppPPPs,urrvb
+CHORO,49,Proezas de Solon,15,PPpSppAp,nrv
+CHORO,49,Proezas de Solon,16,PPppApApp,nrvb
+CHORO,49,Proezas de Solon,17,PPAp,nr
+CHORO,49,Proezas de Solon,18,PPApp,nrb
+CHORO,49,Proezas de Solon,19,PPAps,nrb
+CHORO,49,Proezas de Solon,20,app,nl
+CHORO,49,Proezas de Solon,21,Pap,nl
+CHORO,49,Proezas de Solon,22,app,nl
+CHORO,49,Proezas de Solon,23,Pap,nl
+CHORO,49,Proezas de Solon,24,PPApPPAus,urjl
+CHORO,49,Proezas de Solon,25,PPAppPSpp,urjl
+CHORO,49,Proezas de Solon,26,apPPPppSp,nrrl
+CHORO,49,Proezas de Solon,27,ppaPPpSpp,nrrl
+CHORO,49,Proezas de Solon,28,psPPPPPupppppA,nrrrrb
+CHORO,50,Vou vivendo,1,AppppPAs,bnrjb
+CHORO,50,Vou vivendo,2,ppppPAs,nrjb
+CHORO,50,Vou vivendo,3,apPPP,nrb
+CHORO,50,Vou vivendo,4,PPApapp,rrj
+CHORO,50,Vou vivendo,5,AppppPAs,bnrjb
+CHORO,50,Vou vivendo,6,ppppPAs,nrjb
+CHORO,50,Vou vivendo,7,auPPPPPApsSpsAAAA,nrrrrrb
+CHORO,50,Vou vivendo,8,paaSuuuuup,uvv
+CHORO,50,Vou vivendo,9,paAPP,uq
+CHORO,50,Vou vivendo,10,uuuuuupaaAPP,uvuq
+CHORO,50,Vou vivendo,11,AAApppap,nvr
+CHORO,50,Vou vivendo,12,pppSuuuuu,utv
+CHORO,50,Vou vivendo,13,aapPAA,uv
+CHORO,50,Vou vivendo,14,uuuuuu,uv
+CHORO,50,Vou vivendo,15,aaaAAA,uv
+CHORO,50,Vou vivendo,16,PPPpPPppS,uvr
+CHORO,50,Vou vivendo,17,aapPPPPpaPa,uvvb
+CHORO,50,Vou vivendo,18,sSu,bnb
+CHORO,50,Vou vivendo,19,Su,nb
+CHORO,50,Vou vivendo,20,pApaa,nrb
+CHORO,50,Vou vivendo,21,PPppApSs,nrrb
+CHORO,50,Vou vivendo,22,PPPPPaap,nrrb
+CHORO,50,Vou vivendo,23,sSu,bnb
+CHORO,50,Vou vivendo,24,Su,nb
+CHORO,50,Vou vivendo,25,aApaa,nrb
+CHORO,50,Vou vivendo,26,PPpp,nr
+CHORO,50,Vou vivendo,27,Pppa,nr
+CHORO,50,Vou vivendo,28,pAAApaPPPP,vrrb
+JAZZ,1,A child is born,1,PPAs,baabbbb
+JAZZ,1,A child is born,2,PAAp,bbbbaab
+JAZZ,1,A child is born,3,PPAs,baabbbb
+JAZZ,1,A child is born,4,PPAs,baabbbb
+JAZZ,1,A child is born,5,AAAs,bbbbaab
+JAZZ,1,A child is born,6,PPAs,baabbbb
+JAZZ,1,A child is born,7,AAAp,bbbbaab
+JAZZ,1,A child is born,8,ppPAs,bbaabbbb
+JAZZ,1,A child is born,9,AAPs,bbbbaab
+JAZZ,2,A foggy day,1,uuA,bbbb
+JAZZ,2,A foggy day,2,puS,bbbaab
+JAZZ,2,A foggy day,3,uuA,bbbb
+JAZZ,2,A foggy day,4,puS,bbaabb
+JAZZ,2,A foggy day,5,uuauaua,bbbbbaabaabb
+JAZZ,2,A foggy day,6,uuAuuaus,bbbbbabbaabb
+JAZZ,2,A foggy day,7,uuA,bbbb
+JAZZ,2,A foggy day,8,puS,bbaabb
+JAZZ,2,A foggy day,9,uuA,bbbb
+JAZZ,2,A foggy day,10,puS,bbaabb
+JAZZ,2,A foggy day,11,uua,babbb
+JAZZ,2,A foggy day,12,pua,bbabab
+JAZZ,2,A foggy day,13,PPsPApaPAp,bbbbbbbbbbb
+JAZZ,2,A foggy day,14,sPp,bababab
+JAZZ,3,A night in Tunisia,1,PAAS,esb
+JAZZ,3,A night in Tunisia,2,aAP,jj
+JAZZ,3,A night in Tunisia,3,PAAS,esb
+JAZZ,3,A night in Tunisia,4,aA,jb
+JAZZ,3,A night in Tunisia,5,PAAS,esb
+JAZZ,3,A night in Tunisia,6,aAP,jj
+JAZZ,3,A night in Tunisia,7,PppapP,jjbj
+JAZZ,3,A night in Tunisia,8,Aapp,bbabeb
+JAZZ,3,A night in Tunisia,9,ppaPa,jajj
+JAZZ,3,A night in Tunisia,10,PPp,eej
+JAZZ,3,A night in Tunisia,11,app,babeb
+JAZZ,3,A night in Tunisia,12,pppP,jajb
+JAZZ,3,A night in Tunisia,13,Ppp,ebj
+JAZZ,4,Afternoon in Paris,1,Aa,je
+JAZZ,4,Afternoon in Paris,2,pPPPpsAAp,ejjjjb
+JAZZ,4,Afternoon in Paris,3,Aa,je
+JAZZ,4,Afternoon in Paris,4,pPPPpsAAp,ejjjjb
+JAZZ,4,Afternoon in Paris,5,Aa,je
+JAZZ,4,Afternoon in Paris,6,pApp,ejj
+JAZZ,4,Afternoon in Paris,7,pp,ej
+JAZZ,4,Afternoon in Paris,8,PP,bj
+JAZZ,4,Afternoon in Paris,9,P,j
+JAZZ,4,Afternoon in Paris,10,p,j
+JAZZ,4,Afternoon in Paris,11,s,j
+JAZZ,4,Afternoon in Paris,12,P,j
+JAZZ,4,Afternoon in Paris,13,P,j
+JAZZ,4,Afternoon in Paris,14,P,j
+JAZZ,4,Afternoon in Paris,15,aPP,jj
+JAZZ,4,Afternoon in Paris,16,A,j
+JAZZ,5,All of me,1,aa,bj
+JAZZ,5,All of me,2,Pppaa,kdbj
+JAZZ,5,All of me,3,pa,beb
+JAZZ,5,All of me,4,uSppp,bkdbab
+JAZZ,5,All of me,5,pp,beb
+JAZZ,5,All of me,6,AAAp,kdbab
+JAZZ,5,All of me,7,pp,beb
+JAZZ,5,All of me,8,Aaup,kdbaaab
+JAZZ,5,All of me,9,aa,bj
+JAZZ,5,All of me,10,Pppaa,kdbj
+JAZZ,5,All of me,11,pa,beb
+JAZZ,5,All of me,12,uSppp,bkdbab
+JAZZ,5,All of me,13,ppA,babbb
+JAZZ,5,All of me,14,psAA,bbabbb
+JAZZ,5,All of me,15,AaAAua,bbabbbabab
+JAZZ,6,All the things you are,1,A,baaab
+JAZZ,6,All the things you are,2,puuuuA,bbbbbbb
+JAZZ,6,All the things you are,3,puuuuA,bbbbbbb
+JAZZ,6,All the things you are,4,p,bb
+JAZZ,6,All the things you are,5,A,baaab
+JAZZ,6,All the things you are,6,puuuuA,bbbbbbb
+JAZZ,6,All the things you are,7,puuuuPPppp,bbbbbkdbbb
+JAZZ,6,All the things you are,8,AASup,bbbbbab
+JAZZ,6,All the things you are,9,PSp,bbbb
+JAZZ,6,All the things you are,10,Aaup,bbbbab
+JAZZ,6,All the things you are,11,PSp,bbbb
+JAZZ,6,All the things you are,12,A,baaab
+JAZZ,6,All the things you are,13,puuuuA,bbbbbbb
+JAZZ,6,All the things you are,14,pSp,bbaaabab
+JAZZ,6,All the things you are,15,uuuuA,bbkdb
+JAZZ,6,All the things you are,16,aAAAAPP,bbbbbbabab
+JAZZ,7,Anthropology,1,ApPPPaPA,jsjj
+JAZZ,7,Anthropology,2,Pp,eeb
+JAZZ,7,Anthropology,3,PppaPApaPp,ejjjjj
+JAZZ,7,Anthropology,4,aAAa,eajj
+JAZZ,7,Anthropology,5,us,eee
+JAZZ,7,Anthropology,6,PPPPaA,ejjj
+JAZZ,7,Anthropology,7,PsAaAP,ejjj
+JAZZ,7,Anthropology,8,PPPaPPaa,eajjjj
+JAZZ,7,Anthropology,9,PppPpap,ejbjj
+JAZZ,7,Anthropology,10,uupap,eeeej
+JAZZ,7,Anthropology,11,APpaA,esj
+JAZZ,7,Anthropology,12,pppApaApp,eajjjbj
+JAZZ,8,April in Paris,1,uupP,kdbb
+JAZZ,8,April in Paris,2,uupP,kdbb
+JAZZ,8,April in Paris,3,uuaP,kdbb
+JAZZ,8,April in Paris,4,AAA,bbj
+JAZZ,8,April in Paris,5,uuaP,kdbb
+JAZZ,8,April in Paris,6,uuaP,kdbb
+JAZZ,8,April in Paris,7,uuaPPA,kdbbaabab
+JAZZ,8,April in Paris,8,paPAauu,bajjbbb
+JAZZ,8,April in Paris,9,aPApuu,jjbbb
+JAZZ,8,April in Paris,10,paPApuu,bajjbbb
+JAZZ,8,April in Paris,11,aPApuap,jjbbbab
+JAZZ,8,April in Paris,12,uupP,kdbb
+JAZZ,8,April in Paris,13,uupP,kdbb
+JAZZ,8,April in Paris,14,uuaPPp,kdbbaabab
+JAZZ,9,As time goes by,1,PpppP,ejjb
+JAZZ,9,As time goes by,2,ApppA,ejjb
+JAZZ,9,As time goes by,3,ApppP,ejjb
+JAZZ,9,As time goes by,4,ApppPPau,bjjbbbb
+JAZZ,9,As time goes by,5,Pp,bbb
+JAZZ,9,As time goes by,6,PpSu,jjab
+JAZZ,9,As time goes by,7,PppP,jjb
+JAZZ,9,As time goes by,8,PpSu,jjab
+JAZZ,9,As time goes by,9,PppP,jjb
+JAZZ,9,As time goes by,10,PpSu,jjab
+JAZZ,9,As time goes by,11,pPpAapu,jjbbbb
+JAZZ,9,As time goes by,12,PpppPu,ejjj
+JAZZ,9,As time goes by,13,ApppAu,ejjj
+JAZZ,9,As time goes by,14,ApppP,ejjb
+JAZZ,9,As time goes by,15,ApppPPau,bjjbbbb
+JAZZ,9,As time goes by,16,AuA,bbabab
+JAZZ,10,Bewitched,1,aAA,bjb
+JAZZ,10,Bewitched,2,PSP,bjb
+JAZZ,10,Bewitched,3,PAPaAPaPP,bjbjbjb
+JAZZ,10,Bewitched,4,PppppPa,bbajjbb
+JAZZ,10,Bewitched,5,A,bb
+JAZZ,10,Bewitched,6,paSpau,jbajbb
+JAZZ,10,Bewitched,7,paSpa,jbajb
+JAZZ,10,Bewitched,8,paApau,jbajbb
+JAZZ,10,Bewitched,9,PPPps,ejbabab
+JAZZ,10,Bewitched,10,aAA,bjb
+JAZZ,10,Bewitched,11,PSP,bjb
+JAZZ,10,Bewitched,12,PAPaAPaPP,bjbjbjb
+JAZZ,10,Bewitched,13,PppppPSsA,bbajjbbabb
+JAZZ,11,Bluesette,1,PPPPP,bbbbbb
+JAZZ,11,Bluesette,2,sp,babb
+JAZZ,11,Bluesette,3,sp,babb
+JAZZ,11,Bluesette,4,spS,babbaab
+JAZZ,11,Bluesette,5,PPPPP,bbejb
+JAZZ,11,Bluesette,6,pps,bbabb
+JAZZ,11,Bluesette,7,ppa,bbabb
+JAZZ,11,Bluesette,8,pp,bbab
+JAZZ,11,Bluesette,9,PPPPPP,bbbbbbb
+JAZZ,11,Bluesette,10,pps,bbabb
+JAZZ,12,Blues for Alice,1,aaS,bjb
+JAZZ,12,Blues for Alice,2,aAPaPPaaPP,jjjjjb
+JAZZ,12,Blues for Alice,3,aAPapuAAAp,jjjsj
+JAZZ,12,Blues for Alice,4,uPpS,esb
+JAZZ,12,Blues for Alice,5,aAs,jj
+JAZZ,12,Blues for Alice,6,SpaaSsPP,ejjjj
+JAZZ,12,Blues for Alice,7,aP,jb
+JAZZ,12,Blues for Alice,8,paA,eajb
+JAZZ,12,Blues for Alice,9,pSuuaaaPpApA,ekdjjjjb
+JAZZ,12,Blues for Alice,10,aaP,eajb
+JAZZ,12,Blues for Alice,11,aaA,eajb
+JAZZ,13,Body and soul,1,PpPpSu,ejbebb
+JAZZ,13,Body and soul,2,PpPpSppp,ejbebbbb
+JAZZ,13,Body and soul,3,aasSp,bkdbab
+JAZZ,13,Body and soul,4,PPAuPsa,ejbsb
+JAZZ,13,Body and soul,5,PPAu,ejj
+JAZZ,13,Body and soul,6,Au,ej
+JAZZ,13,Body and soul,7,Au,ej
+JAZZ,13,Body and soul,8,puaPaa,ejebbb
+JAZZ,13,Body and soul,9,PPAu,ejj
+JAZZ,13,Body and soul,10,Su,ej
+JAZZ,13,Body and soul,11,Au,ej
+JAZZ,13,Body and soul,12,Au,ej
+JAZZ,13,Body and soul,13,Pa,ebb
+JAZZ,13,Body and soul,14,ppS,bbbb
+JAZZ,13,Body and soul,15,PpPpSu,ejbebb
+JAZZ,13,Body and soul,16,PpPpSppp,ejbebbbb
+JAZZ,13,Body and soul,17,aasSp,bkdbab
+JAZZ,13,Body and soul,18,PPAuPsa,ejbsb
+JAZZ,14,Cottontail,1,aAApu,eajbbe
+JAZZ,14,Cottontail,2,uPppap,eabejbb
+JAZZ,14,Cottontail,3,Appppp,baejeee
+JAZZ,14,Cottontail,4,PPaPPPPP,ejejej
+JAZZ,15,Could it be you,1,AaA,bbbb
+JAZZ,15,Could it be you,2,AaApp,bbbbj
+JAZZ,15,Could it be you,3,AaA,bbbb
+JAZZ,15,Could it be you,4,AaApp,bbbbj
+JAZZ,15,Could it be you,5,AappPA,bbejj
+JAZZ,15,Could it be you,6,ppPAapp,ejjebb
+JAZZ,15,Could it be you,7,upPSp,jebbab
+JAZZ,15,Could it be you,8,upPSp,jebbab
+JAZZ,15,Could it be you,9,AaA,bbbb
+JAZZ,15,Could it be you,10,AaApp,bbbbj
+JAZZ,15,Could it be you,11,AaA,bbbb
+JAZZ,15,Could it be you,12,AaApp,bbbbj
+JAZZ,15,Could it be you,13,AappPA,bbejj
+JAZZ,15,Could it be you,14,ppPAaAa,ejjebb
+JAZZ,15,Could it be you,15,Psu,bbbb
+JAZZ,15,Could it be you,16,pPp,jbb
+JAZZ,16,Countdown,1,uuPAppp,bbbbbjb
+JAZZ,16,Countdown,2,uuPAppp,bbbbbjb
+JAZZ,16,Countdown,3,AApA,jjb
+JAZZ,16,Countdown,4,ppAsPP,jbbbbb
+JAZZ,16,Countdown,5,PAapP,gvb
+JAZZ,17,Crystal silence,1,paaAa,bbaajbab
+JAZZ,17,Crystal silence,2,Pppppa,ekdbeb
+JAZZ,17,Crystal silence,3,upAAApp,bbbkdbab
+JAZZ,17,Crystal silence,4,SppaA,ebbbeb
+JAZZ,17,Crystal silence,5,PPppaAp,jbbbebab
+JAZZ,17,Crystal silence,6,Pppp,ekdb
+JAZZ,17,Crystal silence,7,SpppaA,bkdbeb
+JAZZ,17,Crystal silence,8,pAa,bbaabb
+JAZZ,17,Crystal silence,9,aAa,bbaabb
+JAZZ,17,Crystal silence,10,aAa,bbaabb
+JAZZ,17,Crystal silence,11,app,bbaabb
+JAZZ,18,Days of wine and roses,1,S,bb
+JAZZ,18,Days of wine and roses,2,PAPp,bbbbab
+JAZZ,18,Days of wine and roses,3,ausu,bbbbb
+JAZZ,18,Days of wine and roses,4,ausu,bbbbb
+JAZZ,18,Days of wine and roses,5,pus,bbbb
+JAZZ,18,Days of wine and roses,6,ApAAp,ebbbbb
+JAZZ,18,Days of wine and roses,7,PpppP,bbbbbb
+JAZZ,18,Days of wine and roses,8,AppA,bbbeb
+JAZZ,18,Days of wine and roses,9,S,bb
+JAZZ,18,Days of wine and roses,10,PAPp,bbbbab
+JAZZ,18,Days of wine and roses,11,ausu,bbbbb
+JAZZ,18,Days of wine and roses,12,ausu,bbbbb
+JAZZ,18,Days of wine and roses,13,pus,bbbb
+JAZZ,18,Days of wine and roses,14,PPPPAA,bbbbbbb
+JAZZ,18,Days of wine and roses,15,pappAusA,bbbbbbbabb
+JAZZ,19,Dexterity,1,AApppPPpAs,ejjjjj
+JAZZ,19,Dexterity,2,Apa,eej
+JAZZ,19,Dexterity,3,PpaaS,ejjb
+JAZZ,19,Dexterity,4,ppAp,ejj
+JAZZ,19,Dexterity,5,AaPAPPPPppa,eeejjsj
+JAZZ,19,Dexterity,6,PaPPa,ptb
+JAZZ,19,Dexterity,7,APpu,ejj
+JAZZ,19,Dexterity,8,aSpaaPPAAa,bejjjq
+JAZZ,19,Dexterity,9,AApPpaApap,ejvjj
+JAZZ,19,Dexterity,10,pApApaaApPA,eebejjjj
+JAZZ,19,Dexterity,11,SpSpaaAAAPPPa,ebejjjjq
+JAZZ,20,Dolphin dance,1,PPa,jj
+JAZZ,20,Dolphin dance,2,PPa,jj
+JAZZ,20,Dolphin dance,3,PPau,jebb
+JAZZ,20,Dolphin dance,4,PPa,jj
+JAZZ,20,Dolphin dance,5,pS,bbe
+JAZZ,20,Dolphin dance,6,uPpPP,bejj
+JAZZ,20,Dolphin dance,7,AuuuPpPP,beabjjj
+JAZZ,20,Dolphin dance,8,PPa,jj
+JAZZ,20,Dolphin dance,9,PPs,jj
+JAZZ,20,Dolphin dance,10,PPau,jebb
+JAZZ,20,Dolphin dance,11,PPP,jj
+JAZZ,20,Dolphin dance,12,PppPuAa,jpbje
+JAZZ,20,Dolphin dance,13,PppPuAP,jpbjaab
+JAZZ,20,Dolphin dance,14,paaSsA,beeebaaj
+JAZZ,20,Dolphin dance,15,PPa,jj
+JAZZ,20,Dolphin dance,16,PPa,jj
+JAZZ,21,The duke,1,ppapaaP,ebjebj
+JAZZ,21,The duke,2,AAAuPaa,ejbbbj
+JAZZ,21,The duke,3,PppSsPa,ejjabj
+JAZZ,21,The duke,4,PppSsPa,ejjabj
+JAZZ,21,The duke,5,PPPPPa,fdbebj
+JAZZ,21,The duke,6,PPPPPa,fdbebj
+JAZZ,21,The duke,7,Pa,jab
+JAZZ,21,The duke,8,Pa,jab
+JAZZ,21,The duke,9,pPPPPPP,ejeeeee
+JAZZ,21,The duke,10,ppapaaP,ebjebj
+JAZZ,21,The duke,11,AAAuPaa,ejbbbj
+JAZZ,21,The duke,12,PppSsPa,ejjabj
+JAZZ,21,The duke,13,PppSsPa,ejjabj
+JAZZ,22,Easy to love,1,sPPpPS,baaabaabbabeb
+JAZZ,22,Easy to love,2,ppPSpppppPS,bbabbbbbbbabeb
+JAZZ,22,Easy to love,3,sPAuu,baaabaabbbb
+JAZZ,22,Easy to love,4,suPuuPuPuu,bbejebjabb
+JAZZ,22,Easy to love,5,sPPpPS,baaabaabbabeb
+JAZZ,22,Easy to love,6,ppPSpppppPS,bbabbbbbbbabeb
+JAZZ,22,Easy to love,7,AaAaA,bbaabbaabb
+JAZZ,22,Easy to love,8,PPpppp,bbbbbbb
+JAZZ,22,Easy to love,9,uppp,bababbb
+JAZZ,23,Five hundred miles high,1,a,bb
+JAZZ,23,Five hundred miles high,2,ASaaP,fdkdb
+JAZZ,23,Five hundred miles high,3,aaaA,bkdb
+JAZZ,23,Five hundred miles high,4,uupA,baabje
+JAZZ,23,Five hundred miles high,5,pS,fdb
+JAZZ,23,Five hundred miles high,6,upA,bbj
+JAZZ,23,Five hundred miles high,7,pppA,fdbj
+JAZZ,23,Five hundred miles high,8,SPsSp,ejjb
+JAZZ,24,For heavens sake,1,PPP,ejb
+JAZZ,24,For heavens sake,2,upu,ejb
+JAZZ,24,For heavens sake,3,ppP,ejb
+JAZZ,24,For heavens sake,4,ppP,ejb
+JAZZ,24,For heavens sake,5,pPAuupu,ejbbbeb
+JAZZ,24,For heavens sake,6,pPa,ejb
+JAZZ,24,For heavens sake,7,pAp,ejb
+JAZZ,24,For heavens sake,8,pPaPPu,bjbbbb
+JAZZ,24,For heavens sake,9,pPaPP,bjbbb
+JAZZ,24,For heavens sake,10,pPauAA,bjbjb
+JAZZ,24,For heavens sake,11,PaPPppAuPp,jbejebjb
+JAZZ,24,For heavens sake,12,PPP,ejb
+JAZZ,24,For heavens sake,13,upu,ejb
+JAZZ,24,For heavens sake,14,ppP,ejb
+JAZZ,24,For heavens sake,15,ppP,ejb
+JAZZ,24,For heavens sake,16,pPAuupu,ejbbbeb
+JAZZ,24,For heavens sake,17,pPa,ejb
+JAZZ,24,For heavens sake,18,pAp,ejb
+JAZZ,25,Four,1,PPaPPaPP,ejejej
+JAZZ,25,Four,2,ppaPP,ejej
+JAZZ,25,Four,3,PPaPPaPP,ejejej
+JAZZ,25,Four,4,ppaPP,ejej
+JAZZ,25,Four,5,PPPP,jjb
+JAZZ,25,Four,6,PPAPsp,jjbj
+JAZZ,25,Four,7,ppp,eabj
+JAZZ,25,Four,8,PPPP,jjb
+JAZZ,25,Four,9,APsS,jje
+JAZZ,25,Four,10,SaA,bje
+JAZZ,26,Giant steps,1,aaaA,babababe
+JAZZ,26,Giant steps,2,aaaA,babababe
+JAZZ,26,Giant steps,3,pA,babe
+JAZZ,26,Giant steps,4,pA,babe
+JAZZ,26,Giant steps,5,pA,babe
+JAZZ,26,Giant steps,6,PpAau,bababeaaaabe
+JAZZ,27,Goodbye pork pie hat,1,AAaAPp,ejoj
+JAZZ,27,Goodbye pork pie hat,2,aAAapP,pjpb
+JAZZ,27,Goodbye pork pie hat,3,AAaAAp,ejoj
+JAZZ,27,Goodbye pork pie hat,4,pPAapP,pjpb
+JAZZ,27,Goodbye pork pie hat,5,SAsAPp,ejoj
+JAZZ,27,Goodbye pork pie hat,6,AAA,pj
+JAZZ,27,Goodbye pork pie hat,7,ASaaaaSAspSaP,okskdkdb
+JAZZ,27,Goodbye pork pie hat,8,Appa,bpbab
+JAZZ,27,Goodbye pork pie hat,9,papSppaAa,jjjjbab
+JAZZ,27,Goodbye pork pie hat,10,ppapaA,kdkdb
+JAZZ,28,Have you met miss Jones,1,spPp,beje
+JAZZ,28,Have you met miss Jones,2,PPPPPP,eejeee
+JAZZ,28,Have you met miss Jones,3,spPp,beje
+JAZZ,28,Have you met miss Jones,4,A,bb
+JAZZ,28,Have you met miss Jones,5,uu,eabb
+JAZZ,28,Have you met miss Jones,6,paPP,beje
+JAZZ,28,Have you met miss Jones,7,uu,eabb
+JAZZ,28,Have you met miss Jones,8,paPP,bebbb
+JAZZ,28,Have you met miss Jones,9,uuu,eje
+JAZZ,28,Have you met miss Jones,10,AAAua,eabbbabe
+JAZZ,28,Have you met miss Jones,11,spPp,beje
+JAZZ,28,Have you met miss Jones,12,PPPP,eeje
+JAZZ,28,Have you met miss Jones,13,PPP,eaje
+JAZZ,28,Have you met miss Jones,14,app,eabj
+JAZZ,29,How high the moon,1,APuP,bbbbab
+JAZZ,29,How high the moon,2,APP,bbbb
+JAZZ,29,How high the moon,3,APuP,bbbbab
+JAZZ,29,How high the moon,4,APP,bbbb
+JAZZ,29,How high the moon,5,PPPuuuu,bbbbbbbb
+JAZZ,29,How high the moon,6,PpPP,jebb
+JAZZ,29,How high the moon,7,pPP,eebb
+JAZZ,29,How high the moon,8,PPPuuuu,bbbbbbbb
+JAZZ,29,How high the moon,9,APp,bbbb
+JAZZ,30,I cant get started,1,AAA,ejb
+JAZZ,30,I cant get started,2,aaPP,ebpb
+JAZZ,30,I cant get started,3,AAA,ejb
+JAZZ,30,I cant get started,4,aaPP,ebpb
+JAZZ,30,I cant get started,5,AAA,ejb
+JAZZ,30,I cant get started,6,aaPPuPsPp,ebpbjapb
+JAZZ,30,I cant get started,7,AAP,bbbb
+JAZZ,30,I cant get started,8,uuuppA,jjebb
+JAZZ,30,I cant get started,9,uuuppS,jjebb
+JAZZ,30,I cant get started,10,uuuppS,jjebb
+JAZZ,30,I cant get started,11,Auaa,bajeb
+JAZZ,30,I cant get started,12,AAA,ejb
+JAZZ,30,I cant get started,13,aaPP,ebpb
+JAZZ,30,I cant get started,14,AAA,ejb
+JAZZ,30,I cant get started,15,aaPP,ebpb
+JAZZ,30,I cant get started,16,AAA,ejb
+JAZZ,30,I cant get started,17,aaAAA,ejjb
+JAZZ,30,I cant get started,18,aaPP,japb
+JAZZ,31,I love you,1,us,bbab
+JAZZ,31,I love you,2,ppPu,bebeb
+JAZZ,31,I love you,3,us,bbab
+JAZZ,31,I love you,4,ppp,kdb
+JAZZ,31,I love you,5,us,bbab
+JAZZ,31,I love you,6,uppPu,ebebeb
+JAZZ,31,I love you,7,uPPuPPu,bbbebabaabb
+JAZZ,31,I love you,8,Puu,bbeb
+JAZZ,31,I love you,9,uppAuu,bkdbeb
+JAZZ,31,I love you,10,PPuu,bbbeb
+JAZZ,31,I love you,11,pppp,ebjb
+JAZZ,31,I love you,12,us,bbab
+JAZZ,31,I love you,13,ppPu,bebeb
+JAZZ,31,I love you,14,PPPusSua,bbbebbbabab
+JAZZ,32,In a sentimental mood,1,PPAPAP,jjjb
+JAZZ,32,In a sentimental mood,2,PppppaAa,jjjbj
+JAZZ,32,In a sentimental mood,3,APsppa,jjjb
+JAZZ,32,In a sentimental mood,4,AAApasP,ejbaabbabab
+JAZZ,32,In a sentimental mood,5,pPApppa,bjjjb
+JAZZ,32,In a sentimental mood,6,PPPapp,jjjb
+JAZZ,32,In a sentimental mood,7,PAPPAPPAs,kdkdkdb
+JAZZ,32,In a sentimental mood,8,PApppa,jjjb
+JAZZ,32,In a sentimental mood,9,PPPapa,jjjb
+JAZZ,32,In a sentimental mood,10,PPAPAP,jjjb
+JAZZ,32,In a sentimental mood,11,PppppaAa,jjjbj
+JAZZ,32,In a sentimental mood,12,APsppa,jjjb
+JAZZ,32,In a sentimental mood,13,AAApasP,ejbaabbabab
+JAZZ,33,In your own sweet way,1,ppp,jaaaj
+JAZZ,33,In your own sweet way,2,PPppaPP,ejbjaj
+JAZZ,33,In your own sweet way,3,PPpapAs,ejbjaj
+JAZZ,33,In your own sweet way,4,pppP,jaaajae
+JAZZ,33,In your own sweet way,5,App,bbeb
+JAZZ,33,In your own sweet way,6,Aaa,bbj
+JAZZ,33,In your own sweet way,7,aPPPP,ejjb
+JAZZ,33,In your own sweet way,8,ppp,jaaaj
+JAZZ,33,In your own sweet way,9,ppp,jaaaj
+JAZZ,33,In your own sweet way,10,PPppaPP,ejbjaj
+JAZZ,33,In your own sweet way,11,PPpapAs,ejbjaj
+JAZZ,33,In your own sweet way,12,pppP,jaaajae
+JAZZ,34,Long ago and far away,1,uuAaaP,baabbbbeb
+JAZZ,34,Long ago and far away,2,uPaaApP,bbbbbbaabb
+JAZZ,34,Long ago and far away,3,PPPPAp,bbbbbbab
+JAZZ,34,Long ago and far away,4,uuAapA,bbbbbbb
+JAZZ,34,Long ago and far away,5,ppp,bbbb
+JAZZ,34,Long ago and far away,6,uAaAp,bbbbbb
+JAZZ,35,Night and day,1,uu,bj
+JAZZ,35,Night and day,2,ppP,kdb
+JAZZ,35,Night and day,3,uu,bj
+JAZZ,35,Night and day,4,uuupuppP,bbbbbkdb
+JAZZ,35,Night and day,5,uuuuup,bebbbbb
+JAZZ,35,Night and day,6,upuuuu,eebbbbb
+JAZZ,35,Night and day,7,ppppp,jabbj
+JAZZ,35,Night and day,8,uu,bj
+JAZZ,35,Night and day,9,uA,bbb
+JAZZ,35,Night and day,10,ppAuu,kdbj
+JAZZ,35,Night and day,11,uAPpPpPp,bejebje
+JAZZ,35,Night and day,12,ppAuu,efdbj
+JAZZ,35,Night and day,13,uuuuup,bebbbbb
+JAZZ,35,Night and day,14,upuuuuppS,eebbbbjj
+JAZZ,35,Night and day,15,ppuu,ebbj
+JAZZ,35,Night and day,16,uu,bj
+JAZZ,36,Peris cope,1,pppA,bajeb
+JAZZ,36,Peris cope,2,AaPASp,ejjj
+JAZZ,36,Peris cope,3,AaPAAAps,fokok
+JAZZ,36,Peris cope,4,ppPAAPa,okobe
+JAZZ,36,Peris cope,5,PPPs,bajeb
+JAZZ,36,Peris cope,6,PPPPPs,jbjbb
+JAZZ,36,Peris cope,7,p,be
+JAZZ,36,Peris cope,8,p,be
+JAZZ,36,Peris cope,9,p,be
+JAZZ,36,Peris cope,10,p,be
+JAZZ,36,Peris cope,11,a,be
+JAZZ,36,Peris cope,12,PaapA,jeebab
+JAZZ,36,Peris cope,13,pPpPpAp,jjjj
+JAZZ,36,Peris cope,14,PAaaaaAAAS,ebebbbbbbj
+JAZZ,37,Round midnight,1,APAa,vb
+JAZZ,37,Round midnight,2,ApPSp,ebpj
+JAZZ,37,Round midnight,3,AAAp,vb
+JAZZ,37,Round midnight,4,ApaAuaaA,etbtb
+JAZZ,37,Round midnight,5,AAAp,vb
+JAZZ,37,Round midnight,6,pspppS,ebsj
+JAZZ,37,Round midnight,7,PPppPppP,pbjbjb
+JAZZ,37,Round midnight,8,PPppPppS,jbjbej
+JAZZ,37,Round midnight,9,PPppPppa,jbjbej
+JAZZ,37,Round midnight,10,Pupuppp,bebebbbb
+JAZZ,37,Round midnight,11,Auupuup,ejbjbb
+JAZZ,37,Round midnight,12,pSpaa,jjj
+JAZZ,37,Round midnight,13,APAa,vb
+JAZZ,37,Round midnight,14,ApPSp,ebpj
+JAZZ,37,Round midnight,15,AAAp,vb
+JAZZ,37,Round midnight,16,ApaAuaaA,etbtb
+JAZZ,37,Round midnight,17,AAAp,vb
+JAZZ,37,Round midnight,18,pspppS,ebsj
+JAZZ,37,Round midnight,19,PPppPppP,pbjbjb
+JAZZ,38,Time remembered,1,PaS,baaaaaabbb
+JAZZ,38,Time remembered,2,paPsPP,bbbbjb
+JAZZ,38,Time remembered,3,SaPaPSs,bbbbbbbaab
+JAZZ,38,Time remembered,4,sPPAp,bbabbbb
+JAZZ,38,Time remembered,5,PPAAPA,baejjb
+JAZZ,38,Time remembered,6,AsPPPpS,bbbbbjb
+JAZZ,38,Time remembered,7,aPPaS,bbbjb
+JAZZ,38,Time remembered,8,aPPaS,ejjb
+JAZZ,38,Time remembered,9,aaa,bbbb
+JAZZ,38,Time remembered,10,aaaaS,ejbbb
+JAZZ,38,Time remembered,11,App,bbbb
+JAZZ,39,Misty,1,aa,jb
+JAZZ,39,Misty,2,PPSuuupaaa,jjjjjb
+JAZZ,39,Misty,3,PAAAAuupP,osjjb
+JAZZ,39,Misty,4,PaPPs,jbob
+JAZZ,39,Misty,5,PPsuPPPp,ojekdb
+JAZZ,39,Misty,6,PPAPPuuu,fdkdjj
+JAZZ,39,Misty,7,PPpppuuu,jkdjj
+JAZZ,39,Misty,8,PAPPPuuu,fdkdjj
+JAZZ,39,Misty,9,upAapp,ejkdb
+JAZZ,39,Misty,10,aa,jb
+JAZZ,39,Misty,11,PPSuuupaaa,jjjjjb
+JAZZ,39,Misty,12,PAAAAuupP,osjjb
+JAZZ,39,Misty,13,PaPPs,jbob
+JAZZ,39,Misty,14,PPsuPPPp,ojekdb
+JAZZ,40,Mood indigo,1,pPu,baje
+JAZZ,40,Mood indigo,2,aP,babab
+JAZZ,40,Mood indigo,3,pPu,baje
+JAZZ,40,Mood indigo,4,uppppPP,jeabbajb
+JAZZ,40,Mood indigo,5,uppSPpp,bbbbbebb
+JAZZ,40,Mood indigo,6,ua,bbb
+JAZZ,40,Mood indigo,7,PpPu,bbaje
+JAZZ,40,Mood indigo,8,aP,babab
+JAZZ,40,Mood indigo,9,PPppSpp,lbelj
+JAZZ,40,Mood indigo,10,ppaPAs,llbbb
+JAZZ,40,Mood indigo,11,PPppSpp,lbelj
+JAZZ,40,Mood indigo,12,PPpPpp,lljab
+JAZZ,40,Mood indigo,13,PsAPsAPaA,gljelj
+JAZZ,40,Mood indigo,14,PpAaAaPpap,glbeljee
+JAZZ,40,Mood indigo,15,PPppSpp,lbelj
+JAZZ,40,Mood indigo,16,ppaPAp,llbbb
+JAZZ,41,My funny Valentine,1,PAaPp,babbbeb
+JAZZ,41,My funny Valentine,2,PPpPp,babbbeb
+JAZZ,41,My funny Valentine,3,PPSppp,babbbabbb
+JAZZ,41,My funny Valentine,4,PPpPp,babbbeb
+JAZZ,41,My funny Valentine,5,PPpPp,babbbeb
+JAZZ,41,My funny Valentine,6,PPSpppp,babbbebeb
+JAZZ,41,My funny Valentine,7,pAsupP,bbbebbb
+JAZZ,41,My funny Valentine,8,pSsupP,bbbebbb
+JAZZ,41,My funny Valentine,9,pSsupPPPA,bbbebbbabbb
+JAZZ,41,My funny Valentine,10,pPPpPp,bababbbeb
+JAZZ,41,My funny Valentine,11,PPpPp,babbbeb
+JAZZ,41,My funny Valentine,12,PPpPpP,babbbebab
+JAZZ,41,My funny Valentine,13,PPpPpp,babbbebab
+JAZZ,42,Ornithology,1,APPPPaPPaa,ejjjjj
+JAZZ,42,Ornithology,2,APPPPPPsPP,ejjjeej
+JAZZ,42,Ornithology,3,paaApPa,ejejj
+JAZZ,42,Ornithology,4,pppApaApp,eajjjbj
+JAZZ,42,Ornithology,5,pppApaPpp,eajjjbj
+JAZZ,42,Ornithology,6,SpaaSaPp,ejjjj
+JAZZ,42,Ornithology,7,aPPaPPaPPA,esssb
+JAZZ,42,Ornithology,8,aPPaPPaPPaPPaPPA,esssssb
+JAZZ,42,Ornithology,9,ppAapaPPPApaa,ejjjjjjb
+JAZZ,42,Ornithology,10,APPPPaPPaa,ejjjjj
+JAZZ,42,Ornithology,11,APPPPPPsPP,ejjjeej
+JAZZ,42,Ornithology,12,paaApPa,ejejj
+JAZZ,42,Ornithology,13,pppApaApp,eajjjbj
+JAZZ,42,Ornithology,14,pppApaPpp,eajjjbj
+JAZZ,42,Ornithology,15,SpaaSaPp,ejjjj
+JAZZ,42,Ornithology,16,aPPaPPaPPAappAapaS,esssjjjjb
+JAZZ,42,Ornithology,17,aPPaPPaPPAaaPPaPPaPPA,esssjsssb
+JAZZ,43,Pensativa,1,AAua,baaaaabbbe
+JAZZ,43,Pensativa,2,Sua,bbbe
+JAZZ,43,Pensativa,3,Aas,eeee
+JAZZ,43,Pensativa,4,PSPpsA,pbaaaajee
+JAZZ,43,Pensativa,5,psSPpp,eeeeeee
+JAZZ,43,Pensativa,6,PP,babe
+JAZZ,43,Pensativa,7,pppA,jjb
+JAZZ,43,Pensativa,8,S,be
+JAZZ,43,Pensativa,9,Aasu,eabbbe
+JAZZ,43,Pensativa,10,PPPpPP,jbjee
+JAZZ,43,Pensativa,11,Paa,eeee
+JAZZ,44,Played twice,1,SPasS,ejbeab
+JAZZ,44,Played twice,2,uPPPAPAa,eesjj
+JAZZ,44,Played twice,3,a,j
+JAZZ,44,Played twice,4,sS,beab
+JAZZ,44,Played twice,5,uPPPAPPa,eesjj
+JAZZ,44,Played twice,6,PPPPPPa,esjj
+JAZZ,44,Played twice,7,PPPPPPa,esjj
+JAZZ,44,Played twice,8,PPPPPPa,esjj
+JAZZ,44,Played twice,9,sS,beab
+JAZZ,44,Played twice,10,uPPPAPAa,eesjj
+JAZZ,44,Played twice,11,aaa,jabb
+JAZZ,45,Prelude to a kiss,1,ppppPa,bbbbbj
+JAZZ,45,Prelude to a kiss,2,PPppppPa,fdbbbbbj
+JAZZ,45,Prelude to a kiss,3,uuuPPsSa,kdkdbj
+JAZZ,45,Prelude to a kiss,4,uAAuPs,jjbj
+JAZZ,45,Prelude to a kiss,5,PsPSpppsP,jjjjbab
+JAZZ,45,Prelude to a kiss,6,uup,jbb
+JAZZ,45,Prelude to a kiss,7,uu,jb
+JAZZ,45,Prelude to a kiss,8,PsPSpppsP,jjjjbab
+JAZZ,45,Prelude to a kiss,9,uuuuAPPP,jeajbbbb
+JAZZ,45,Prelude to a kiss,10,ppppPa,bbbbbj
+JAZZ,45,Prelude to a kiss,11,PPppppPa,fdbbbbbj
+JAZZ,45,Prelude to a kiss,12,AuuuPPsSa,bkdkdbj
+JAZZ,45,Prelude to a kiss,13,AuAuPs,jjbj
+JAZZ,46,Satin doll,1,pPpP,jje
+JAZZ,46,Satin doll,2,pP,eaj
+JAZZ,46,Satin doll,3,pPpP,jje
+JAZZ,46,Satin doll,4,pP,eaj
+JAZZ,46,Satin doll,5,pP,eaj
+JAZZ,46,Satin doll,6,pPa,eabj
+JAZZ,46,Satin doll,7,pppPPP,jjej
+JAZZ,46,Satin doll,8,ppPPP,ejej
+JAZZ,46,Satin doll,9,pppPPP,jjej
+JAZZ,46,Satin doll,10,ppPPP,ejej
+JAZZ,46,Satin doll,11,pPpP,jje
+JAZZ,46,Satin doll,12,pP,eaj
+JAZZ,46,Satin doll,13,pPpP,jje
+JAZZ,46,Satin doll,14,pP,eaj
+JAZZ,46,Satin doll,15,pP,eaj
+JAZZ,46,Satin doll,16,pPa,eabj
+JAZZ,47,Semblence,1,pApa,eajj
+JAZZ,47,Semblence,2,PPPp,fdje
+JAZZ,47,Semblence,3,SsPa,ejee
+JAZZ,47,Semblence,4,ppAaa,kdfdb
+JAZZ,47,Semblence,5,upAA,ekdb
+JAZZ,47,Semblence,6,PppPpaaaPpS,eejjjejb
+JAZZ,47,Semblence,7,p,eab
+JAZZ,47,Semblence,8,pPApaappPSs,ejjjeeje
+JAZZ,48,The shadow of your smile,1,APPAs,ejjb
+JAZZ,48,The shadow of your smile,2,aap,bbaabb
+JAZZ,48,The shadow of your smile,3,APPAs,ejjb
+JAZZ,48,The shadow of your smile,4,aaS,bbaabb
+JAZZ,48,The shadow of your smile,5,pppPspSp,jjbaabbaabb
+JAZZ,48,The shadow of your smile,6,pppPspSp,jjbaabbaabb
+JAZZ,48,The shadow of your smile,7,APPAs,ejjb
+JAZZ,48,The shadow of your smile,8,aap,bbaabb
+JAZZ,48,The shadow of your smile,9,APPAs,ejjb
+JAZZ,48,The shadow of your smile,10,aaS,bbaabb
+JAZZ,48,The shadow of your smile,11,pppPsS,jjbeb
+JAZZ,48,The shadow of your smile,12,pppPsS,jjbeb
+JAZZ,48,The shadow of your smile,13,pppPsS,jjbeb
+JAZZ,48,The shadow of your smile,14,SpppP,ejjb
+JAZZ,49,The song is you,1,PupuPups,jjjjb
+JAZZ,49,The song is you,2,uppuPupuPupa,esjjjjb
+JAZZ,49,The song is you,3,upPA,esb
+JAZZ,49,The song is you,4,PpA,ejb
+JAZZ,49,The song is you,5,PpA,ejb
+JAZZ,49,The song is you,6,Suuuuupu,jbejjb
+JAZZ,49,The song is you,7,Suuuuupu,jbejjb
+JAZZ,49,The song is you,8,SaaApppSa,jbesjb
+JAZZ,49,The song is you,9,uuuAu,ejjb
+JAZZ,49,The song is you,10,uuPAu,ejjb
+JAZZ,49,The song is you,11,uuuPupuPupS,ejjjjjb
+JAZZ,49,The song is you,12,uppuPupuPupA,esjjjjb
+JAZZ,49,The song is you,13,upPA,esb
+JAZZ,49,The song is you,14,PpA,ejb
+JAZZ,49,The song is you,15,PpA,ejb
+JAZZ,50,The sorcerer,1,AAaAa,ejje
+JAZZ,50,The sorcerer,2,AApPppP,ejvb
+JAZZ,50,The sorcerer,3,PPPPP,vbe
+JAZZ,50,The sorcerer,4,ppaaaAP,eeeejbb
+JAZZ,50,The sorcerer,5,aaSaa,ejeaee
+JAZZ,50,The sorcerer,6,pppPPa,eepbaaj
+SAMBA,1,Acreditar,1,Apa,nn
+SAMBA,1,Acreditar,2,a,bg
+SAMBA,1,Acreditar,3,Apa,nn
+SAMBA,1,Acreditar,4,Pu,bn
+SAMBA,1,Acreditar,5,Apa,nn
+SAMBA,1,Acreditar,6,aPaPaPaPaPaPs,bgosssb
+SAMBA,1,Acreditar,7,a,bg
+SAMBA,1,Acreditar,8,a,cc
+SAMBA,1,Acreditar,9,PPPPPAp,grrg
+SAMBA,1,Acreditar,10,pupuaA,nrn
+SAMBA,1,Acreditar,11,uSupAsA,rrge
+SAMBA,1,Acreditar,12,PpPpPpPaA,gegrrc
+SAMBA,1,Acreditar,13,AaaAAap,nnrc
+SAMBA,1,Acreditar,14,PPAAaA,rnec
+SAMBA,1,Acreditar,15,A,n
+SAMBA,1,Acreditar,16,pp,nc
+SAMBA,1,Acreditar,17,APPpPpppppAap,guuuneb
+SAMBA,1,Acreditar,18,ppAaa,nre
+SAMBA,1,Acreditar,19,A,n
+SAMBA,1,Acreditar,20,pp,nc
+SAMBA,1,Acreditar,21,APPpPpppppAap,guuuneb
+SAMBA,1,Acreditar,22,ppAaa,nrb
+SAMBA,2,A voz do morro,1,Ppau,bbnab
+SAMBA,2,A voz do morro,2,PpPpppAuuuu,cjtnnn
+SAMBA,2,A voz do morro,3,PPppppAuuuu,cjtnnn
+SAMBA,2,A voz do morro,4,PPPPPPu,cjlnc
+SAMBA,2,A voz do morro,5,Ppau,bbnab
+SAMBA,2,A voz do morro,6,PpPpppAuuuu,cjtnnn
+SAMBA,2,A voz do morro,7,PPppppSp,cjtng
+SAMBA,2,A voz do morro,8,PPA,pn
+SAMBA,2,A voz do morro,9,uuupAap,cjnng
+SAMBA,2,A voz do morro,10,PPs,gng
+SAMBA,2,A voz do morro,11,ppAs,png
+SAMBA,2,A voz do morro,12,pppAa,gnnab
+SAMBA,2,A voz do morro,13,paApppAp,elnnm
+SAMBA,2,A voz do morro,14,ppAs,png
+SAMBA,2,A voz do morro,15,pppAaPPApa,gnnnnan
+SAMBA,3,A flor e o espinho,1,pppaP,gnnc
+SAMBA,3,A flor e o espinho,2,Pap,gng
+SAMBA,3,A flor e o espinho,3,Aaaa,nmb
+SAMBA,3,A flor e o espinho,4,Ppa,gmb
+SAMBA,3,A flor e o espinho,5,Ppa,gmb
+SAMBA,3,A flor e o espinho,6,ppPA,gnn
+SAMBA,3,A flor e o espinho,7,pPAp,nnab
+SAMBA,3,A flor e o espinho,8,PPP,nn
+SAMBA,3,A flor e o espinho,9,pppp,eraab
+SAMBA,3,A flor e o espinho,10,PPP,nn
+SAMBA,3,A flor e o espinho,11,ppupaAAu,nnnnc
+SAMBA,3,A flor e o espinho,12,PaAaaa,nnu
+SAMBA,3,A flor e o espinho,13,PPpp,gug
+SAMBA,3,A flor e o espinho,14,PPpp,cmn
+SAMBA,3,A flor e o espinho,15,PApaAAu,ugqe
+SAMBA,3,A flor e o espinho,16,App,np
+SAMBA,3,A flor e o espinho,17,pPApaAAa,qlrg
+SAMBA,3,A flor e o espinho,18,uuusu,nue
+SAMBA,3,A flor e o espinho,19,uuus,gpj
+SAMBA,3,A flor e o espinho,20,PPApP,gnle
+SAMBA,3,A flor e o espinho,21,asAp,jhc
+SAMBA,3,A flor e o espinho,22,pppaP,gnnc
+SAMBA,3,A flor e o espinho,23,Papp,gnl
+SAMBA,3,A flor e o espinho,24,Aaaa,nmb
+SAMBA,3,A flor e o espinho,25,Pp,mb
+SAMBA,3,A flor e o espinho,26,ppPA,gnn
+SAMBA,3,A flor e o espinho,27,pPAp,nnab
+SAMBA,3,A flor e o espinho,28,PPP,nn
+SAMBA,3,A flor e o espinho,29,pppp,eraab
+SAMBA,3,A flor e o espinho,30,PPP,nn
+SAMBA,3,A flor e o espinho,31,ppupaAAu,nnnnc
+SAMBA,3,A flor e o espinho,32,PaAaaa,nnu
+SAMBA,3,A flor e o espinho,33,PPpp,gug
+SAMBA,4,Agoniza mas nao morre,1,u,bab
+SAMBA,4,Agoniza mas nao morre,2,ppppPAu,nnraab
+SAMBA,4,Agoniza mas nao morre,3,ppppPAu,nnraab
+SAMBA,4,Agoniza mas nao morre,4,pPpPpppAp,gnnnnaab
+SAMBA,4,Agoniza mas nao morre,5,u,bab
+SAMBA,4,Agoniza mas nao morre,6,ppppPAu,nnraab
+SAMBA,4,Agoniza mas nao morre,7,PppppPSp,nnnnab
+SAMBA,4,Agoniza mas nao morre,8,PPaAappPpAu,gnnnlnaab
+SAMBA,4,Agoniza mas nao morre,9,u,bab
+SAMBA,4,Agoniza mas nao morre,10,ppppPA,nnr
+SAMBA,4,Agoniza mas nao morre,11,PppppPA,nnnn
+SAMBA,4,Agoniza mas nao morre,12,PpPpPpp,njpcb
+SAMBA,4,Agoniza mas nao morre,13,us,nag
+SAMBA,4,Agoniza mas nao morre,14,PPppPps,nrnag
+SAMBA,4,Agoniza mas nao morre,15,APPppppu,nngneab
+SAMBA,4,Agoniza mas nao morre,16,aaPppP,eneen
+SAMBA,5,Agora e cinza,1,Apu,naabc
+SAMBA,5,Agora e cinza,2,paAAS,etn
+SAMBA,5,Agora e cinza,3,As,bl
+SAMBA,5,Agora e cinza,4,AAS,pn
+SAMBA,5,Agora e cinza,5,aPus,lnab
+SAMBA,5,Agora e cinza,6,AuuupaPa,ncjln
+SAMBA,5,Agora e cinza,7,paApA,lnn
+SAMBA,5,Agora e cinza,8,AAAs,pnae
+SAMBA,5,Agora e cinza,9,paa,ln
+SAMBA,5,Agora e cinza,10,u,n
+SAMBA,5,Agora e cinza,11,uaPPu,tnc
+SAMBA,5,Agora e cinza,12,upPPPu,etnc
+SAMBA,5,Agora e cinza,13,papp,tn
+SAMBA,5,Agora e cinza,14,AS,r
+SAMBA,5,Agora e cinza,15,PpppAp,etnc
+SAMBA,5,Agora e cinza,16,aPPPPu,ernc
+SAMBA,5,Agora e cinza,17,paApaA,jtn
+SAMBA,6,Agua na boca,1,pPpPpPpPPp,buvr
+SAMBA,6,Agua na boca,2,aaap,bln
+SAMBA,6,Agua na boca,3,Apa,bnc
+SAMBA,6,Agua na boca,4,pPpPpPpPPp,gauvr
+SAMBA,6,Agua na boca,5,aaap,bln
+SAMBA,6,Agua na boca,6,Pua,bnc
+SAMBA,6,Agua na boca,7,suu,gajb
+SAMBA,6,Agua na boca,8,pp,nc
+SAMBA,6,Agua na boca,9,aaau,nnc
+SAMBA,6,Agua na boca,10,AAAPpp,gjbnab
+SAMBA,6,Agua na boca,11,suuu,gajl
+SAMBA,6,Agua na boca,12,ppuaAA,nnmb
+SAMBA,6,Agua na boca,13,Aupp,ebjb
+SAMBA,6,Agua na boca,14,ApupP,nnj
+SAMBA,6,Agua na boca,15,suuu,gajl
+SAMBA,6,Agua na boca,16,ppuaAA,nnmb
+SAMBA,6,Agua na boca,17,Aupp,ebjb
+SAMBA,6,Agua na boca,18,ApupP,nnj
+SAMBA,6,Agua na boca,19,PPPPPpppp,nrllb
+SAMBA,6,Agua na boca,20,pppp,llb
+SAMBA,6,Agua na boca,21,ppppPPpA,lllr
+SAMBA,6,Agua na boca,22,PPPPPpppp,nrllb
+SAMBA,6,Agua na boca,23,pppp,llb
+SAMBA,6,Agua na boca,24,ppppPPPa,llrn
+SAMBA,7,Ai que saudades da Amelia,1,uuaAApppa,rnlnaab
+SAMBA,7,Ai que saudades da Amelia,2,uuAApaaa,gnmln
+SAMBA,7,Ai que saudades da Amelia,3,uuuuuAauppa,nnmlnn
+SAMBA,7,Ai que saudades da Amelia,4,uuAuppApp,nnmln
+SAMBA,7,Ai que saudades da Amelia,5,upPuuuuuppa,nnnern
+SAMBA,7,Ai que saudades da Amelia,6,AuupuapsuuP,grreph
+SAMBA,7,Ai que saudades da Amelia,7,pPppAppppA,gnmlnn
+SAMBA,7,Ai que saudades da Amelia,8,puuAuuAaAp,nnrcr
+SAMBA,7,Ai que saudades da Amelia,9,uppAppAuuppa,nntlnn
+SAMBA,7,Ai que saudades da Amelia,10,uppAppuaPupp,nntlln
+SAMBA,8,Alguem me avisou,1,PPPpppaAppAa,nnnngrg
+SAMBA,8,Alguem me avisou,2,AppaAppAa,nanlrg
+SAMBA,8,Alguem me avisou,3,PpppaaAAuppAppAu,elrnrnrg
+SAMBA,8,Alguem me avisou,4,uPusuAa,nnqc
+SAMBA,8,Alguem me avisou,5,uuusuA,nnr
+SAMBA,8,Alguem me avisou,6,uuPPpAusAAppApppApa,nrnrqrrc
+SAMBA,8,Alguem me avisou,7,uuuAsAa,nrnc
+SAMBA,8,Alguem me avisou,8,uuupsA,nnr
+SAMBA,8,Alguem me avisou,9,uupAsAppPPPapPAapu,nnlrrrrb
+SAMBA,9,Amor aventureiro,1,uuuupup,baaacjbnab
+SAMBA,9,Amor aventureiro,2,uuuAap,cjbnab
+SAMBA,9,Amor aventureiro,3,s,n
+SAMBA,9,Amor aventureiro,4,PPppPPppS,nngmlab
+SAMBA,9,Amor aventureiro,5,uuupu,cjbn
+SAMBA,9,Amor aventureiro,6,PPpppp,cjbnab
+SAMBA,9,Amor aventureiro,7,PPPPpA,jrn
+SAMBA,9,Amor aventureiro,8,aPa,nn
+SAMBA,9,Amor aventureiro,9,PpsApsSp,baaacjrn
+SAMBA,9,Amor aventureiro,10,Aaap,nnab
+SAMBA,9,Amor aventureiro,11,PpaApSp,nnnn
+SAMBA,9,Amor aventureiro,12,upppPPpu,baaacjlnaab
+SAMBA,9,Amor aventureiro,13,pppPPPa,nnnn
+SAMBA,9,Amor aventureiro,14,SuupAuuappu,nnnnnn
+SAMBA,10,Amor de poeta,1,apupS,jcbj
+SAMBA,10,Amor de poeta,2,aaupS,graj
+SAMBA,10,Amor de poeta,3,upppA,gnbj
+SAMBA,10,Amor de poeta,4,apupA,gnbj
+SAMBA,10,Amor de poeta,5,apupS,ejbj
+SAMBA,10,Amor de poeta,6,aaupA,gnbj
+SAMBA,10,Amor de poeta,7,uPPu,grc
+SAMBA,10,Amor de poeta,8,PApaaA,rgr
+SAMBA,10,Amor de poeta,9,S,bb
+SAMBA,10,Amor de poeta,10,a,bb
+SAMBA,10,Amor de poeta,11,PPaA,bebj
+SAMBA,10,Amor de poeta,12,AA,bj
+SAMBA,10,Amor de poeta,13,sAA,ebj
+SAMBA,10,Amor de poeta,14,pp,el
+SAMBA,10,Amor de poeta,15,SsA,paeb
+SAMBA,11,A vida me fez assim,1,uPpaaAp,nlll
+SAMBA,11,A vida me fez assim,2,uPpuaAp,nnrc
+SAMBA,11,A vida me fez assim,3,uuPpaS,ntn
+SAMBA,11,A vida me fez assim,4,uPpuaAp,nlll
+SAMBA,11,A vida me fez assim,5,uPpuupp,nnqc
+SAMBA,11,A vida me fez assim,6,uuPppA,nnlb
+SAMBA,11,A vida me fez assim,7,uPpuaAp,nlll
+SAMBA,11,A vida me fez assim,8,uAauupp,nnrc
+SAMBA,11,A vida me fez assim,9,PPuPPP,nrn
+SAMBA,11,A vida me fez assim,10,uuuPupp,nnll
+SAMBA,11,A vida me fez assim,11,uuaApup,pjrc
+SAMBA,11,A vida me fez assim,12,ppPPPa,pnt
+SAMBA,12,Cabide de molambo,1,upPa,nnc
+SAMBA,12,Cabide de molambo,2,uPpuuAa,prnc
+SAMBA,12,Cabide de molambo,3,uuuuppa,nrnc
+SAMBA,12,Cabide de molambo,4,uppPPPa,nrnc
+SAMBA,12,Cabide de molambo,5,AAAa,nnc
+SAMBA,12,Cabide de molambo,6,upuppSa,nrnc
+SAMBA,12,Cabide de molambo,7,uuuPPua,nrnc
+SAMBA,12,Cabide de molambo,8,aPaPaPu,nrnc
+SAMBA,13,Canta canta minha gente,1,uAaaua,jlr
+SAMBA,13,Canta canta minha gente,2,uPPuPs,rjj
+SAMBA,13,Canta canta minha gente,3,uaaauu,jlr
+SAMBA,13,Canta canta minha gente,4,uPPuPs,rjj
+SAMBA,13,Canta canta minha gente,5,uAAuAs,rjj
+SAMBA,13,Canta canta minha gente,6,uPPuPs,rjj
+SAMBA,13,Canta canta minha gente,7,AAAuAs,gjjl
+SAMBA,13,Canta canta minha gente,8,SPPuPs,gjjl
+SAMBA,13,Canta canta minha gente,9,uuauuau,vqc
+SAMBA,13,Canta canta minha gente,10,AuuuauuupAa,gvpvc
+SAMBA,13,Canta canta minha gente,11,uuauuau,vqc
+SAMBA,13,Canta canta minha gente,12,uuuAauuupAs,gvpvc
+SAMBA,13,Canta canta minha gente,13,uuauauu,vuc
+SAMBA,13,Canta canta minha gente,14,AuuuuuPusuu,gvnvc
+SAMBA,13,Canta canta minha gente,15,uuauuau,rvc
+SAMBA,13,Canta canta minha gente,16,Auuuppppppu,gvuqc
+SAMBA,13,Canta canta minha gente,17,uAaaua,jlr
+SAMBA,13,Canta canta minha gente,18,uPPuPs,rjj
+SAMBA,13,Canta canta minha gente,19,uaauuu,jlr
+SAMBA,13,Canta canta minha gente,20,uPPuPs,rjj
+SAMBA,13,Canta canta minha gente,21,uAAuAs,rjj
+SAMBA,13,Canta canta minha gente,22,AAAuAs,gjjl
+SAMBA,13,Canta canta minha gente,23,SPPuPs,gjjl
+SAMBA,14,Confessa meu bem,1,pppAapp,clnnb
+SAMBA,14,Confessa meu bem,2,pppAppp,elnnb
+SAMBA,14,Confessa meu bem,3,uPuPusA,jtnb
+SAMBA,14,Confessa meu bem,4,uPuPusA,jtnb
+SAMBA,14,Confessa meu bem,5,uPPpsuA,jtnb
+SAMBA,14,Confessa meu bem,6,uPuPusA,jtnb
+SAMBA,14,Confessa meu bem,7,uPPpsuA,jtnb
+SAMBA,14,Confessa meu bem,8,uPuPusA,jtnb
+SAMBA,14,Confessa meu bem,9,uPPpsuA,nqnb
+SAMBA,14,Confessa meu bem,10,uuApppp,ejlu
+SAMBA,14,Confessa meu bem,11,uaAapupu,eterc
+SAMBA,14,Confessa meu bem,12,uuapaAau,gnlrc
+SAMBA,14,Confessa meu bem,13,upApaaPu,gterc
+SAMBA,14,Confessa meu bem,14,PuuPua,nnjb
+SAMBA,14,Confessa meu bem,15,upupupA,jjjj
+SAMBA,14,Confessa meu bem,16,upuupA,ntj
+SAMBA,14,Confessa meu bem,17,apuupA,ntj
+SAMBA,14,Confessa meu bem,18,upsPu,ntc
+SAMBA,15,Esta nega que me da,1,uupppp,lllb
+SAMBA,15,Esta nega que me da,2,uuupppp,rllb
+SAMBA,15,Esta nega que me da,3,uupppp,lllb
+SAMBA,15,Esta nega que me da,4,uuupppp,rllb
+SAMBA,15,Esta nega que me da,5,uPPAPsu,pnjj
+SAMBA,15,Esta nega que me da,6,PuPPPsu,pnjj
+SAMBA,15,Esta nega que me da,7,uuPPPs,pnjb
+SAMBA,15,Esta nega que me da,8,PuPPpA,pnt
+SAMBA,16,Fala meu louro,1,uApppppu,nrjj
+SAMBA,16,Fala meu louro,2,uupupuau,tllj
+SAMBA,16,Fala meu louro,3,uApppppu,nrjj
+SAMBA,16,Fala meu louro,4,uupupuau,tllj
+SAMBA,16,Fala meu louro,5,PPuauPu,nlll
+SAMBA,16,Fala meu louro,6,upupuau,lllj
+SAMBA,16,Fala meu louro,7,PPuauPu,nlll
+SAMBA,16,Fala meu louro,8,upupuau,lllj
+SAMBA,16,Fala meu louro,9,uuuAp,nrab
+SAMBA,16,Fala meu louro,10,uuPau,njbb
+SAMBA,16,Fala meu louro,11,uuuAp,nrab
+SAMBA,16,Fala meu louro,12,uupAuppppu,nrnrc
+SAMBA,16,Fala meu louro,13,pPau,gtab
+SAMBA,16,Fala meu louro,14,uupAuppppu,nrnrc
+SAMBA,16,Fala meu louro,15,pPPu,gtab
+SAMBA,16,Fala meu louro,16,PPPpp,njbb
+SAMBA,16,Fala meu louro,17,uupa,ejbb
+SAMBA,16,Fala meu louro,18,PPPpp,njl
+SAMBA,16,Fala meu louro,19,puupupu,etjj
+SAMBA,16,Fala meu louro,20,aPaPauu,jljbb
+SAMBA,16,Fala meu louro,21,puupupu,etjj
+SAMBA,16,Fala meu louro,22,aPaPaA,jljb
+SAMBA,16,Fala meu louro,23,uupa,ejbb
+SAMBA,16,Fala meu louro,24,PPPpp,njbb
+SAMBA,16,Fala meu louro,25,uupa,ejbb
+SAMBA,16,Fala meu louro,26,PPPpp,njl
+SAMBA,16,Fala meu louro,27,puupupu,etjj
+SAMBA,16,Fala meu louro,28,aPaPauu,jljbb
+SAMBA,16,Fala meu louro,29,puupupu,etjj
+SAMBA,16,Fala meu louro,30,aPaPaA,jljb
+SAMBA,17,Jura,1,p,l
+SAMBA,17,Jura,2,p,l
+SAMBA,17,Jura,3,p,l
+SAMBA,17,Jura,4,Aap,nn
+SAMBA,17,Jura,5,p,l
+SAMBA,17,Jura,6,PPPA,ere
+SAMBA,17,Jura,7,Ppa,er
+SAMBA,17,Jura,8,PPP,er
+SAMBA,17,Jura,9,aaapaa,ejjh
+SAMBA,17,Jura,10,p,gg
+SAMBA,17,Jura,11,p,l
+SAMBA,17,Jura,12,p,l
+SAMBA,17,Jura,13,Aap,nn
+SAMBA,17,Jura,14,uPPpppPp,rner
+SAMBA,17,Jura,15,pPA,er
+SAMBA,17,Jura,16,ApaApap,gjlr
+SAMBA,17,Jura,17,Suu,gr
+SAMBA,17,Jura,18,AaAusAupsA,nnnraj
+SAMBA,17,Jura,19,Sup,gr
+SAMBA,17,Jura,20,AaAusAupps,nnnraj
+SAMBA,18,Macaco olha o teu rabo,1,AppApsu,njtc
+SAMBA,18,Macaco olha o teu rabo,2,AppAsu,njlc
+SAMBA,18,Macaco olha o teu rabo,3,ppAps,ejr
+SAMBA,18,Macaco olha o teu rabo,4,upppApa,jjtc
+SAMBA,18,Macaco olha o teu rabo,5,AppApsu,njtc
+SAMBA,18,Macaco olha o teu rabo,6,AppAsu,njlc
+SAMBA,18,Macaco olha o teu rabo,7,ppApa,ejr
+SAMBA,18,Macaco olha o teu rabo,8,upppApa,jjtc
+SAMBA,18,Macaco olha o teu rabo,9,upup,jnc
+SAMBA,18,Macaco olha o teu rabo,10,uPupuup,jjtc
+SAMBA,18,Macaco olha o teu rabo,11,upAp,jpc
+SAMBA,18,Macaco olha o teu rabo,12,pupPpp,ejrc
+SAMBA,18,Macaco olha o teu rabo,13,upup,jnc
+SAMBA,18,Macaco olha o teu rabo,14,uPupuup,jjtc
+SAMBA,18,Macaco olha o teu rabo,15,upAp,jpc
+SAMBA,18,Macaco olha o teu rabo,16,pupPpp,ejrc
+SAMBA,19,Me deixa em paz,1,uAuupPa,jtnaab
+SAMBA,19,Me deixa em paz,2,PPppaaA,jlnn
+SAMBA,19,Me deixa em paz,3,PPaAAuu,jlnn
+SAMBA,19,Me deixa em paz,4,PppaApp,gaelnn
+SAMBA,19,Me deixa em paz,5,pppuPa,jlnc
+SAMBA,19,Me deixa em paz,6,pPaa,bbnc
+SAMBA,19,Me deixa em paz,7,pppPa,jln
+SAMBA,19,Me deixa em paz,8,PAA,bbn
+SAMBA,19,Me deixa em paz,9,uuuuppaAAa,ncjtnab
+SAMBA,19,Me deixa em paz,10,pppp,rn
+SAMBA,19,Me deixa em paz,11,pau,bbn
+SAMBA,20,Mora na filosofia,1,pppPPPaa,baaaajtnc
+SAMBA,20,Mora na filosofia,2,uuuu,pnc
+SAMBA,20,Mora na filosofia,3,aaPPpa,nrn
+SAMBA,20,Mora na filosofia,4,uuuu,nnc
+SAMBA,20,Mora na filosofia,5,ppPPp,nrc
+SAMBA,20,Mora na filosofia,6,s,bb
+SAMBA,20,Mora na filosofia,7,uuuup,nrab
+SAMBA,20,Mora na filosofia,8,uuA,pn
+SAMBA,20,Mora na filosofia,9,uupp,pnc
+SAMBA,20,Mora na filosofia,10,s,bb
+SAMBA,20,Mora na filosofia,11,uuuup,nrab
+SAMBA,20,Mora na filosofia,12,uuA,nn
+SAMBA,20,Mora na filosofia,13,uupp,pnc
+SAMBA,20,Mora na filosofia,14,uupppPPPsu,gnmlnn
+SAMBA,20,Mora na filosofia,15,uuuuApau,nmlnag
+SAMBA,20,Mora na filosofia,16,auAp,baarab
+SAMBA,20,Mora na filosofia,17,uuuuauAp,nmlnab
+SAMBA,20,Mora na filosofia,18,uuupuuPpas,nnjlnab
+SAMBA,20,Mora na filosofia,19,uuupppPpp,nnnbnc
+SAMBA,21,O meu nome ja caiu no esquecimento,1,Au,nc
+SAMBA,21,O meu nome ja caiu no esquecimento,2,uauAuaaa,nrnn
+SAMBA,21,O meu nome ja caiu no esquecimento,3,uAu,rc
+SAMBA,21,O meu nome ja caiu no esquecimento,4,upaPpa,nlr
+SAMBA,21,O meu nome ja caiu no esquecimento,5,uuuuppu,prng
+SAMBA,21,O meu nome ja caiu no esquecimento,6,ppppppP,nrng
+SAMBA,21,O meu nome ja caiu no esquecimento,7,uuuuup,nrn
+SAMBA,21,O meu nome ja caiu no esquecimento,8,uPu,rg
+SAMBA,21,O meu nome ja caiu no esquecimento,9,PPPaPP,nlr
+SAMBA,21,O meu nome ja caiu no esquecimento,10,PPPaa,pnn
+SAMBA,21,O meu nome ja caiu no esquecimento,11,PPPapp,nlr
+SAMBA,21,O meu nome ja caiu no esquecimento,12,uuuuppu,grrg
+SAMBA,21,O meu nome ja caiu no esquecimento,13,uuuupp,grr
+SAMBA,21,O meu nome ja caiu no esquecimento,14,uupaPPu,etrg
+SAMBA,21,O meu nome ja caiu no esquecimento,15,PPpppp,njr
+SAMBA,21,O meu nome ja caiu no esquecimento,16,ppaa,pnc
+SAMBA,21,O meu nome ja caiu no esquecimento,17,PPAppAs,nlrc
+SAMBA,21,O meu nome ja caiu no esquecimento,18,uPPP,tn
+SAMBA,21,O meu nome ja caiu no esquecimento,19,ppaPppp,nrnc
+SAMBA,22,Pelo telefone,1,uuuPP,uq
+SAMBA,22,Pelo telefone,2,ppppA,uq
+SAMBA,22,Pelo telefone,3,ppApa,uq
+SAMBA,22,Pelo telefone,4,uuPP,pq
+SAMBA,22,Pelo telefone,5,ppppA,uq
+SAMBA,22,Pelo telefone,6,pppPp,ur
+SAMBA,22,Pelo telefone,7,Aa,bl
+SAMBA,22,Pelo telefone,8,pppppAppp,ntnnb
+SAMBA,22,Pelo telefone,9,Aa,bl
+SAMBA,22,Pelo telefone,10,pppppAppp,ntnnb
+SAMBA,22,Pelo telefone,11,uuuaPau,erjh
+SAMBA,22,Pelo telefone,12,uuuaPau,erjh
+SAMBA,22,Pelo telefone,13,uuuaPau,ertc
+SAMBA,22,Pelo telefone,14,uuuupAuuppppppu,pnjjjjjj
+SAMBA,22,Pelo telefone,15,uppa,pnc
+SAMBA,22,Pelo telefone,16,AaA,glb
+SAMBA,22,Pelo telefone,17,ppp,gr
+SAMBA,22,Pelo telefone,18,AaA,glb
+SAMBA,22,Pelo telefone,19,pppa,grc
+SAMBA,22,Pelo telefone,20,AaA,glb
+SAMBA,22,Pelo telefone,21,ppp,gr
+SAMBA,22,Pelo telefone,22,AaA,glb
+SAMBA,22,Pelo telefone,23,uppa,grc
+SAMBA,22,Pelo telefone,24,AaAAupps,glrnb
+SAMBA,22,Pelo telefone,25,AaA,glb
+SAMBA,22,Pelo telefone,26,ppsa,grc
+SAMBA,22,Pelo telefone,27,AaAauSp,glrn
+SAMBA,23,Quem sao eles,1,uuuuppu,njjj
+SAMBA,23,Quem sao eles,2,aAaAaaaA,jjjt
+SAMBA,23,Quem sao eles,3,AaApppPpp,urtc
+SAMBA,23,Quem sao eles,4,AA,bbb
+SAMBA,23,Quem sao eles,5,AaApppPpp,urtc
+SAMBA,23,Quem sao eles,6,uuuAAaAa,nrlj
+SAMBA,23,Quem sao eles,7,uuuAAaAa,nrlj
+SAMBA,23,Quem sao eles,8,uuuAAaAa,nrlj
+SAMBA,23,Quem sao eles,9,uuupaap,errb
+SAMBA,23,Quem sao eles,10,uuupaap,errb
+SAMBA,23,Quem sao eles,11,uupuuupuup,glvrb
+SAMBA,23,Quem sao eles,12,uupuup,bnrb
+SAMBA,23,Quem sao eles,13,uupuup,bnrb
+SAMBA,24,Vai saudade,1,Appp,babng
+SAMBA,24,Vai saudade,2,uuup,nnc
+SAMBA,24,Vai saudade,3,pAAppp,naaaababng
+SAMBA,24,Vai saudade,4,paAp,ger
+SAMBA,24,Vai saudade,5,PPPpp,jbnab
+SAMBA,24,Vai saudade,6,pApa,jbn
+SAMBA,24,Vai saudade,7,Appp,babng
+SAMBA,24,Vai saudade,8,uuup,nnc
+SAMBA,24,Vai saudade,9,p,n
+SAMBA,25,Se voce jurar,1,Pauu,rn
+SAMBA,25,Se voce jurar,2,Aauu,rn
+SAMBA,25,Se voce jurar,3,aaaAAAp,bjrn
+SAMBA,25,Se voce jurar,4,pa,gn
+SAMBA,25,Se voce jurar,5,Apapp,pnn
+SAMBA,25,Se voce jurar,6,Ppu,rc
+SAMBA,25,Se voce jurar,7,uppPP,ern
+SAMBA,25,Se voce jurar,8,uuuPPu,jlnc
+SAMBA,25,Se voce jurar,9,uuuPPu,etnc
+SAMBA,25,Se voce jurar,10,pppPPa,jtn
+SAMBA,25,Se voce jurar,11,upPPP,etn
+SAMBA,25,Se voce jurar,12,uuppPaa,ejrn
+SAMBA,25,Se voce jurar,13,PApAp,ejr
+SAMBA,26,Papagaio come milho,1,PaApaPppSu,trvc
+SAMBA,26,Papagaio come milho,2,aApaPppuu,nrqj
+SAMBA,26,Papagaio come milho,3,PaApaPppSu,urvc
+SAMBA,26,Papagaio come milho,4,aApaPppuu,nrqj
+SAMBA,26,Papagaio come milho,5,PuauauuApupp,bjljjjj
+SAMBA,26,Papagaio come milho,6,PuauauuApupa,bjljjjj
+SAMBA,26,Papagaio come milho,7,uauauAu,jjte
+SAMBA,26,Papagaio come milho,8,uauppAu,jjjj
+SAMBA,26,Papagaio come milho,9,uauauAu,jjte
+SAMBA,26,Papagaio come milho,10,uauppau,jjjh
+SAMBA,27,Adeus batucada,1,A,n
+SAMBA,27,Adeus batucada,2,a,n
+SAMBA,27,Adeus batucada,3,uupppa,pvc
+SAMBA,27,Adeus batucada,4,upppa,vh
+SAMBA,27,Adeus batucada,5,AAAppPPa,gvbnb
+SAMBA,27,Adeus batucada,6,uup,nbab
+SAMBA,27,Adeus batucada,7,Aa,ng
+SAMBA,27,Adeus batucada,8,upppppa,vrg
+SAMBA,27,Adeus batucada,9,uuuPaAp,uvg
+SAMBA,27,Adeus batucada,10,PaAppppP,utnaab
+SAMBA,27,Adeus batucada,11,A,n
+SAMBA,27,Adeus batucada,12,a,n
+SAMBA,27,Adeus batucada,13,uupppa,pvc
+SAMBA,27,Adeus batucada,14,upppa,vh
+SAMBA,27,Adeus batucada,15,AAAppPPs,gvbnb
+SAMBA,27,Adeus batucada,16,uup,nbab
+SAMBA,27,Adeus batucada,17,Aa,ng
+SAMBA,27,Adeus batucada,18,upppppa,vrg
+SAMBA,27,Adeus batucada,19,uuuPpAp,uvg
+SAMBA,27,Adeus batucada,20,PpApppap,utnaab
+SAMBA,27,Adeus batucada,21,uuuuppup,ggptl
+SAMBA,27,Adeus batucada,22,Sp,gcg
+SAMBA,27,Adeus batucada,23,uPpupPSa,pnql
+SAMBA,27,Adeus batucada,24,Ap,gcg
+SAMBA,27,Adeus batucada,25,ppAAaaA,vv
+SAMBA,27,Adeus batucada,26,AAAAuu,pvag
+SAMBA,27,Adeus batucada,27,uppAp,gvc
+SAMBA,27,Adeus batucada,28,uppPa,gve
+SAMBA,27,Adeus batucada,29,app,nl
+SAMBA,27,Adeus batucada,30,uuppup,ptl
+SAMBA,27,Adeus batucada,31,Sp,gcg
+SAMBA,28,Brasil pandeiro,1,uuaAuuuuuuPuuupuapp,uvvvrn
+SAMBA,28,Brasil pandeiro,2,uuuuuuuuuuuuuuupp,uvvvt
+SAMBA,28,Brasil pandeiro,3,aPAaa,njj
+SAMBA,28,Brasil pandeiro,4,app,nn
+SAMBA,28,Brasil pandeiro,5,apPs,nng
+SAMBA,28,Brasil pandeiro,6,uupPuupPuuaPPAsu,uvvvn
+SAMBA,28,Brasil pandeiro,7,p,n
+SAMBA,28,Brasil pandeiro,8,S,n
+SAMBA,28,Brasil pandeiro,9,uuuppSp,nnrc
+SAMBA,28,Brasil pandeiro,10,paApPpp,gqgnc
+SAMBA,28,Brasil pandeiro,11,papsAaPAa,gnrnn
+SAMBA,28,Brasil pandeiro,12,uuuppSp,nnrg
+SAMBA,28,Brasil pandeiro,13,pPpppAppa,nnnnl
+SAMBA,28,Brasil pandeiro,14,ppp,ncb
+SAMBA,28,Brasil pandeiro,15,uuuPPSp,prnc
+SAMBA,28,Brasil pandeiro,16,pPpaApa,nrng
+SAMBA,28,Brasil pandeiro,17,uuuPPP,nnhb
+SAMBA,28,Brasil pandeiro,18,ppp,ejb
+SAMBA,28,Brasil pandeiro,19,P,n
+SAMBA,28,Brasil pandeiro,20,uuuppSp,nnrc
+SAMBA,28,Brasil pandeiro,21,paApPpp,gqgnc
+SAMBA,28,Brasil pandeiro,22,PpppAs,gnjl
+SAMBA,29,Festa para um rei negro,1,au,bl
+SAMBA,29,Festa para um rei negro,2,au,bl
+SAMBA,29,Festa para um rei negro,3,uauu,jr
+SAMBA,29,Festa para um rei negro,4,uauu,jr
+SAMBA,29,Festa para um rei negro,5,au,bl
+SAMBA,29,Festa para um rei negro,6,au,bl
+SAMBA,29,Festa para um rei negro,7,uauu,jr
+SAMBA,29,Festa para um rei negro,8,uauu,jr
+SAMBA,29,Festa para um rei negro,9,pp,je
+SAMBA,29,Festa para um rei negro,10,ppPPPpau,betnaj
+SAMBA,29,Festa para um rei negro,11,PPPa,gebn
+SAMBA,29,Festa para um rei negro,12,ppPPaAa,gaetnae
+SAMBA,29,Festa para um rei negro,13,ppPPaP,gaetn
+SAMBA,29,Festa para um rei negro,14,ppPPPpau,gaejraj
+SAMBA,29,Festa para um rei negro,15,ppuPPP,gaetn
+SAMBA,29,Festa para um rei negro,16,Paa,gaabgg
+SAMBA,29,Festa para um rei negro,17,ppuAupupup,gnnnnn
+SAMBA,30,Exaltacao a Mangueira,1,uuuuuuPPaa,ncjtnab
+SAMBA,30,Exaltacao a Mangueira,2,PPPs,pnaab
+SAMBA,30,Exaltacao a Mangueira,3,pPs,naabg
+SAMBA,30,Exaltacao a Mangueira,4,uuuuuuuuua,ncjrnab
+SAMBA,30,Exaltacao a Mangueira,5,PPPa,pnae
+SAMBA,30,Exaltacao a Mangueira,6,aA,bn
+SAMBA,30,Exaltacao a Mangueira,7,uuuuuuPpp,gnnnanab
+SAMBA,30,Exaltacao a Mangueira,8,Ppuuuuu,rnnb
+SAMBA,30,Exaltacao a Mangueira,9,uPpppPA,pnnn
+SAMBA,30,Exaltacao a Mangueira,10,SAsA,naabn
+SAMBA,30,Exaltacao a Mangueira,11,PPsAPPa,jlnaabg
+SAMBA,30,Exaltacao a Mangueira,12,uuPapPaau,nngcqg
+SAMBA,30,Exaltacao a Mangueira,13,PAAp,pnag
+SAMBA,30,Exaltacao a Mangueira,14,Pu,ccg
+SAMBA,30,Exaltacao a Mangueira,15,AAApppAppaP,nnannrc
+SAMBA,30,Exaltacao a Mangueira,16,Ppuuua,rnce
+SAMBA,30,Exaltacao a Mangueira,17,uuupppu,nnre
+SAMBA,31,Foi um rio que passou em minha vida,1,Pap,caang
+SAMBA,31,Foi um rio que passou em minha vida,2,PPpppPAs,nnnng
+SAMBA,31,Foi um rio que passou em minha vida,3,PPpppPAs,nnnng
+SAMBA,31,Foi um rio que passou em minha vida,4,AAApus,nngn
+SAMBA,31,Foi um rio que passou em minha vida,5,ApAppppaA,nnnrc
+SAMBA,31,Foi um rio que passou em minha vida,6,APPaaaA,najln
+SAMBA,31,Foi um rio que passou em minha vida,7,Suuupppaap,nntnn
+SAMBA,31,Foi um rio que passou em minha vida,8,p,n
+SAMBA,31,Foi um rio que passou em minha vida,9,aaPaaaS,nnnn
+SAMBA,31,Foi um rio que passou em minha vida,10,Suuupppaap,nntnn
+SAMBA,31,Foi um rio que passou em minha vida,11,p,n
+SAMBA,31,Foi um rio que passou em minha vida,12,aaPaaaP,nnnn
+SAMBA,31,Foi um rio que passou em minha vida,13,A,n
+SAMBA,31,Foi um rio que passou em minha vida,14,aa,gan
+SAMBA,31,Foi um rio que passou em minha vida,15,apPPPaa,ntme
+SAMBA,31,Foi um rio que passou em minha vida,16,uaPPPaa,ntng
+SAMBA,31,Foi um rio que passou em minha vida,17,Ppuppaa,nnnbb
+SAMBA,31,Foi um rio que passou em minha vida,18,pppaApp,caelnn
+SAMBA,31,Foi um rio que passou em minha vida,19,AAAppap,rnng
+SAMBA,31,Foi um rio que passou em minha vida,20,PPppPA,jtn
+SAMBA,31,Foi um rio que passou em minha vida,21,uPaaaaPaAs,gngtpn
+SAMBA,31,Foi um rio que passou em minha vida,22,Pp,ng
+SAMBA,31,Foi um rio que passou em minha vida,23,Sp,ng
+SAMBA,31,Foi um rio que passou em minha vida,24,upppppPa,nnnng
+SAMBA,31,Foi um rio que passou em minha vida,25,pppPPp,cjln
+SAMBA,31,Foi um rio que passou em minha vida,26,pppAa,gaapng
+SAMBA,31,Foi um rio que passou em minha vida,27,aaPapA,jtn
+SAMBA,31,Foi um rio que passou em minha vida,28,uuuuAappa,pnngng
+SAMBA,31,Foi um rio que passou em minha vida,29,ppApppa,gmrcb
+SAMBA,31,Foi um rio que passou em minha vida,30,pppPPa,gnrc
+SAMBA,31,Foi um rio que passou em minha vida,31,sPPAsPPAS,nnnnn
+SAMBA,31,Foi um rio que passou em minha vida,32,Aapp,nnc
+SAMBA,31,Foi um rio que passou em minha vida,33,Aapp,nnc
+SAMBA,31,Foi um rio que passou em minha vida,34,PPpppApsAAp,jrnnng
+SAMBA,31,Foi um rio que passou em minha vida,35,upppaAapS,nmlnn
+SAMBA,31,Foi um rio que passou em minha vida,36,PPpppApsAAp,jrnnng
+SAMBA,31,Foi um rio que passou em minha vida,37,upppaAapu,nmlnn
+SAMBA,32,Os cinco bailes da historia do Rio,1,pp,eaeg
+SAMBA,32,Os cinco bailes da historia do Rio,2,PaP,gaabn
+SAMBA,32,Os cinco bailes da historia do Rio,3,uupppPa,nnrc
+SAMBA,32,Os cinco bailes da historia do Rio,4,PPpppPu,nnjh
+SAMBA,32,Os cinco bailes da historia do Rio,5,uAaupp,gjann
+SAMBA,32,Os cinco bailes da historia do Rio,6,uuu,nl
+SAMBA,32,Os cinco bailes da historia do Rio,7,ApupAp,nnpg
+SAMBA,32,Os cinco bailes da historia do Rio,8,PPpApp,njle
+SAMBA,32,Os cinco bailes da historia do Rio,9,uPpPppaA,gannre
+SAMBA,32,Os cinco bailes da historia do Rio,10,Pp,ne
+SAMBA,32,Os cinco bailes da historia do Rio,11,uPPPPPaA,nnjt
+SAMBA,32,Os cinco bailes da historia do Rio,12,uAupaa,nnng
+SAMBA,32,Os cinco bailes da historia do Rio,13,uuup,nnae
+SAMBA,32,Os cinco bailes da historia do Rio,14,uupPPu,nrcg
+SAMBA,32,Os cinco bailes da historia do Rio,15,pApppPppp,gnnnnc
+SAMBA,32,Os cinco bailes da historia do Rio,16,pPpppPa,ntng
+SAMBA,32,Os cinco bailes da historia do Rio,17,AuPpPP,naeln
+SAMBA,32,Os cinco bailes da historia do Rio,18,pApapApapApa,gnnnnnj
+SAMBA,32,Os cinco bailes da historia do Rio,19,AAA,nn
+SAMBA,32,Os cinco bailes da historia do Rio,20,a,bg
+SAMBA,32,Os cinco bailes da historia do Rio,21,uuu,nn
+SAMBA,32,Os cinco bailes da historia do Rio,22,Ppppa,nnge
+SAMBA,32,Os cinco bailes da historia do Rio,23,PpppppA,ngncn
+SAMBA,32,Os cinco bailes da historia do Rio,24,u,n
+SAMBA,32,Os cinco bailes da historia do Rio,25,PPPPaPa,nnrg
+SAMBA,32,Os cinco bailes da historia do Rio,26,uuuu,nnc
+SAMBA,32,Os cinco bailes da historia do Rio,27,APPaP,nnec
+SAMBA,32,Os cinco bailes da historia do Rio,28,SaApaP,nanbcb
+SAMBA,32,Os cinco bailes da historia do Rio,29,uu,ng
+SAMBA,32,Os cinco bailes da historia do Rio,30,pPAu,gnn
+SAMBA,32,Os cinco bailes da historia do Rio,31,pp,en
+SAMBA,32,Os cinco bailes da historia do Rio,32,psSp,cbng
+SAMBA,32,Os cinco bailes da historia do Rio,33,PPpp,gnn
+SAMBA,32,Os cinco bailes da historia do Rio,34,uu,nab
+SAMBA,32,Os cinco bailes da historia do Rio,35,Appu,nne
+SAMBA,32,Os cinco bailes da historia do Rio,36,PpaAp,ncng
+SAMBA,33,Coisa de pele,1,suuu,nr
+SAMBA,33,Coisa de pele,2,Ppppup,nvg
+SAMBA,33,Coisa de pele,3,Suuu,nr
+SAMBA,33,Coisa de pele,4,PPppPa,nvg
+SAMBA,33,Coisa de pele,5,Auuu,nr
+SAMBA,33,Coisa de pele,6,Auuu,nr
+SAMBA,33,Coisa de pele,7,Auuua,nrg
+SAMBA,33,Coisa de pele,8,uuuupPAp,nrte
+SAMBA,33,Coisa de pele,9,suuu,nr
+SAMBA,33,Coisa de pele,10,PPppupuuPPs,uruu
+SAMBA,33,Coisa de pele,11,Auuup,nqe
+SAMBA,33,Coisa de pele,12,PPppAaApaAa,uuur
+SAMBA,33,Coisa de pele,13,puuupPA,nrt
+SAMBA,33,Coisa de pele,14,pAuuuppa,uut
+SAMBA,33,Coisa de pele,15,SuuuppA,nuu
+SAMBA,33,Coisa de pele,16,SuuppApp,nurac
+SAMBA,33,Coisa de pele,17,uppS,nt
+SAMBA,33,Coisa de pele,18,Paa,ebn
+SAMBA,33,Coisa de pele,19,SppppaSppaPPP,nrrsr
+SAMBA,33,Coisa de pele,20,uppS,nt
+SAMBA,33,Coisa de pele,21,Paa,ebn
+SAMBA,33,Coisa de pele,22,SppppaSppaPPp,nrrsr
+SAMBA,34,Isaura,1,PpPppa,gaebnn
+SAMBA,34,Isaura,2,AAAaPa,cjln
+SAMBA,34,Isaura,3,uappp,ern
+SAMBA,34,Isaura,4,AApsAPPppap,jlngrj
+SAMBA,34,Isaura,5,PPPPap,nnr
+SAMBA,34,Isaura,6,aaPaap,nrn
+SAMBA,34,Isaura,7,uppuppu,nrng
+SAMBA,34,Isaura,8,uppupp,nrn
+SAMBA,34,Isaura,9,uppppp,nrn
+SAMBA,34,Isaura,10,upppap,nnr
+SAMBA,34,Isaura,11,Ppppppa,nrng
+SAMBA,34,Isaura,12,PPaAaAaAaAa,nrnnnb
+SAMBA,35,Palpite infeliz,1,Spp,pn
+SAMBA,35,Palpite infeliz,2,ppppA,jln
+SAMBA,35,Palpite infeliz,3,Aap,pn
+SAMBA,35,Palpite infeliz,4,PPppA,jln
+SAMBA,35,Palpite infeliz,5,uupaApPaa,gnajlnc
+SAMBA,35,Palpite infeliz,6,ppAppa,gnln
+SAMBA,35,Palpite infeliz,7,APPpppPP,elnnn
+SAMBA,35,Palpite infeliz,8,uaAPPPPPs,ngnrn
+SAMBA,35,Palpite infeliz,9,PpSppPppP,nnajln
+SAMBA,35,Palpite infeliz,10,Spppppp,ejrn
+SAMBA,35,Palpite infeliz,11,Sppa,nnae
+SAMBA,35,Palpite infeliz,12,SppppppPSppa,ernnnpae
+SAMBA,35,Palpite infeliz,13,Spp,pn
+SAMBA,35,Palpite infeliz,14,Spp,pn
+SAMBA,35,Palpite infeliz,15,uppuPPP,pnnn
+SAMBA,35,Palpite infeliz,16,PPa,pn
+SAMBA,35,Palpite infeliz,17,pPppP,jln
+SAMBA,36,Falsa baiana,1,AuaAuaAuaAusAu,nnrrrh
+SAMBA,36,Falsa baiana,2,AuaSuaaAAAu,grrvc
+SAMBA,36,Falsa baiana,3,AuaAauuuuPs,gtvqg
+SAMBA,36,Falsa baiana,4,uuuSu,gvc
+SAMBA,36,Falsa baiana,5,AuaAauuAupu,gtvrc
+SAMBA,36,Falsa baiana,6,uPpa,fsb
+SAMBA,36,Falsa baiana,7,uupuAu,pvg
+SAMBA,36,Falsa baiana,8,AuaAu,grh
+SAMBA,36,Falsa baiana,9,AuaPu,grh
+SAMBA,36,Falsa baiana,10,PuaAu,grh
+SAMBA,36,Falsa baiana,11,AuaAu,grh
+SAMBA,36,Falsa baiana,12,AuaAu,grh
+SAMBA,36,Falsa baiana,13,PuaA,grb
+SAMBA,36,Falsa baiana,14,upAaap,urb
+SAMBA,36,Falsa baiana,15,uuuSu,gvc
+SAMBA,36,Falsa baiana,16,uuusu,gvc
+SAMBA,36,Falsa baiana,17,uPPAp,gve
+SAMBA,36,Falsa baiana,18,aapu,gqb
+SAMBA,36,Falsa baiana,19,AuaAu,grh
+SAMBA,36,Falsa baiana,20,AAAsuAauPa,grrrb
+SAMBA,37,Apoteose ao samba,1,a,bab
+SAMBA,37,Apoteose ao samba,2,uSuuuua,jtnaab
+SAMBA,37,Apoteose ao samba,3,uSuuuua,jtnaab
+SAMBA,37,Apoteose ao samba,4,uuupA,jln
+SAMBA,37,Apoteose ao samba,5,uuuuuupupAp,jtnnng
+SAMBA,37,Apoteose ao samba,6,pPPua,sbn
+SAMBA,37,Apoteose ao samba,7,uuuuuuupupAp,ejtnejl
+SAMBA,37,Apoteose ao samba,8,PPAappppuAa,ejtnnn
+SAMBA,37,Apoteose ao samba,9,a,bab
+SAMBA,37,Apoteose ao samba,10,uSuuuua,jtnaab
+SAMBA,37,Apoteose ao samba,11,uSuuuua,jtnaab
+SAMBA,37,Apoteose ao samba,12,uupA,jbn
+SAMBA,37,Apoteose ao samba,13,PPpppPPapPPapu,jstnnnc
+SAMBA,37,Apoteose ao samba,14,uuuuAuuuupu,rnrnbb
+SAMBA,37,Apoteose ao samba,15,Suuuuuuusuu,njtnaob
+SAMBA,37,Apoteose ao samba,16,PPppA,sbn
+SAMBA,37,Apoteose ao samba,17,uuuuuuuusuu,jjtnaob
+SAMBA,37,Apoteose ao samba,18,uPPppaPPP,ncjtn
+SAMBA,37,Apoteose ao samba,19,appAappAuppPP,bsbsjsb
+SAMBA,37,Apoteose ao samba,20,uuuPpp,lhob
+SAMBA,37,Apoteose ao samba,21,paapu,jjj
+SAMBA,37,Apoteose ao samba,22,ppuAAAu,ornc
+SAMBA,37,Apoteose ao samba,23,uppPApaPa,ejjrn
+SAMBA,38,Beija-me,1,ua,bn
+SAMBA,38,Beija-me,2,PPppPpAau,cjtnan
+SAMBA,38,Beija-me,3,up,bn
+SAMBA,38,Beija-me,4,PPppAaAau,cjtnan
+SAMBA,38,Beija-me,5,pu,bn
+SAMBA,38,Beija-me,6,PPppPPAp,ejtnaab
+SAMBA,38,Beija-me,7,uupP,bub
+SAMBA,38,Beija-me,8,Aap,nabb
+SAMBA,38,Beija-me,9,PPppaaA,cjtn
+SAMBA,38,Beija-me,10,PApppAA,jtnc
+SAMBA,38,Beija-me,11,PApppA,jtn
+SAMBA,38,Beija-me,12,pAppPaa,jtnc
+SAMBA,38,Beija-me,13,pApaAa,jtn
+SAMBA,38,Beija-me,14,PApppAu,clpne
+SAMBA,38,Beija-me,15,PPPPPp,jtn
+SAMBA,38,Beija-me,16,PPpPPPA,jtnc
+SAMBA,38,Beija-me,17,aaApAp,jtn
+SAMBA,39,Eu queria um retratinho de voce,1,SuAuaupup,ejjjr
+SAMBA,39,Eu queria um retratinho de voce,2,AuAuaupup,ejjjr
+SAMBA,39,Eu queria um retratinho de voce,3,ppPAAApA,ssbn
+SAMBA,39,Eu queria um retratinho de voce,4,puauAuapPA,ngjjub
+SAMBA,39,Eu queria um retratinho de voce,5,SuAuaupup,ejjjr
+SAMBA,39,Eu queria um retratinho de voce,6,AuAuaupup,ejjjr
+SAMBA,39,Eu queria um retratinho de voce,7,ppPAAApA,ssbn
+SAMBA,39,Eu queria um retratinho de voce,8,uppPAAA,nnsb
+SAMBA,39,Eu queria um retratinho de voce,9,ppspPSuuua,nnjjr
+SAMBA,39,Eu queria um retratinho de voce,10,ppAppAppAppA,tttv
+SAMBA,39,Eu queria um retratinho de voce,11,AppAppAaP,gssbn
+SAMBA,39,Eu queria um retratinho de voce,12,ppAppAppApppu,rrrrbb
+SAMBA,39,Eu queria um retratinho de voce,13,uauAuauA,jrejb
+SAMBA,40,Feitio de oracao,1,su,nc
+SAMBA,40,Feitio de oracao,2,PAAup,nraab
+SAMBA,40,Feitio de oracao,3,apu,nn
+SAMBA,40,Feitio de oracao,4,AAAup,rnaab
+SAMBA,40,Feitio de oracao,5,A,n
+SAMBA,40,Feitio de oracao,6,ApppPP,nrn
+SAMBA,40,Feitio de oracao,7,ApppPP,nrn
+SAMBA,40,Feitio de oracao,8,pppuua,sln
+SAMBA,40,Feitio de oracao,9,PPPu,pnc
+SAMBA,40,Feitio de oracao,10,pppAap,nrn
+SAMBA,40,Feitio de oracao,11,pPSappA,srn
+SAMBA,40,Feitio de oracao,12,pPPP,rn
+SAMBA,40,Feitio de oracao,13,pPPu,pnc
+SAMBA,40,Feitio de oracao,14,pppPPPu,nrnc
+SAMBA,40,Feitio de oracao,15,pPPu,pnc
+SAMBA,40,Feitio de oracao,16,pppPPP,nrn
+SAMBA,41,Nega maluca,1,AuuuuPPu,grrh
+SAMBA,41,Nega maluca,2,uuPPuauuPs,grrrb
+SAMBA,41,Nega maluca,3,uuuuPPu,rrh
+SAMBA,41,Nega maluca,4,puppuauPPPuAA,grrrrb
+SAMBA,41,Nega maluca,5,uAAaP,rr
+SAMBA,41,Nega maluca,6,uAAaP,rr
+SAMBA,41,Nega maluca,7,uPpppPu,lnnj
+SAMBA,41,Nega maluca,8,uPpppPu,lnnj
+SAMBA,41,Nega maluca,9,PaAp,lnc
+SAMBA,41,Nega maluca,10,AApppsSuua,grrrb
+SAMBA,42,Filosofia,1,uPpppu,barne
+SAMBA,42,Filosofia,2,Ppppu,rne
+SAMBA,42,Filosofia,3,PaPPP,ern
+SAMBA,42,Filosofia,4,ppu,jl
+SAMBA,42,Filosofia,5,Ppupp,barn
+SAMBA,42,Filosofia,6,uPppup,ernc
+SAMBA,42,Filosofia,7,PPpAppu,nrne
+SAMBA,42,Filosofia,8,uPpppu,barne
+SAMBA,42,Filosofia,9,Ppppu,rnc
+SAMBA,42,Filosofia,10,PPuPPPpp,nrnn
+SAMBA,42,Filosofia,11,ppaPPP,nrn
+SAMBA,42,Filosofia,12,ppaPPPa,nrnc
+SAMBA,42,Filosofia,13,ApsApp,nrn
+SAMBA,42,Filosofia,14,AAA,nn
+SAMBA,42,Filosofia,15,uuuupup,nrnc
+SAMBA,42,Filosofia,16,Aau,gnc
+SAMBA,42,Filosofia,17,ApppPPu,nrnc
+SAMBA,42,Filosofia,18,PPpppAp,nrnc
+SAMBA,42,Filosofia,19,PApppAp,nrnc
+SAMBA,42,Filosofia,20,Appppup,nrnc
+SAMBA,43,Abre a janela,1,PPP,pn
+SAMBA,43,Abre a janela,2,aPPaP,jln
+SAMBA,43,Abre a janela,3,Sp,nc
+SAMBA,43,Abre a janela,4,pppppApp,jtnn
+SAMBA,43,Abre a janela,5,PP,jb
+SAMBA,43,Abre a janela,6,PPPPAps,jlnn
+SAMBA,43,Abre a janela,7,Su,nc
+SAMBA,43,Abre a janela,8,upupAppp,jtnn
+SAMBA,43,Abre a janela,9,uPP,pn
+SAMBA,43,Abre a janela,10,aapApuu,jlnn
+SAMBA,43,Abre a janela,11,PP,jb
+SAMBA,43,Abre a janela,12,appApuu,jlnn
+SAMBA,43,Abre a janela,13,uS,jb
+SAMBA,43,Abre a janela,14,uSusuSpp,jtnn
+SAMBA,43,Abre a janela,15,uu,r
+SAMBA,43,Abre a janela,16,paPPPpp,jtnaab
+SAMBA,44,A primeira vez,1,AAAP,jjb
+SAMBA,44,A primeira vez,2,app,nn
+SAMBA,44,A primeira vez,3,pPpPpAu,nnnl
+SAMBA,44,A primeira vez,4,ppa,nn
+SAMBA,44,A primeira vez,5,ppAppA,ssb
+SAMBA,44,A primeira vez,6,APPppA,ssb
+SAMBA,44,A primeira vez,7,PPppA,lsb
+SAMBA,44,A primeira vez,8,Ppppu,lsb
+SAMBA,44,A primeira vez,9,uAPPAA,ngsb
+SAMBA,44,A primeira vez,10,ppAppp,ncsb
+SAMBA,44,A primeira vez,11,ApPppPppP,nnnln
+SAMBA,44,A primeira vez,12,uPAAAA,nesb
+SAMBA,44,A primeira vez,13,pps,nn
+SAMBA,44,A primeira vez,14,upA,er
+SAMBA,44,A primeira vez,15,upA,nn
+SAMBA,44,A primeira vez,16,ppA,nn
+SAMBA,44,A primeira vez,17,ppA,nn
+SAMBA,44,A primeira vez,18,upp,neb
+SAMBA,44,A primeira vez,19,PPppA,osb
+SAMBA,45,Se acaso voce chegasse,1,APPppPp,nnnl
+SAMBA,45,Se acaso voce chegasse,2,pPPppPp,nnnl
+SAMBA,45,Se acaso voce chegasse,3,Puuu,nnb
+SAMBA,45,Se acaso voce chegasse,4,upPp,rn
+SAMBA,45,Se acaso voce chegasse,5,APPpaAp,nnnl
+SAMBA,45,Se acaso voce chegasse,6,pPPpaAp,nnnl
+SAMBA,45,Se acaso voce chegasse,7,Puu,nn
+SAMBA,45,Se acaso voce chegasse,8,upPp,rn
+SAMBA,45,Se acaso voce chegasse,9,uPPppAa,nnnl
+SAMBA,45,Se acaso voce chegasse,10,pPPAapp,nnnl
+SAMBA,45,Se acaso voce chegasse,11,Puuu,nnb
+SAMBA,45,Se acaso voce chegasse,12,pPp,ln
+SAMBA,45,Se acaso voce chegasse,13,upPppAp,nnnl
+SAMBA,45,Se acaso voce chegasse,14,ppPppAp,nnnl
+SAMBA,45,Se acaso voce chegasse,15,pPPPPAu,nnnl
+SAMBA,45,Se acaso voce chegasse,16,ua,ng
+SAMBA,46,Coisa da antiga,1,As,nab
+SAMBA,46,Coisa da antiga,2,Aps,nn
+SAMBA,46,Coisa da antiga,3,SuaAuuaauPupaa,nnrrrbb
+SAMBA,46,Coisa da antiga,4,appppPPPpppPPs,bnnrrrb
+SAMBA,46,Coisa da antiga,5,uuuuPPpppPAs,rrrrb
+SAMBA,46,Coisa da antiga,6,uuappp,rrb
+SAMBA,46,Coisa da antiga,7,ppAAAp,rasb
+SAMBA,46,Coisa da antiga,8,uuapppu,rrl
+SAMBA,46,Coisa da antiga,9,AAAp,gasb
+SAMBA,46,Coisa da antiga,10,uuauuauuuuppA,rrrrl
+SAMBA,46,Coisa da antiga,11,Ap,nb
+SAMBA,46,Coisa da antiga,12,uuauppu,rrl
+SAMBA,46,Coisa da antiga,13,ppAAAp,nrn
+SAMBA,46,Coisa da antiga,14,uuappp,rrb
+SAMBA,46,Coisa da antiga,15,ppAAAp,rasb
+SAMBA,46,Coisa da antiga,16,uuapppu,rrl
+SAMBA,46,Coisa da antiga,17,AAAp,gasb
+SAMBA,46,Coisa da antiga,18,uuauuauuuuppAAAp,rrrrlnb
+SAMBA,46,Coisa da antiga,19,PPuPaAa,rananc
+SAMBA,47,La vem a baiana,1,uppau,elnc
+SAMBA,47,La vem a baiana,2,PupPupPupPu,grrrh
+SAMBA,47,La vem a baiana,3,PupPpppp,grrn
+SAMBA,47,La vem a baiana,4,Aap,nn
+SAMBA,47,La vem a baiana,5,uppaa,elnc
+SAMBA,47,La vem a baiana,6,PupPupPupPu,grrrh
+SAMBA,47,La vem a baiana,7,PupPppap,grrn
+SAMBA,47,La vem a baiana,8,Asp,nn
+SAMBA,47,La vem a baiana,9,uaapu,elnc
+SAMBA,47,La vem a baiana,10,PupPupPu,grrh
+SAMBA,47,La vem a baiana,11,AuuA,grb
+SAMBA,47,La vem a baiana,12,uuuuuupppP,rrrn
+SAMBA,47,La vem a baiana,13,uuuuPppppP,rrrn
+SAMBA,47,La vem a baiana,14,PPP,pn
+SAMBA,47,La vem a baiana,15,uuuuApppP,nrrn
+SAMBA,47,La vem a baiana,16,Spppppppp,nejrn
+SAMBA,47,La vem a baiana,17,PPPuAAp,nnasb
+SAMBA,47,La vem a baiana,18,Aps,pn
+SAMBA,47,La vem a baiana,19,uuuuuuaPPP,rrrn
+SAMBA,47,La vem a baiana,20,uuuuuuaPPP,rrrn
+SAMBA,47,La vem a baiana,21,Spppppppp,ncjrn
+SAMBA,47,La vem a baiana,22,PPPPPPPpp,ejtnaabab
+SAMBA,48,Alo alo,1,AaA,er
+SAMBA,48,Alo alo,2,pp,lc
+SAMBA,48,Alo alo,3,pp,lc
+SAMBA,48,Alo alo,4,upPpPpp,rjlc
+SAMBA,48,Alo alo,5,AaA,er
+SAMBA,48,Alo alo,6,pp,lc
+SAMBA,48,Alo alo,7,pp,lc
+SAMBA,48,Alo alo,8,upPpPpp,rjlc
+SAMBA,48,Alo alo,9,PpA,er
+SAMBA,48,Alo alo,10,pAuppA,jrn
+SAMBA,48,Alo alo,11,pAuup,jer
+SAMBA,48,Alo alo,12,PPPPsS,jtn
+SAMBA,48,Alo alo,13,PpA,er
+SAMBA,48,Alo alo,14,pAuppA,jrn
+SAMBA,48,Alo alo,15,pAuup,jer
+SAMBA,48,Alo alo,16,PPPPPa,jtn
+SAMBA,49,Camisa amarela,1,uAuuuuuuuauuupuuup,pvvvvc
+SAMBA,49,Camisa amarela,2,upApppA,ejrn
+SAMBA,49,Camisa amarela,3,Aapp,uh
+SAMBA,49,Camisa amarela,4,uAuuuaupuuupupu,pvrurc
+SAMBA,49,Camisa amarela,5,uuuuupAppu,ptvh
+SAMBA,49,Camisa amarela,6,uuuppPPPPpPApp,gvvvl
+SAMBA,49,Camisa amarela,7,uPpPpPpPpPppPPp,pvvvh
+SAMBA,49,Camisa amarela,8,pPAappupApupAp,gvvvh
+SAMBA,49,Camisa amarela,9,PpPpPpPpPpPpAappupAppAp,uvvvvvc
+SAMBA,49,Camisa amarela,10,paAAaAA,gssb
+SAMBA,49,Camisa amarela,11,ppppPAapp,nrrh
+SAMBA,49,Camisa amarela,12,uuuupuuuupup,vrvh
+SAMBA,49,Camisa amarela,13,aau,nj
+SAMBA,50,Rapaz folgado,1,PAaAA,nrg
+SAMBA,50,Rapaz folgado,2,appa,gncab
+SAMBA,50,Rapaz folgado,3,PAaA,nr
+SAMBA,50,Rapaz folgado,4,puPs,nnaab
+SAMBA,50,Rapaz folgado,5,uuAAA,ur
+SAMBA,50,Rapaz folgado,6,ppup,pnc
+SAMBA,50,Rapaz folgado,7,aaSp,gug
+SAMBA,50,Rapaz folgado,8,ppp,ug
+SAMBA,50,Rapaz folgado,9,ppaS,nr
+SAMBA,50,Rapaz folgado,10,ppu,uc
+SAMBA,50,Rapaz folgado,11,uaaPp,gvg
+SAMBA,50,Rapaz folgado,12,pp,ng
+SAMBA,50,Rapaz folgado,13,AppAppap,nnvg
+SAMBA,50,Rapaz folgado,14,uuppPpu,nntg
+SAMBA,50,Rapaz folgado,15,PP,u
+SAMBA,50,Rapaz folgado,16,pAp,uaab
+SAMBA,50,Rapaz folgado,17,pp,ng
+SAMBA,50,Rapaz folgado,18,pp,nc
+SAMBA,50,Rapaz folgado,19,ApPPuupPP,vru
+SAMBA,50,Rapaz folgado,20,uupuPuPp,unv
+SAMBA,50,Rapaz folgado,21,au,nc
