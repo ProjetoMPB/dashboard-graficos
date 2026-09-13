@@ -9,9 +9,10 @@ import os
 ## CARREGA OS DADOS ##
 ######################
 
-df_contorno_artista=pd.read_csv("https://raw.githubusercontent.com/ProjetoMPB/mpb-corpus/refs/heads/main/dataset/contour_rhythm.csv",keep_default_na=False)
-df_harmonia_artista=pd.read_csv("https://raw.githubusercontent.com/ProjetoMPB/mpb-corpus/refs/heads/main/dataset/harmony.csv")
-df_nota_fun_artista=pd.read_csv("https://raw.githubusercontent.com/ProjetoMPB/mpb-corpus/refs/heads/main/dataset/note_function.csv")
+df_contorno_artista=pd.read_csv("https://raw.githubusercontent.com/ProjetoMPB/mpb-corpus/refs/tags/v1.1/dataset_aggregated/contour_rhythm.csv",keep_default_na=False)
+df_harmonia_artista=pd.read_csv("https://raw.githubusercontent.com/ProjetoMPB/mpb-corpus/refs/tags/v1.1/dataset_aggregated/harmony.csv")
+df_nota_fun_artista=pd.read_csv('https://raw.githubusercontent.com/ProjetoMPB/mpb-corpus/refs/tags/v1.1/dataset_aggregated/note_function.csv')
+
 df_contorno_grupo=pd.read_csv("control_contour_rhythm.csv", keep_default_na=False)
 df_harmonia_grupo=pd.read_csv("control_harmony.csv")
 df_nota_fun_grupo=pd.read_csv("control_note_function.csv")
