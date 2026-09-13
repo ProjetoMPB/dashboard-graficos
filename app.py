@@ -11,9 +11,9 @@ import os
 ## CARREGA OS DADOS ##
 ######################
 
-df_contorno=pd.read_csv("https://raw.githubusercontent.com/ProjetoMPB/mpb-corpus/refs/heads/main/dataset/contour_rhythm.csv",keep_default_na=False)
-df_harmonia=pd.read_csv("https://raw.githubusercontent.com/ProjetoMPB/mpb-corpus/refs/heads/main/dataset/harmony.csv")
-df_nota_fun=pd.read_csv('https://raw.githubusercontent.com/ProjetoMPB/mpb-corpus/refs/heads/main/dataset/note_function.csv')
+df_contorno=pd.read_csv("https://raw.githubusercontent.com/ProjetoMPB/mpb-corpus/refs/tags/v1.1/dataset_aggregated/contour_rhythm.csv",keep_default_na=False)
+df_harmonia=pd.read_csv("https://raw.githubusercontent.com/ProjetoMPB/mpb-corpus/refs/tags/v1.1/dataset_aggregated/harmony.csv")
+df_nota_fun=pd.read_csv('https://raw.githubusercontent.com/ProjetoMPB/mpb-corpus/refs/tags/v1.1/dataset_aggregated/note_function.csv')
 artistas = sorted(list(set(df_contorno["corpus_id"].tolist())))
 arts_dict={'João Bosco': 'BOSCO',
                            'Caetano Veloso': 'CAETANO',
