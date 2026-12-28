@@ -2,7 +2,10 @@ from dash import Dash, html, dcc, callback, Output, Input
 import pandas as pd
 import plotly.express as px
 import dash_bootstrap_components as dbc
+import dash_ag_grid as dag
 from collections import Counter
+from itertools import combinations
+from math import log2
 import os
 
 ######################
@@ -33,17 +36,237 @@ arts_dict={'João Bosco': 'BOSCO',
                            'Choro': 'CHORO',
                            'Jazz': 'JAZZ'}
 
+#################################################################################
+## CALCULA ENTROPIA, COMPLEXIDADE DE LÓPEZ-RUIZ E DIVERGÊNCIA DE JENSEN-SHANON ##
+#################################################################################
+#Definindo classes funcionais.
+func_cat_to_func_class = {
+    "I": "DIA",
+    "II": "DIA",
+    "III": "DIA",
+    "IV": "DIA",
+    "V": "DIA",
+    "VI": "DIA",
+    "VII": "DIA",
+    "V/II": "PRE",
+    "V/III": "PRE",
+    "V/IV": "PRE",
+    "V/V": "PRE",
+    "V/VI": "PRE",
+    "II__X": "PRE",
+    "SubV": "PRE",
+    "SubV/II": "PRE",
+    "SubV/III": "PRE",
+    "SubV/IV": "PRE",
+    "SubV/V": "PRE",
+    "SubV/VI": "PRE",
+    "V°": "PRE",
+    "V°/II": "PRE",
+    "V°/III": "PRE",
+    "V°/IV": "PRE",
+    "V°/V": "PRE",
+    "V°/VI": "PRE",
+    "bIII°": "PRE",
+    "bVII°": "PRE",
+    "IV° [pass]": "PRE",
+    "I°": "PRE",
+    "IV° [aux]": "PRE",
+    "VIIm7": "EC1",
+    "#IVm7(b5)": "EC1",
+    "IIIm7(b5)": "EC1",
+    "Vm7": "EC1",
+    "bVII7M": "EC1",
+    "Im7": "EC1",
+    "IV7": "EC1",
+    "bIII7M": "EC1",
+    "IVm7": "EC1",
+    "IIm7(b5)": "EC1",
+    "bVI7M": "EC1",
+    "bVII7": "EC1",
+    "bII7M": "EC1",
+    "IIIM7": "EC2",
+    "bVM7": "EC2",
+    "VIM7": "EC2",
+    "bVIIm7": "EC2",
+    "bVIm7": "EC2",
+    "bIIm7": "EC2",
+    "bIIIm7": "EC2",
+    "Np/II": "NPS",
+    "Np/III": "NPS",
+    "Np/IV": "NPS",
+    "Np/V": "NPS",
+    "Np/VI": "NPS",
+    "aNP": "aPRE",
+    "aNP/II": "aPRE",
+    "aNP/III": "aPRE",
+    "aNP/IV": "aPRE",
+    "aNP/V": "aPRE",
+    "aNP/VI": "aPRE",
+    "aSubV": "aPRE",
+    "aSubV/II": "aPRE",
+    "aSubV/III": "aPRE",
+    "aSubV/IV": "aPRE",
+    "aSubV/V": "aPRE",
+    "aSubV/VI": "aPRE",
+    "V/bII": "DT",
+    "V/bIII": "DT",
+    "V/bVI": "DT",
+    "V/bVII": "DT",
+    "?": "ind"
+}
+
+df_harmonia["functional_class"] = df_harmonia["functional_category"].map(func_cat_to_func_class)
+
+unmapped = df_harmonia.loc[df_harmonia["functional_class"].isna(), "functional_category"].unique()
+assert len(unmapped) == 0, f"Categories not in the mapping: {unmapped}"
+#Vamos salvar os resultados aqui
+all_probs = {"melodic_contour": {}, "melodic_rhythm": {}, "chord_symbol": {},
+             "functional_category": {}, "functional_class": {}, "note_function": {}}
+
+metrics = {}
+#Fazemos um loop para cada parâmetro.
+for artist, group in df_contorno.groupby("corpus_id"):
+    c_dict = Counter("".join(group["c_word"]))
+    r_dict = Counter("".join(group["r_word"]))
+
+    c_total = sum(c_dict.values()) 
+    r_total = sum(r_dict.values())
+
+    c_probs = {letter: n / c_total for letter, n in c_dict.items()}
+    r_probs = {letter: n / r_total for letter, n in r_dict.items()}
+
+    c_entropy = -sum(p * log2(p) for p in c_probs.values())
+    r_entropy = -sum(p * log2(p) for p in r_probs.values())
+
+    all_c = 7
+    all_r = 26
+
+    c_entropy_normalized = c_entropy/ log2(all_c)
+    r_entropy_normalized = r_entropy/ log2(all_r)
+
+    c_unbalance = sum(p ** 2 for p in c_probs.values()) - 1 / all_c
+    r_unbalance = sum(p ** 2 for p in r_probs.values()) - 1 / all_r
+
+    lr_complexity_c = c_entropy_normalized * c_unbalance
+    lr_complexity_r = r_entropy_normalized * r_unbalance
+
+    all_probs["melodic_contour"][artist] = c_probs
+    all_probs["melodic_rhythm"][artist] = r_probs
+
+    metrics[artist] = {
+        "contour_entropy": c_entropy_normalized,
+        "contour_complexity": lr_complexity_c,
+        "rhythm_entropy": r_entropy_normalized,
+        "rhythm_complexity": lr_complexity_r,
+    }
+
+for artist, group in df_harmonia.groupby("corpus_id"):
+    symbol_dict = Counter(group["chord_symbol"])
+    func_dict = Counter(group["functional_category"])
+    class_dict = Counter(group["functional_class"])
+
+    symbol_total = sum(symbol_dict.values())
+    func_total = sum(func_dict.values())
+    class_total = sum(class_dict.values())
+
+    symbol_probs = {k: n / symbol_total for k, n in symbol_dict.items()}
+    func_probs = {k: n / func_total for k, n in func_dict.items()}
+    class_probs = {k: n / class_total for k, n in class_dict.items()}
+
+    symbol_entropy = -sum(p * log2(p) for p in symbol_probs.values())
+    func_entropy = -sum(p * log2(p) for p in func_probs.values())
+    class_entropy = -sum(p * log2(p) for p in class_probs.values())
+
+    all_symbol = df_harmonia["chord_symbol"].nunique()
+    all_func = df_harmonia["functional_category"].nunique()
+    all_class = 8
+
+    symbol_entropy_normalized = symbol_entropy/ log2(all_symbol)
+    func_entropy_normalized = func_entropy/ log2(all_func)
+    class_entropy_normalized = class_entropy / log2(all_class)
+    
+    symbol_unbalance = sum(p ** 2 for p in symbol_probs.values()) - 1 / all_symbol
+    func_unbalance = sum(p ** 2 for p in func_probs.values()) - 1 / all_func
+    class_unbalance = sum(p ** 2 for p in class_probs.values()) - 1 / all_class
+
+    lr_complexity_symbol = symbol_entropy_normalized * symbol_unbalance
+    lr_complexity_func = func_entropy_normalized * func_unbalance
+    lr_complexity_class = class_entropy_normalized * class_unbalance
+
+    all_probs["chord_symbol"][artist] = symbol_probs
+    all_probs["functional_category"][artist] = func_probs
+    all_probs["functional_class"][artist] = class_probs
+
+    metrics[artist].update({
+        "symbol_entropy": symbol_entropy_normalized,
+        "symbol_complexity": lr_complexity_symbol,
+        "func_entropy": func_entropy_normalized,
+        "func_complexity": lr_complexity_func,
+        "class_entropy": class_entropy_normalized,
+        "class_complexity": lr_complexity_class,
+    })
+
+for artist, group in df_nota_fun.groupby("corpus_id"):
+    nf_dict = Counter(group["note_function"])
+    nf_total = sum(nf_dict.values()) 
+    all_nf = df_nota_fun["note_function"].nunique()             
+    nf_probs = {k: n / nf_total for k, n in nf_dict.items()}
+    nf_entropy = -sum(p * log2(p) for p in nf_probs.values())
+    nf_entropy_normalized = nf_entropy/ log2(all_nf)
+    nf_unbalance = sum(p ** 2 for p in nf_probs.values()) - 1 / all_nf
+    lr_complexity_nf = nf_entropy_normalized * nf_unbalance
+
+    all_probs["note_function"][artist] = nf_probs
+
+    metrics[artist].update({
+        "nf_entropy": nf_entropy_normalized,
+        "nf_complexity": lr_complexity_nf,
+    })
+#Definimos uma função que calcula a divergência de jensen-shanon.
+def jsd(p, q):
+    total = 0
+    for k in p.keys() | q.keys():      
+        a, b = p.get(k, 0), q.get(k, 0)
+        m = (a + b) / 2
+        if a > 0:
+            total += 0.5 * a * log2(a / m)
+        if b > 0:
+            total += 0.5 * b * log2(b / m)
+    return total
+
+rows = []
+for a, b in combinations(sorted(all_probs["melodic_contour"]), 2):
+    row = {"pair": f"{a} - {b}"}
+    for parameter, artists in all_probs.items():
+        row[parameter] = jsd(artists[a], artists[b])
+    rows.append(row)
+
+df_jsd = pd.DataFrame(rows).set_index("pair")
+
+df_metrics = pd.DataFrame.from_dict(metrics, orient="index")
+df_metrics = df_metrics.rename_axis("corpus_id").reset_index()
+
 ##############
 ## IDIOMAS  ##
 ##############
 # Chaves neutras dos parametros: o value do dropdown NAO e mais o rotulo em
 # portugues, para que a troca de idioma nao quebre as comparacoes em gera_graficos.
 PARAMETROS = ['c_letras', 'r_letras', 'bi_c', 'bi_r', 'perfil',
-              'acordes', 'cat_func', 'classes_func', 'nota_func', 'teia']
+              'acordes', 'cat_func', 'classes_func', 'nota_func', 'teia',
+              'entropia', 'jsd']
+
+# parametro do dropdown -> (prefixo em df_metrics, coluna em df_jsd)
+METRICAS_PAR = {'c_letras': ('contour', 'melodic_contour'),
+                'r_letras': ('rhythm', 'melodic_rhythm'),
+                'acordes': ('symbol', 'chord_symbol'),
+                'cat_func': ('func', 'functional_category'),
+                'classes_func': ('class', 'functional_class'),
+                'nota_func': ('nf', 'note_function')}
 
 TEXTOS = {
 'pt': {
-    'titulo': 'Dashboard de Análise Musical',
+    'titulo': 'Dashboard do projeto MPB',
+    'info': 'Entenda a base de dados acessando',
     'sel_par': 'Selecione o parâmetro',
     'sel_art': 'Selecione os artistas',
     'sel_mus': 'Selecione as músicas',
@@ -52,6 +275,7 @@ TEXTOS = {
     'placeholder_mus': 'Selecione...',
     'drop_labels': {'select_all': 'Selecionar todos',
                     'deselect_all': 'Limpar a seleção',
+                    'selected_count': '{num_selected} itens selecionados',
                     'search': 'Procurar'},
     'par': {'c_letras': 'c-letras',
             'r_letras': 'r-letras',
@@ -62,7 +286,9 @@ TEXTOS = {
             'cat_func': 'Categorias funcionais',
             'classes_func': 'Classes funcionais',
             'nota_func': 'Nota-função',
-            'teia': 'Teia de notas-função'},
+            'teia': 'Teia de notas-função',
+            'entropia': 'Entropia e complexidade de López-Ruiz',
+            'jsd': 'Divergência de Jensen-Shannon'},
     'info_acordes_1': 'Aqui "*" representa uma fundamental genérica.',
     'info_acordes_2': ('Pela grande quantidade de tipos acordais diferentes, mostramos aqui '
                        'os 20 mais recorrentes nos repertórios selecionados.'),
@@ -91,6 +317,9 @@ TEXTOS = {
     'h_nota_fun': 'Função da nota em relação ao acorde subjacente',
     'h_grau': 'Grau escalar',
     'h_nota_funcao': 'Nota-função',
+    'h_entropia': 'Entropia normalizada',
+    'h_complexidade': 'LR_complexidade',
+    'h_par': 'Par de artistas',
     'colorbar': 'Porcentagem de ocorrência',
     'c_desc': {'u': 'Uníssono',
                'p': 'Passo descendente',
@@ -122,7 +351,8 @@ TEXTOS = {
                     'tensao_alt': 'Tensão alterada (b9/#9, #11 e b13)'},
     },
 'en': {
-    'titulo': 'Music Analysis Dashboard',
+    'titulo': 'MPB project dashboard',
+    'info': 'To understand the dataset please visit',
     'sel_par': 'Select the parameter',
     'sel_art': 'Select the artists',
     'sel_mus': 'Select the songs',
@@ -141,7 +371,9 @@ TEXTOS = {
             'cat_func': 'Functional categories',
             'classes_func': 'Functional classes',
             'nota_func': 'Note-function',
-            'teia': 'Note-function web'},
+            'teia': 'Note-function web',
+            'entropia': 'Entropy and López-Ruiz complexity',
+            'jsd': 'Jensen-Shannon divergence'},
     'info_acordes_1': 'Here "*" stands for a generic root.',
     'info_acordes_2': ('Given the large number of different chord types, we show here the 20 '
                        'most recurrent ones in the selected repertoires.'),
@@ -170,6 +402,9 @@ TEXTOS = {
     'h_nota_fun': 'Note function relative to the underlying chord',
     'h_grau': 'Scale degree',
     'h_nota_funcao': 'Note-function',
+    'h_entropia': 'Normalized entropy',
+    'h_complexidade': 'LR_complexity',
+    'h_par': 'Artist pair',
     'colorbar': 'Percentage of occurrence',
     'c_desc': {'u': 'Unison',
                'p': 'Descending step',
@@ -202,7 +437,7 @@ TEXTOS = {
     },
 }
 
-# usados nos dois idiomas: a chave da nota-funcao aponta para o grupo da teia
+# Usados nos dois idiomas: a chave da nota-funcao aponta para o grupo da teia
 NF_PARA_GRUPO = {'x': 'inflexao',
                  '1': 'triadicas', '3': 'triadicas', '5': 'triadicas',
                  '6': 'setima_sexta', '7': 'setima_sexta',
@@ -243,6 +478,20 @@ app.layout = dbc.Container([
     ]),
 
     dbc.Row([
+        dbc.Col(html.H6([html.Span(id="titulo-info"),
+                        html.Br(),
+                        html.A(
+                        "projetompb.com.br",
+                        href="https://projetompb.com.br/",
+                        style={
+                            "color": "blue",
+                            "textDecoration": "none"
+                        }
+                    )],
+                    className="text-center fs-1, mb-4"), width=12)
+    ]),
+
+    dbc.Row([
         dbc.Col(html.H3(id="label-par",  className="text-center fs-1, mb-4"),
                           width={"size": 12, "offset": 0, "order": 1})
     ]),
@@ -258,6 +507,7 @@ app.layout = dbc.Container([
             )
     ]),        
 
+    html.Div(id="artistas-ext", children=[
     dbc.Row([
         dbc.Col(html.H4(id="label-art",  className="text-center fs-1, mb-4"),
                           width={"size": 12, "offset": 0, "order": 1})
@@ -279,7 +529,8 @@ app.layout = dbc.Container([
                                                                         {"label": 'Jazz ', "value": 'JAZZ'},
                                                                         ]),
             width={"size": 12, "offset": 0, "order": 1}, className="mb-4")
-    ]),
+    ])
+    ], style={"display": "none"}),
 
     dbc.Row([
         dbc.Col(html.Div(id="dropdown-ext",children=[
@@ -295,6 +546,7 @@ app.layout = dbc.Container([
 ])
 @callback(
     Output(component_id="titulo", component_property="children"),
+    Output(component_id="titulo-info", component_property="children"),
     Output(component_id="label-par", component_property="children"),
     Output(component_id="label-art", component_property="children"),
     Output(component_id="label-mus", component_property="children"),
@@ -310,19 +562,22 @@ app.layout = dbc.Container([
 def traduz_layout(idioma):
     t = TEXTOS[idioma]
     opcoes_par = [{"label": t["par"][k], "value": k} for k in PARAMETROS]
-    return (t["titulo"], t["sel_par"], t["sel_art"], t["sel_mus"],
+    return (t["titulo"], t["info"], t["sel_par"], t["sel_art"], t["sel_mus"],
             opcoes_par, t["placeholder_par"], t["drop_labels"],
             t["placeholder_art"], t["drop_labels"],
             t["placeholder_mus"], t["drop_labels"])
 
 @callback(
+    Output(component_id="artistas-ext", component_property="style"),
     Output(component_id="dropdown-ext", component_property="style"),
     Input(component_id="dropdown-par", component_property="value"),
     )
 def mostra_drop(input_par):
-    if input_par == 'teia':
-        return {"display": "block"}
-    return {"display": "none"}
+    mostra = {"display": "block"}
+    esconde = {"display": "none"}
+#artistas: so depois de escolher o parametro / musicas: so na teia
+    return (mostra if input_par else esconde,
+            mostra if input_par == 'teia' else esconde)
 
 @callback(
     Output(component_id="dropdown-mus", component_property="options"),
@@ -346,6 +601,41 @@ def drop_mus(input_art):
     return options
     
 
+def gera_tabela(input_par, input_art, t):
+    nomes = {v: k for k, v in arts_dict.items()}
+#sem artista selecionado, mostra todos
+    selecionados = input_art or list(nomes)
+    formato = {"function": "d3.format('.4f')(params.value)"}
+
+    if input_par == "entropia":
+        tabela = df_metrics[df_metrics["corpus_id"].isin(selecionados)].copy()
+        tabela["corpus_id"] = tabela["corpus_id"].map(nomes)
+        colunas = [{"field": "corpus_id", "headerName": t["h_artista"], "pinned": "left", "minWidth": 170}]
+        for par, (prefixo, _) in METRICAS_PAR.items():
+            colunas.append({"headerName": t["par"][par], "children": [
+                {"field": f"{prefixo}_entropy", "headerName": t["h_entropia"], "valueFormatter": formato},
+                {"field": f"{prefixo}_complexity", "headerName": t["h_complexidade"], "valueFormatter": formato}]})
+
+    if input_par == "jsd":
+#1 artista: todos os pares dele; 2 ou mais: apenas os pares entre os selecionados
+        minimo = min(len(selecionados), 2)
+        tabela = df_jsd.reset_index()
+        pares = tabela["pair"].str.split(" - ")
+        tabela["pair"] = [" - ".join(nomes[a] for a in par) for par in pares]
+        tabela = tabela[[sum(a in selecionados for a in par) >= minimo for par in pares]]
+        colunas = [{"field": "pair", "headerName": t["h_par"], "pinned": "left", "minWidth": 290}]
+        for par, (_, coluna) in METRICAS_PAR.items():
+            colunas.append({"field": coluna, "headerName": t["par"][par], "valueFormatter": formato})
+
+    return dag.AgGrid(
+        rowData=tabela.to_dict("records"),
+        columnDefs=colunas,
+        defaultColDef={"sortable": True, "minWidth": 150,
+                       "wrapHeaderText": True, "autoHeaderHeight": True},
+        columnSize="responsiveSizeToFit",
+        style={"height": "680px"},
+        className="ag-theme-alpine mb-4")
+
 @callback(
     Output(component_id="graf", component_property="children"),
     Input(component_id="dropdown-par", component_property="value"),
@@ -359,6 +649,10 @@ def gera_graficos(input_par, input_art, input_mus, idioma):
 #deixa zerado antes de qualquer input
     if input_par is None:
         return []
+
+#as tabelas aparecem mesmo sem artista selecionado
+    if input_par in ("entropia", "jsd"):
+        return gera_tabela(input_par, input_art, t)
 
     if input_art is None or input_art == []:
         return []
@@ -801,80 +1095,6 @@ def gera_graficos(input_par, input_art, input_mus, idioma):
                 c = df_harmonia[df_harmonia["corpus_id"] == i]["functional_category"].tolist()
         #conta os mais usados e gera porcentagem
                 di = Counter(c)
-                func_cat_to_func_class = {
-                    "I": "DIA",
-                    "II": "DIA",
-                    "III": "DIA",
-                    "IV": "DIA",
-                    "V": "DIA",
-                    "VI": "DIA",
-                    "VII": "DIA",
-                    "V/II": "PRE",
-                    "V/III": "PRE",
-                    "V/IV": "PRE",
-                    "V/V": "PRE",
-                    "V/VI": "PRE",
-                    "II__X": "PRE",
-                    "SubV": "PRE",
-                    "SubV/II": "PRE",
-                    "SubV/III": "PRE",
-                    "SubV/IV": "PRE",
-                    "SubV/V": "PRE",
-                    "SubV/VI": "PRE",
-                    "V°": "PRE",
-                    "V°/II": "PRE",
-                    "V°/III": "PRE",
-                    "V°/IV": "PRE",
-                    "V°/V": "PRE",
-                    "V°/VI": "PRE",
-                    "bIII°": "PRE",
-                    "bVII°": "PRE",
-                    "IV° [pass]": "PRE",
-                    "I°": "PRE",
-                    "IV° [aux]": "PRE",
-                    "VIIm7": "EC1",
-                    "#IVm7(b5)": "EC1",
-                    "IIIm7(b5)": "EC1",
-                    "Vm7": "EC1",
-                    "bVII7M": "EC1",
-                    "Im7": "EC1",
-                    "IV7": "EC1",
-                    "bIII7M": "EC1",
-                    "IVm7": "EC1",
-                    "IIm7(b5)": "EC1",
-                    "bVI7M": "EC1",
-                    "bVII7": "EC1",
-                    "bII7M": "EC1",
-                    "IIIM7": "EC2",
-                    "bVM7": "EC2",
-                    "VIM7": "EC2",
-                    "bVIIm7": "EC2",
-                    "bVIm7": "EC2",
-                    "bIIm7": "EC2",
-                    "bIIIm7": "EC2",
-                    "Np/II": "NPS",
-                    "Np/III": "NPS",
-                    "Np/IV": "NPS",
-                    "Np/V": "NPS",
-                    "Np/VI": "NPS",
-                    "aNP": "aPRE",
-                    "aNP/II": "aPRE",
-                    "aNP/III": "aPRE",
-                    "aNP/IV": "aPRE",
-                    "aNP/V": "aPRE",
-                    "aNP/VI": "aPRE",
-                    "aSubV": "aPRE",
-                    "aSubV/II": "aPRE",
-                    "aSubV/III": "aPRE",
-                    "aSubV/IV": "aPRE",
-                    "aSubV/V": "aPRE",
-                    "aSubV/VI": "aPRE",
-                    "V/bII": "DT",
-                    "V/bIII": "DT",
-                    "V/bVI": "DT",
-                    "V/bVII": "DT",
-                    "?": "ind"
-                }
                 result = {}
 
                 for key, value in di.items():
